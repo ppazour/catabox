@@ -1,30 +1,24 @@
 {
-  "actionRunNumber": "59",
-  "actionRunUrl": "https://github.com/ppazour/catabox/actions/runs/46022391689",
+  "actionRunNumber": "60",
+  "actionRunUrl": "https://github.com/ppazour/catabox/actions/runs/46153777704",
   "baseline": false,
-  "catalogGeneratedAt": "2026-11-27T15:09:54.590Z",
+  "catalogGeneratedAt": "2026-11-28T14:16:15.194Z",
   "catalogHash": "fe538a5f0db738f3291e7836d088503961ffb527d0c646798533b22a72ca6789",
-  "changed": true,
+  "changed": false,
   "errors": [],
-  "eventCounts": {
-    "added": 1
-  },
-  "familyChanged": true,
-  "familyEventCounts": {
-    "added": 1
-  },
+  "eventCounts": {},
+  "familyChanged": false,
+  "familyEventCounts": {},
   "familyHash": "3796d41b8e0dc2a446d775946bb206196ee07fd277157a1ce08aadd758403987",
-  "generatedAt": "2026-11-27T15:09:54.590Z",
+  "generatedAt": "2026-11-28T14:16:15.194Z",
   "language": "en-us",
-  "lastGoodCatalogHash": "30e75643403d364607d8a2aaa3de3d9ccd0738252f976c03894afc1ccb0b5957",
-  "lastGoodGeneratedAt": "2026-11-26T15:22:09.296Z",
+  "lastGoodCatalogHash": "fe538a5f0db738f3291e7836d088503961ffb527d0c646798533b22a72ca6789",
+  "lastGoodGeneratedAt": "2026-11-27T15:09:54.590Z",
   "leavingSoonAdded": [],
   "leavingSoonTotal": 8,
   "market": "AT",
-  "productChanged": true,
-  "productEventCounts": {
-    "added": 1
-  },
+  "productChanged": false,
+  "productEventCounts": {},
   "productTotal": 901,
   "sourceHealth": {
     "displayCatalog": {
