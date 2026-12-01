@@ -1,85 +1,94 @@
 {
-  "actionRunNumber": "62",
-  "actionRunUrl": "https://github.com/ppazour/catabox/actions/runs/46468092168",
+  "actionRunNumber": "63",
+  "actionRunUrl": "https://github.com/ppazour/catabox/actions/runs/46774350614",
   "baseline": false,
-  "catalogGeneratedAt": "2026-11-30T16:59:13.969Z",
-  "catalogHash": "fe538a5f0db738f3291e7836d088503961ffb527d0c646798533b22a72ca6789",
-  "changed": false,
+  "catalogGeneratedAt": "2026-12-01T23:56:11.803Z",
+  "catalogHash": "9f22477958844ae5b98895222a10cbd7e7ba315fdb7d5a8a1370a4261a9174a5",
+  "changed": true,
   "errors": [],
-  "eventCounts": {},
-  "familyChanged": false,
-  "familyEventCounts": {},
-  "familyHash": "3796d41b8e0dc2a446d775946bb206196ee07fd277157a1ce08aadd758403987",
-  "generatedAt": "2026-11-30T16:59:13.969Z",
+  "eventCounts": {
+    "added": 3,
+    "removed": 8
+  },
+  "familyChanged": true,
+  "familyEventCounts": {
+    "added": 3,
+    "removed": 8
+  },
+  "familyHash": "c8eed419f69496f5bf43045d059be516c38593d3c3caed6b0884289ba2f27c5d",
+  "generatedAt": "2026-12-01T23:56:11.803Z",
   "language": "en-us",
   "lastGoodCatalogHash": "fe538a5f0db738f3291e7836d088503961ffb527d0c646798533b22a72ca6789",
-  "lastGoodGeneratedAt": "2026-11-29T14:18:35.874Z",
+  "lastGoodGeneratedAt": "2026-11-30T16:59:13.969Z",
   "leavingSoonAdded": [],
-  "leavingSoonTotal": 8,
+  "leavingSoonTotal": 0,
   "market": "AT",
-  "productChanged": false,
-  "productEventCounts": {},
-  "productTotal": 901,
+  "productChanged": true,
+  "productEventCounts": {
+    "added": 3,
+    "removed": 9
+  },
+  "productTotal": 895,
   "sourceHealth": {
     "displayCatalog": {
       "missingProductIds": [],
-      "requested": 901,
-      "returned": 901,
+      "requested": 895,
+      "returned": 895,
       "status": "ok"
     },
     "leavingSoon": [
       {
-        "count": 8,
+        "count": 0,
         "platform": "console",
-        "sourceCount": 8,
+        "sourceCount": 0,
         "status": "ok",
         "url": "https://catalog.gamepass.com/sigls/v2?id=393f05bf-e596-4ef6-9487-6d4fa0eab987&language=en-us&market=AT"
       },
       {
-        "count": 8,
+        "count": 0,
         "platform": "pc",
-        "sourceCount": 8,
+        "sourceCount": 0,
         "status": "ok",
         "url": "https://catalog.gamepass.com/sigls/v2?id=cc7fc951-d00f-410e-9e02-5e4628e04163&language=en-us&market=AT"
       }
     ],
     "sigls": [
       {
-        "count": 623,
+        "count": 617,
         "platform": "console",
-        "sourceCount": 623,
+        "sourceCount": 617,
         "status": "ok",
         "tier": "ultimate",
         "url": "https://catalog.gamepass.com/sigls/v3?id=97c6c862-d28a-4907-a3d5-c401f2296a53&language=en-us&market=AT&platformContext=ConsoleGen8%3BConsoleGen9&subscriptionContext=cfq7ttc0khs0"
       },
       {
-        "count": 600,
+        "count": 595,
         "platform": "pc",
-        "sourceCount": 600,
+        "sourceCount": 595,
         "status": "ok",
         "tier": "ultimate",
         "url": "https://catalog.gamepass.com/sigls/v3?id=97c6c862-d28a-4907-a3d5-c401f2296a53&language=en-us&market=AT&platformContext=pc&subscriptionContext=cfq7ttc0khs0"
       },
       {
-        "count": 427,
+        "count": 420,
         "platform": "console",
-        "sourceCount": 427,
+        "sourceCount": 420,
         "status": "ok",
         "tier": "premium",
         "url": "https://catalog.gamepass.com/sigls/v3?id=09a72c0d-c466-426a-9580-b78955d8173a&language=en-us&market=AT&platformContext=ConsoleGen8%3BConsoleGen9&subscriptionContext=cfq7ttc0p85b"
       },
       {
-        "count": 403,
+        "count": 397,
         "platform": "pc",
-        "sourceCount": 403,
+        "sourceCount": 397,
         "status": "ok",
         "tier": "premium",
         "url": "https://catalog.gamepass.com/sigls/v3?id=09a72c0d-c466-426a-9580-b78955d8173a&language=en-us&market=AT&platformContext=pc&subscriptionContext=cfq7ttc0p85b"
       },
       {
-        "count": 98,
+        "count": 97,
         "platform": "console",
-        "sourceCount": 98,
+        "sourceCount": 97,
         "status": "ok",
         "tier": "essential",
         "url": "https://catalog.gamepass.com/sigls/v3?id=34031711-5a70-4196-bab7-45757dc2294e&language=en-us&market=AT&platformContext=ConsoleGen8%3BConsoleGen9&subscriptionContext=cfq7ttc0k5dj"
@@ -95,6 +104,6 @@
     ]
   },
   "state": "success",
-  "total": 726,
+  "total": 721,
   "warnings": []
 }
