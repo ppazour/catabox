@@ -1,8 +1,8 @@
 {
   "algorithm": "hybrid-tfidf-mmr-v1",
-  "catalogHash": "9f22477958844ae5b98895222a10cbd7e7ba315fdb7d5a8a1370a4261a9174a5",
-  "familyHash": "c8eed419f69496f5bf43045d059be516c38593d3c3caed6b0884289ba2f27c5d",
-  "generatedAt": "2026-12-01T23:56:11.803Z",
+  "catalogHash": "77e43c2d661317ceb0aa8b090d4c80a1bb4a5523fc610308b0c09ce7497b27be",
+  "familyHash": "f343f416f277eabece96018364488cdd0efbbedbe36c7df100daaa1e91a3b74a",
+  "generatedAt": "2026-12-03T05:07:15.519Z",
   "items": {
     "family-0033e88d6465b9e1c8ca00b84303ff450731d8f3f86c0aed81ce4ad6a54b4f5b": {
       "discover": [
@@ -4786,6 +4786,18 @@
           "score": 0.213346
         },
         {
+          "id": "family-446006ba29e26c95d3445d5ee93c0629a369ced750a8dde278661a4de6cab18f",
+          "reasons": [
+            "sharedGenre",
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.212668
+        },
+        {
           "id": "family-36d79d12398de60f608f8e122c0567d093b72f3619d1f3f3fa324a4e40d711f7",
           "reasons": [
             "sharedGenre",
@@ -4796,18 +4808,6 @@
             "samePlatform"
           ],
           "score": 0.210067
-        },
-        {
-          "id": "family-f03059010e44ac244f2a1ff58d85789ff47787d9ac2e8b60cd74e2f782de70c0",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.206639
         }
       ],
       "sameMode": [
@@ -8355,6 +8355,17 @@
           "score": 0.232111
         },
         {
+          "id": "family-28614695a6c63967fcd06ea40679bd1308f3f0271602d262e6c57413f2e4950c",
+          "reasons": [
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.226298
+        },
+        {
           "id": "family-bfcd91577b42333b9c759c43566a8985a067687d86310f35136dd3655aa6a1f2",
           "reasons": [
             "sharedGenre",
@@ -8398,18 +8409,6 @@
             "samePlatform"
           ],
           "score": 0.218333
-        },
-        {
-          "id": "family-36d79d12398de60f608f8e122c0567d093b72f3619d1f3f3fa324a4e40d711f7",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.214995
         }
       ],
       "sameMode": [
@@ -14082,18 +14081,6 @@
     "family-0acfe4583fe41e24da6d97a512b124a8dcce2332891a817a6f44c68daab1a7cd": {
       "discover": [
         {
-          "id": "family-0b06a79882a350f98e706d114f44664c63c7fa175399de1e8ee1a26d8593d624",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.422107
-        },
-        {
           "id": "family-446006ba29e26c95d3445d5ee93c0629a369ced750a8dde278661a4de6cab18f",
           "reasons": [
             "sharedGenre",
@@ -14103,10 +14090,10 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.305396
+          "score": 0.43843
         },
         {
-          "id": "family-df244704852130f417f3d966ac0ec9c2eab8fe70f597ab926b228c161c796d55",
+          "id": "family-0b06a79882a350f98e706d114f44664c63c7fa175399de1e8ee1a26d8593d624",
           "reasons": [
             "sharedGenre",
             "sharedPlayerMode",
@@ -14115,7 +14102,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.290277
+          "score": 0.306434
         },
         {
           "id": "family-c3762986ff030f158a932b5e980628439aa281ffbf82fa5d3b459834f7dbefb9",
@@ -14127,7 +14114,19 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.289391
+          "score": 0.289744
+        },
+        {
+          "id": "family-df244704852130f417f3d966ac0ec9c2eab8fe70f597ab926b228c161c796d55",
+          "reasons": [
+            "sharedGenre",
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.285937
         },
         {
           "id": "family-602b5fb66033eab409dedad22ace5236afa4c6c15cec6bc2dfa41241c563f0d1",
@@ -14139,7 +14138,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.266664
+          "score": 0.262685
         },
         {
           "id": "family-790f371fcd22dca3ed9d62bd4a6ac8d94a4a1296eb2ef4abb2ce1744142806d2",
@@ -14187,17 +14186,6 @@
           "score": 0.240966
         },
         {
-          "id": "family-1154990fe69b03632c52b3e25ef2b5173b0e10d37bf010fe00bca0e1407304e1",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.238167
-        },
-        {
           "id": "family-35835c1da88d74c305bbd9a5b50df16ef8a27461c89562977477668275109638",
           "reasons": [
             "sharedGenre",
@@ -14216,9 +14204,33 @@
             "samePlatform"
           ],
           "score": 0.237331
+        },
+        {
+          "id": "family-33efe29df2944fc42ab125d44a75aace3026badbbc7e3f8acb0d0e8000f5cc70",
+          "reasons": [
+            "sharedGenre",
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.236514
         }
       ],
       "sameMode": [
+        {
+          "id": "family-446006ba29e26c95d3445d5ee93c0629a369ced750a8dde278661a4de6cab18f",
+          "reasons": [
+            "sharedGenre",
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.43843
+        },
         {
           "id": "family-0b06a79882a350f98e706d114f44664c63c7fa175399de1e8ee1a26d8593d624",
           "reasons": [
@@ -14230,18 +14242,6 @@
             "samePlatform"
           ],
           "score": 0.422107
-        },
-        {
-          "id": "family-446006ba29e26c95d3445d5ee93c0629a369ced750a8dde278661a4de6cab18f",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.41343
         },
         {
           "id": "family-c3762986ff030f158a932b5e980628439aa281ffbf82fa5d3b459834f7dbefb9",
@@ -14359,6 +14359,18 @@
       ],
       "similar": [
         {
+          "id": "family-446006ba29e26c95d3445d5ee93c0629a369ced750a8dde278661a4de6cab18f",
+          "reasons": [
+            "sharedGenre",
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.43843
+        },
+        {
           "id": "family-0b06a79882a350f98e706d114f44664c63c7fa175399de1e8ee1a26d8593d624",
           "reasons": [
             "sharedGenre",
@@ -14369,18 +14381,6 @@
             "samePlatform"
           ],
           "score": 0.422107
-        },
-        {
-          "id": "family-446006ba29e26c95d3445d5ee93c0629a369ced750a8dde278661a4de6cab18f",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.41343
         },
         {
           "id": "family-c3762986ff030f158a932b5e980628439aa281ffbf82fa5d3b459834f7dbefb9",
@@ -15451,6 +15451,18 @@
           "score": 0.249044
         },
         {
+          "id": "family-446006ba29e26c95d3445d5ee93c0629a369ced750a8dde278661a4de6cab18f",
+          "reasons": [
+            "sharedGenre",
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.244602
+        },
+        {
           "id": "family-df244704852130f417f3d966ac0ec9c2eab8fe70f597ab926b228c161c796d55",
           "reasons": [
             "sharedGenre",
@@ -15497,17 +15509,6 @@
           "score": 0.228257
         },
         {
-          "id": "family-446006ba29e26c95d3445d5ee93c0629a369ced750a8dde278661a4de6cab18f",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier"
-          ],
-          "score": 0.227241
-        },
-        {
           "id": "family-9d110bd9038e91f603d0141a98260af925d914e242bfa26cb4d4ed18e45ed255",
           "reasons": [
             "sharedPlayerMode",
@@ -15531,15 +15532,16 @@
           "score": 0.217663
         },
         {
-          "id": "family-1154990fe69b03632c52b3e25ef2b5173b0e10d37bf010fe00bca0e1407304e1",
+          "id": "family-790f371fcd22dca3ed9d62bd4a6ac8d94a4a1296eb2ef4abb2ce1744142806d2",
           "reasons": [
             "sharedGenre",
             "sharedPlayerMode",
             "closeReleaseEra",
+            "sharedKeywords",
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.217472
+          "score": 0.216986
         }
       ],
       "sameMode": [
@@ -15578,6 +15580,18 @@
           "score": 0.388
         },
         {
+          "id": "family-446006ba29e26c95d3445d5ee93c0629a369ced750a8dde278661a4de6cab18f",
+          "reasons": [
+            "sharedGenre",
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.378567
+        },
+        {
           "id": "family-c3762986ff030f158a932b5e980628439aa281ffbf82fa5d3b459834f7dbefb9",
           "reasons": [
             "sharedGenre",
@@ -15612,17 +15626,6 @@
             "samePlatform"
           ],
           "score": 0.362922
-        },
-        {
-          "id": "family-446006ba29e26c95d3445d5ee93c0629a369ced750a8dde278661a4de6cab18f",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier"
-          ],
-          "score": 0.353567
         },
         {
           "id": "family-2ffe83ab79f3b8b996fac38ac949f1720162ed3b28ced1b04c1fd8efde963d61",
@@ -15720,6 +15723,18 @@
           "score": 0.388
         },
         {
+          "id": "family-446006ba29e26c95d3445d5ee93c0629a369ced750a8dde278661a4de6cab18f",
+          "reasons": [
+            "sharedGenre",
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.378567
+        },
+        {
           "id": "family-c3762986ff030f158a932b5e980628439aa281ffbf82fa5d3b459834f7dbefb9",
           "reasons": [
             "sharedGenre",
@@ -15754,17 +15769,6 @@
             "samePlatform"
           ],
           "score": 0.362922
-        },
-        {
-          "id": "family-446006ba29e26c95d3445d5ee93c0629a369ced750a8dde278661a4de6cab18f",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier"
-          ],
-          "score": 0.353567
         },
         {
           "id": "family-2ffe83ab79f3b8b996fac38ac949f1720162ed3b28ced1b04c1fd8efde963d61",
@@ -16439,16 +16443,6 @@
           "score": 0.098639
         },
         {
-          "id": "family-21150f16ba783d555aa672d3e2a83a3707e0ba3ab9042aea987f2821437fa61c",
-          "reasons": [
-            "sharedGenre",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.09316
-        },
-        {
           "id": "family-452d2127c0cdfefa4506a2ab7f62a06d2b299cebcf72da22a85b51a0d569c5a3",
           "reasons": [
             "sharedGenre",
@@ -16477,6 +16471,15 @@
             "samePlatform"
           ],
           "score": 0.08535
+        },
+        {
+          "id": "family-e06929756cab25142590dec7bae8f10e70297c80249a871e4533baaedfc1e27a",
+          "reasons": [
+            "sharedGenre",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.078981
         }
       ],
       "sameMode": [],
@@ -21852,6 +21855,17 @@
     "family-1154990fe69b03632c52b3e25ef2b5173b0e10d37bf010fe00bca0e1407304e1": {
       "discover": [
         {
+          "id": "family-446006ba29e26c95d3445d5ee93c0629a369ced750a8dde278661a4de6cab18f",
+          "reasons": [
+            "sharedGenre",
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.39
+        },
+        {
           "id": "family-242baec569b5c3c223f6fb460abe5687d16708836950e98a8b0be617aad7c602",
           "reasons": [
             "sharedGenre",
@@ -21861,7 +21875,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.37696
+          "score": 0.286232
         },
         {
           "id": "family-2cdb48eb7d49d1a7c94264eca22c48d3608c87929ede1429e7c3ae133e2d185a",
@@ -21873,18 +21887,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.289119
-        },
-        {
-          "id": "family-446006ba29e26c95d3445d5ee93c0629a369ced750a8dde278661a4de6cab18f",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.262639
+          "score": 0.263024
         },
         {
           "id": "family-790f371fcd22dca3ed9d62bd4a6ac8d94a4a1296eb2ef4abb2ce1744142806d2",
@@ -21895,7 +21898,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.256657
+          "score": 0.249018
         },
         {
           "id": "family-6a08b2471ed7a61896f6b515b6c8abc864550ddfab93b8aee5fa8180e5259158",
@@ -21907,19 +21910,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.25557
-        },
-        {
-          "id": "family-61b316d310e3cb14c965ef4c9672435019fadb0d9fb07a74e7f20e0b3053d860",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.240444
+          "score": 0.247931
         },
         {
           "id": "family-be2c37dc91c8d39b74c20234ce981a9feb5387f8d87460e48b311f84bddeebe1",
@@ -21932,6 +21923,18 @@
             "samePlatform"
           ],
           "score": 0.235999
+        },
+        {
+          "id": "family-61b316d310e3cb14c965ef4c9672435019fadb0d9fb07a74e7f20e0b3053d860",
+          "reasons": [
+            "sharedGenre",
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.235897
         },
         {
           "id": "family-ce2fa162f7a8f7d13fdf6af00b759e44db9cdad021322f5041f074429b4cd4af",
@@ -21953,7 +21956,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.223674
+          "score": 0.216035
         },
         {
           "id": "family-3470db5a5a3f9f9684cb953ef35a09ac272e77978ff80fd34a09f3e9fd13111c",
@@ -21993,6 +21996,17 @@
       ],
       "sameMode": [
         {
+          "id": "family-446006ba29e26c95d3445d5ee93c0629a369ced750a8dde278661a4de6cab18f",
+          "reasons": [
+            "sharedGenre",
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.39
+        },
+        {
           "id": "family-242baec569b5c3c223f6fb460abe5687d16708836950e98a8b0be617aad7c602",
           "reasons": [
             "sharedGenre",
@@ -22026,17 +22040,6 @@
             "samePlatform"
           ],
           "score": 0.366
-        },
-        {
-          "id": "family-446006ba29e26c95d3445d5ee93c0629a369ced750a8dde278661a4de6cab18f",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.365
         },
         {
           "id": "family-6a08b2471ed7a61896f6b515b6c8abc864550ddfab93b8aee5fa8180e5259158",
@@ -22133,6 +22136,17 @@
       ],
       "similar": [
         {
+          "id": "family-446006ba29e26c95d3445d5ee93c0629a369ced750a8dde278661a4de6cab18f",
+          "reasons": [
+            "sharedGenre",
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.39
+        },
+        {
           "id": "family-242baec569b5c3c223f6fb460abe5687d16708836950e98a8b0be617aad7c602",
           "reasons": [
             "sharedGenre",
@@ -22166,17 +22180,6 @@
             "samePlatform"
           ],
           "score": 0.366
-        },
-        {
-          "id": "family-446006ba29e26c95d3445d5ee93c0629a369ced750a8dde278661a4de6cab18f",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.365
         },
         {
           "id": "family-6a08b2471ed7a61896f6b515b6c8abc864550ddfab93b8aee5fa8180e5259158",
@@ -29249,16 +29252,15 @@
           "score": 0.220193
         },
         {
-          "id": "family-a18137831c0ae2d1770925d6d30587953977b36b014d298d565a248a76be4af3",
+          "id": "family-28614695a6c63967fcd06ea40679bd1308f3f0271602d262e6c57413f2e4950c",
           "reasons": [
-            "samePublisher",
             "sharedPlayerMode",
             "closeReleaseEra",
             "sharedKeywords",
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.208505
+          "score": 0.215554
         }
       ],
       "sameMode": [
@@ -30825,7 +30827,7 @@
           "score": 0.240353
         },
         {
-          "id": "family-446006ba29e26c95d3445d5ee93c0629a369ced750a8dde278661a4de6cab18f",
+          "id": "family-5c608a926921804ae20e14edc8833b05cf09d2fbe9b37e50201d90575b652a32",
           "reasons": [
             "sharedGenre",
             "sharedPlayerMode",
@@ -30834,7 +30836,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.23979
+          "score": 0.23896
         }
       ],
       "sameMode": [
@@ -32967,16 +32969,6 @@
           "score": 0.095423
         },
         {
-          "id": "family-21150f16ba783d555aa672d3e2a83a3707e0ba3ab9042aea987f2821437fa61c",
-          "reasons": [
-            "sharedGenre",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.091153
-        },
-        {
           "id": "family-bf6f8d21b3e3627612f70753795b32239a90c1d7bcf43e7a5114416cdbaf3002",
           "reasons": [
             "sharedGenre",
@@ -33004,6 +32996,16 @@
             "samePlatform"
           ],
           "score": 0.08535
+        },
+        {
+          "id": "family-67fc405833a9ae0baa7b95aff817e8c5ea5bc2a97933107429d4b03fd72fc6f4",
+          "reasons": [
+            "sharedGenre",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.082179
         }
       ],
       "sameMode": [],
@@ -35494,6 +35496,17 @@
           "score": 0.342369
         },
         {
+          "id": "family-b9da3408e29dfbdec99ec6c1f5ab38011939e85f27139d4ecb2c1122a8d547dd",
+          "reasons": [
+            "sharedGenre",
+            "samePublisher",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.323102
+        },
+        {
           "id": "family-f09ead31d733c273e4b880f7961812ff7c01a2259aece29df75ee38c66ba251e",
           "reasons": [
             "sharedGenre",
@@ -35557,17 +35570,6 @@
             "samePlatform"
           ],
           "score": 0.294008
-        },
-        {
-          "id": "family-b9da3408e29dfbdec99ec6c1f5ab38011939e85f27139d4ecb2c1122a8d547dd",
-          "reasons": [
-            "sharedGenre",
-            "samePublisher",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.293102
         },
         {
           "id": "family-88890d52017081efa31367ed2e2a38bf29482b60451caab6d1d079d59054d510",
@@ -37555,18 +37557,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.324023
-        },
-        {
-          "id": "family-d826bfab572633aee65c66902d497df8df3d4ba3611148f8ef74dd7858084314",
-          "reasons": [
-            "sharedGenre",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.186875
+          "score": 0.354023
         },
         {
           "id": "family-47a44135674331a8c7308fc780ead5dbdaae29953cf164ceb1079d938dd7d9d6",
@@ -37577,28 +37568,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.169722
-        },
-        {
-          "id": "family-4270e5a2436244dd355f3fb52e64e3e6bfcbe4fa8a0a24f0afc08653fbd7e8ce",
-          "reasons": [
-            "sharedGenre",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.165027
-        },
-        {
-          "id": "family-b7407705df99c4b9de7ba28f16a230a74f2fdbd3e60cda5e703e31a9d2a8cd1f",
-          "reasons": [
-            "sharedGenre",
-            "closeReleaseEra",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.14287
+          "score": 0.199722
         },
         {
           "id": "family-aabdb9d3bf8bcd482fe90e7a7e7abefb7bb88024201524a929cc0b1a6baefcd6",
@@ -37609,58 +37579,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.130673
-        },
-        {
-          "id": "family-6b4650b4dc3751451aad166a9b90e26aac0c06ae3728207308fca61c75c53fae",
-          "reasons": [
-            "sharedGenre",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.129917
-        },
-        {
-          "id": "family-cfd37f7d8d338b9376168937baa4132a0622576ca49cc6216539aa1bd1ae8cad",
-          "reasons": [
-            "sharedGenre",
-            "closeReleaseEra",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.127185
-        },
-        {
-          "id": "family-e09d986dc07e41aef87233bffdcd43d1d08373215ef53f974fe88501ca1ac09c",
-          "reasons": [
-            "sharedGenre",
-            "closeReleaseEra",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.121
-        },
-        {
-          "id": "family-612b2c7054224dadfca5124e5ddc3406e1fb33c1b0ca7fad97d0eb0e69cdd4d1",
-          "reasons": [
-            "sharedGenre",
-            "closeReleaseEra",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.114912
-        },
-        {
-          "id": "family-c96e4e807cf6499bed5efddf6f506a5e84fb527a137245927ff563fb588d001a",
-          "reasons": [
-            "sharedGenre",
-            "closeReleaseEra",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.112556
+          "score": 0.166886
         },
         {
           "id": "family-452d2127c0cdfefa4506a2ab7f62a06d2b299cebcf72da22a85b51a0d569c5a3",
@@ -37671,7 +37590,90 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.109291
+          "score": 0.163735
+        },
+        {
+          "id": "family-6b4650b4dc3751451aad166a9b90e26aac0c06ae3728207308fca61c75c53fae",
+          "reasons": [
+            "sharedGenre",
+            "closeReleaseEra",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.159917
+        },
+        {
+          "id": "family-c96e4e807cf6499bed5efddf6f506a5e84fb527a137245927ff563fb588d001a",
+          "reasons": [
+            "sharedGenre",
+            "closeReleaseEra",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.153148
+        },
+        {
+          "id": "family-13bc61f4bdb4908e8232d3aba9359810b8d0f6fa89fda4a85f77c4fe9689c250",
+          "reasons": [
+            "sharedGenre",
+            "closeReleaseEra",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.139186
+        },
+        {
+          "id": "family-c632e95f8216d95bbea0b828f7b2983d096770f70cbf97ff98913ab940b41fa3",
+          "reasons": [
+            "sharedGenre",
+            "closeReleaseEra",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.139186
+        },
+        {
+          "id": "family-e01a4caa2a573ed09ab85cd6bb6ed5d57b4e22c1bd51af67ca4f4b526de78e57",
+          "reasons": [
+            "sharedGenre",
+            "closeReleaseEra",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.138139
+        },
+        {
+          "id": "family-d826bfab572633aee65c66902d497df8df3d4ba3611148f8ef74dd7858084314",
+          "reasons": [
+            "sharedGenre",
+            "closeReleaseEra",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.133857
+        },
+        {
+          "id": "family-d4faef0341cb4d6ae8bed40464ba44ed9083a3d629683d3a53aad63da34080cc",
+          "reasons": [
+            "sharedGenre",
+            "closeReleaseEra",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.12718
+        },
+        {
+          "id": "family-708e52f3679d17110bfab8f52800301e9a3bffa82db7b4e94ca7e65305437d33",
+          "reasons": [
+            "sharedGenre",
+            "closeReleaseEra",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.126255
         }
       ],
       "sameMode": [],
@@ -37685,7 +37687,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.324023
+          "score": 0.354023
         },
         {
           "id": "family-47a44135674331a8c7308fc780ead5dbdaae29953cf164ceb1079d938dd7d9d6",
@@ -37696,18 +37698,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.3115
-        },
-        {
-          "id": "family-d826bfab572633aee65c66902d497df8df3d4ba3611148f8ef74dd7858084314",
-          "reasons": [
-            "sharedGenre",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.265301
+          "score": 0.3415
         },
         {
           "id": "family-6b4650b4dc3751451aad166a9b90e26aac0c06ae3728207308fca61c75c53fae",
@@ -37718,50 +37709,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.261606
-        },
-        {
-          "id": "family-4270e5a2436244dd355f3fb52e64e3e6bfcbe4fa8a0a24f0afc08653fbd7e8ce",
-          "reasons": [
-            "sharedGenre",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.25644
-        },
-        {
-          "id": "family-fb47a9497b447b1c6b41900d7c7a35f1208b623ef2cc77858374ae80194caee5",
-          "reasons": [
-            "sharedGenre",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.250551
-        },
-        {
-          "id": "family-95718b85fc26b86267019e6bfdd300084248fc5f17a85e4cede57cfa97ad4a11",
-          "reasons": [
-            "sharedGenre",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.250303
-        },
-        {
-          "id": "family-5ec85e05524f74a6c242fc57c13b6fde04b54a5b50cc221e7f609bd5862c1d80",
-          "reasons": [
-            "sharedGenre",
-            "closeReleaseEra",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.25
+          "score": 0.291606
         },
         {
           "id": "family-13bc61f4bdb4908e8232d3aba9359810b8d0f6fa89fda4a85f77c4fe9689c250",
@@ -37771,7 +37719,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.234667
+          "score": 0.264667
         },
         {
           "id": "family-c632e95f8216d95bbea0b828f7b2983d096770f70cbf97ff98913ab940b41fa3",
@@ -37781,7 +37729,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.234667
+          "score": 0.264667
         },
         {
           "id": "family-6f739b6d959882aa7797b80e08142e83ff9b2f065ce829ee5f3012e9d67f5516",
@@ -37792,17 +37740,70 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.23294
+          "score": 0.26294
         },
         {
-          "id": "family-f5bbe7354a8323e4d5d05cd37aef2cda9f25464be7aad8f497aa27220eaa6f44",
+          "id": "family-452d2127c0cdfefa4506a2ab7f62a06d2b299cebcf72da22a85b51a0d569c5a3",
+          "reasons": [
+            "sharedGenre",
+            "closeReleaseEra",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.261513
+        },
+        {
+          "id": "family-899908425c7c84090878f970f1fe681a86ffaeb970baa7b0852386e7f7a23ae5",
+          "reasons": [
+            "sharedGenre",
+            "closeReleaseEra",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.255877
+        },
+        {
+          "id": "family-708e52f3679d17110bfab8f52800301e9a3bffa82db7b4e94ca7e65305437d33",
           "reasons": [
             "sharedGenre",
             "closeReleaseEra",
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.232
+          "score": 0.252667
+        },
+        {
+          "id": "family-aabdb9d3bf8bcd482fe90e7a7e7abefb7bb88024201524a929cc0b1a6baefcd6",
+          "reasons": [
+            "sharedGenre",
+            "closeReleaseEra",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.252645
+        },
+        {
+          "id": "family-9fffeac0a1c47623ba507a067f4c0cbee132f7365ab5b0208bbcccbfffa89b06",
+          "reasons": [
+            "sharedGenre",
+            "closeReleaseEra",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.244
+        },
+        {
+          "id": "family-adb8c0bf8267c440aec0e84794c11470621a4e637bff4c7b6b7685929ed5446b",
+          "reasons": [
+            "sharedGenre",
+            "closeReleaseEra",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.244
         }
       ]
     },
@@ -41857,7 +41858,7 @@
           "score": 0.177208
         },
         {
-          "id": "family-dc0cac7be3c439ebde8a4206cf943717019b12abe4bf195f77f065b2007e4263",
+          "id": "family-28614695a6c63967fcd06ea40679bd1308f3f0271602d262e6c57413f2e4950c",
           "reasons": [
             "sharedGenre",
             "sharedPlayerMode",
@@ -41866,7 +41867,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.173886
+          "score": 0.176512
         }
       ],
       "sameMode": [
@@ -47209,7 +47210,7 @@
     "family-28614695a6c63967fcd06ea40679bd1308f3f0271602d262e6c57413f2e4950c": {
       "discover": [
         {
-          "id": "family-8c0226f7e1f7a98f773a6296f08a40ef4d2c2d56b6050204d4efb6743a2b4542",
+          "id": "family-36d79d12398de60f608f8e122c0567d093b72f3619d1f3f3fa324a4e40d711f7",
           "reasons": [
             "sharedGenre",
             "sharedPlayerMode",
@@ -47218,65 +47219,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.352006
-        },
-        {
-          "id": "family-4270e5a2436244dd355f3fb52e64e3e6bfcbe4fa8a0a24f0afc08653fbd7e8ce",
-          "reasons": [
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.250748
-        },
-        {
-          "id": "family-ce2fa162f7a8f7d13fdf6af00b759e44db9cdad021322f5041f074429b4cd4af",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.248482
-        },
-        {
-          "id": "family-3fde5be78272a014911e8662881871241bae72937b37bd82af0a11ec331f79f9",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.244395
-        },
-        {
-          "id": "family-5ec85e05524f74a6c242fc57c13b6fde04b54a5b50cc221e7f609bd5862c1d80",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.234468
-        },
-        {
-          "id": "family-ee2feac2e88e53a2e3c94ecf06bea3ff08825a22bb2195c4d05f10b81c6a65f9",
-          "reasons": [
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.212981
+          "score": 0.332975
         },
         {
           "id": "family-c632e95f8216d95bbea0b828f7b2983d096770f70cbf97ff98913ab940b41fa3",
@@ -47288,22 +47231,32 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.202701
+          "score": 0.247964
         },
         {
-          "id": "family-fb47a9497b447b1c6b41900d7c7a35f1208b623ef2cc77858374ae80194caee5",
+          "id": "family-4270e5a2436244dd355f3fb52e64e3e6bfcbe4fa8a0a24f0afc08653fbd7e8ce",
+          "reasons": [
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.238635
+        },
+        {
+          "id": "family-9acbe8c81c5ffb805073d840b7c93fc808c2777810ddd8ffe41fd0406c3991d3",
           "reasons": [
             "sharedGenre",
             "sharedPlayerMode",
             "closeReleaseEra",
-            "sharedKeywords",
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.201536
+          "score": 0.233926
         },
         {
-          "id": "family-1923a38568fdb60f0f8c4ae7795c6ff9776e16242ad3ad33e8d4476e71cf016b",
+          "id": "family-2bb78f743a3430b74aaa44eada214e0f01bcc63209484122ac96c015be1018d4",
           "reasons": [
             "sharedPlayerMode",
             "closeReleaseEra",
@@ -47311,31 +47264,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.197925
-        },
-        {
-          "id": "family-242baec569b5c3c223f6fb460abe5687d16708836950e98a8b0be617aad7c602",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.197016
-        },
-        {
-          "id": "family-36d79d12398de60f608f8e122c0567d093b72f3619d1f3f3fa324a4e40d711f7",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.19083
+          "score": 0.226403
         },
         {
           "id": "family-06bda99215a9d23acfd65ecba2c13fd5192870fde61f06545ad98b682bade437",
@@ -47346,11 +47275,140 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.189489
+          "score": 0.217656
+        },
+        {
+          "id": "family-e01a4caa2a573ed09ab85cd6bb6ed5d57b4e22c1bd51af67ca4f4b526de78e57",
+          "reasons": [
+            "sharedGenre",
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.214099
+        },
+        {
+          "id": "family-3fde5be78272a014911e8662881871241bae72937b37bd82af0a11ec331f79f9",
+          "reasons": [
+            "sharedGenre",
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.211028
+        },
+        {
+          "id": "family-8c0226f7e1f7a98f773a6296f08a40ef4d2c2d56b6050204d4efb6743a2b4542",
+          "reasons": [
+            "sharedGenre",
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.205284
+        },
+        {
+          "id": "family-ce2fa162f7a8f7d13fdf6af00b759e44db9cdad021322f5041f074429b4cd4af",
+          "reasons": [
+            "sharedGenre",
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.200982
+        },
+        {
+          "id": "family-5ec85e05524f74a6c242fc57c13b6fde04b54a5b50cc221e7f609bd5862c1d80",
+          "reasons": [
+            "sharedGenre",
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.193784
+        },
+        {
+          "id": "family-1923a38568fdb60f0f8c4ae7795c6ff9776e16242ad3ad33e8d4476e71cf016b",
+          "reasons": [
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.193729
         }
       ],
       "sameMode": [
         {
+          "id": "family-36d79d12398de60f608f8e122c0567d093b72f3619d1f3f3fa324a4e40d711f7",
+          "reasons": [
+            "sharedGenre",
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.332975
+        },
+        {
+          "id": "family-e01a4caa2a573ed09ab85cd6bb6ed5d57b4e22c1bd51af67ca4f4b526de78e57",
+          "reasons": [
+            "sharedGenre",
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.329
+        },
+        {
+          "id": "family-2bb78f743a3430b74aaa44eada214e0f01bcc63209484122ac96c015be1018d4",
+          "reasons": [
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.326028
+        },
+        {
+          "id": "family-06bda99215a9d23acfd65ecba2c13fd5192870fde61f06545ad98b682bade437",
+          "reasons": [
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.3246
+        },
+        {
+          "id": "family-c632e95f8216d95bbea0b828f7b2983d096770f70cbf97ff98913ab940b41fa3",
+          "reasons": [
+            "sharedGenre",
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.323367
+        },
+        {
           "id": "family-8c0226f7e1f7a98f773a6296f08a40ef4d2c2d56b6050204d4efb6743a2b4542",
           "reasons": [
             "sharedGenre",
@@ -47360,7 +47418,29 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.352006
+          "score": 0.322006
+        },
+        {
+          "id": "family-6f739b6d959882aa7797b80e08142e83ff9b2f065ce829ee5f3012e9d67f5516",
+          "reasons": [
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.321716
+        },
+        {
+          "id": "family-a4d087e887d2deda124986de7ee2c0b569f23d4f22726989093fd99e11afb731",
+          "reasons": [
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.320602
         },
         {
           "id": "family-3fde5be78272a014911e8662881871241bae72937b37bd82af0a11ec331f79f9",
@@ -47372,7 +47452,18 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.349727
+          "score": 0.319727
+        },
+        {
+          "id": "family-9acbe8c81c5ffb805073d840b7c93fc808c2777810ddd8ffe41fd0406c3991d3",
+          "reasons": [
+            "sharedGenre",
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.318667
         },
         {
           "id": "family-4270e5a2436244dd355f3fb52e64e3e6bfcbe4fa8a0a24f0afc08653fbd7e8ce",
@@ -47383,22 +47474,10 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.348162
+          "score": 0.318162
         },
         {
-          "id": "family-5ec85e05524f74a6c242fc57c13b6fde04b54a5b50cc221e7f609bd5862c1d80",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.335929
-        },
-        {
-          "id": "family-ee2feac2e88e53a2e3c94ecf06bea3ff08825a22bb2195c4d05f10b81c6a65f9",
+          "id": "family-1923a38568fdb60f0f8c4ae7795c6ff9776e16242ad3ad33e8d4476e71cf016b",
           "reasons": [
             "sharedPlayerMode",
             "closeReleaseEra",
@@ -47406,94 +47485,69 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.324386
-        },
-        {
-          "id": "family-242baec569b5c3c223f6fb460abe5687d16708836950e98a8b0be617aad7c602",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.316662
-        },
-        {
-          "id": "family-ce2fa162f7a8f7d13fdf6af00b759e44db9cdad021322f5041f074429b4cd4af",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.3164
-        },
-        {
-          "id": "family-f03059010e44ac244f2a1ff58d85789ff47787d9ac2e8b60cd74e2f782de70c0",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.313523
-        },
-        {
-          "id": "family-612b2c7054224dadfca5124e5ddc3406e1fb33c1b0ca7fad97d0eb0e69cdd4d1",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.313441
-        },
-        {
-          "id": "family-e366505b922f9a618b2a8aecc0f023b763feb2bac25729cceef8a89d9e481664",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.311921
-        },
-        {
-          "id": "family-36d79d12398de60f608f8e122c0567d093b72f3619d1f3f3fa324a4e40d711f7",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.302975
-        },
-        {
-          "id": "family-fb47a9497b447b1c6b41900d7c7a35f1208b623ef2cc77858374ae80194caee5",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.301124
+          "score": 0.315174
         }
       ],
       "similar": [
         {
+          "id": "family-36d79d12398de60f608f8e122c0567d093b72f3619d1f3f3fa324a4e40d711f7",
+          "reasons": [
+            "sharedGenre",
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.332975
+        },
+        {
+          "id": "family-e01a4caa2a573ed09ab85cd6bb6ed5d57b4e22c1bd51af67ca4f4b526de78e57",
+          "reasons": [
+            "sharedGenre",
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.329
+        },
+        {
+          "id": "family-2bb78f743a3430b74aaa44eada214e0f01bcc63209484122ac96c015be1018d4",
+          "reasons": [
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.326028
+        },
+        {
+          "id": "family-06bda99215a9d23acfd65ecba2c13fd5192870fde61f06545ad98b682bade437",
+          "reasons": [
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.3246
+        },
+        {
+          "id": "family-c632e95f8216d95bbea0b828f7b2983d096770f70cbf97ff98913ab940b41fa3",
+          "reasons": [
+            "sharedGenre",
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.323367
+        },
+        {
           "id": "family-8c0226f7e1f7a98f773a6296f08a40ef4d2c2d56b6050204d4efb6743a2b4542",
           "reasons": [
             "sharedGenre",
@@ -47503,7 +47557,29 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.352006
+          "score": 0.322006
+        },
+        {
+          "id": "family-6f739b6d959882aa7797b80e08142e83ff9b2f065ce829ee5f3012e9d67f5516",
+          "reasons": [
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.321716
+        },
+        {
+          "id": "family-a4d087e887d2deda124986de7ee2c0b569f23d4f22726989093fd99e11afb731",
+          "reasons": [
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.320602
         },
         {
           "id": "family-3fde5be78272a014911e8662881871241bae72937b37bd82af0a11ec331f79f9",
@@ -47515,7 +47591,18 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.349727
+          "score": 0.319727
+        },
+        {
+          "id": "family-9acbe8c81c5ffb805073d840b7c93fc808c2777810ddd8ffe41fd0406c3991d3",
+          "reasons": [
+            "sharedGenre",
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.318667
         },
         {
           "id": "family-4270e5a2436244dd355f3fb52e64e3e6bfcbe4fa8a0a24f0afc08653fbd7e8ce",
@@ -47526,22 +47613,10 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.348162
+          "score": 0.318162
         },
         {
-          "id": "family-5ec85e05524f74a6c242fc57c13b6fde04b54a5b50cc221e7f609bd5862c1d80",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.335929
-        },
-        {
-          "id": "family-ee2feac2e88e53a2e3c94ecf06bea3ff08825a22bb2195c4d05f10b81c6a65f9",
+          "id": "family-1923a38568fdb60f0f8c4ae7795c6ff9776e16242ad3ad33e8d4476e71cf016b",
           "reasons": [
             "sharedPlayerMode",
             "closeReleaseEra",
@@ -47549,90 +47624,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.324386
-        },
-        {
-          "id": "family-242baec569b5c3c223f6fb460abe5687d16708836950e98a8b0be617aad7c602",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.316662
-        },
-        {
-          "id": "family-ce2fa162f7a8f7d13fdf6af00b759e44db9cdad021322f5041f074429b4cd4af",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.3164
-        },
-        {
-          "id": "family-f03059010e44ac244f2a1ff58d85789ff47787d9ac2e8b60cd74e2f782de70c0",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.313523
-        },
-        {
-          "id": "family-612b2c7054224dadfca5124e5ddc3406e1fb33c1b0ca7fad97d0eb0e69cdd4d1",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.313441
-        },
-        {
-          "id": "family-e366505b922f9a618b2a8aecc0f023b763feb2bac25729cceef8a89d9e481664",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.311921
-        },
-        {
-          "id": "family-36d79d12398de60f608f8e122c0567d093b72f3619d1f3f3fa324a4e40d711f7",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.302975
-        },
-        {
-          "id": "family-fb47a9497b447b1c6b41900d7c7a35f1208b623ef2cc77858374ae80194caee5",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.301124
+          "score": 0.315174
         }
       ]
     },
@@ -52579,6 +52571,17 @@
           "score": 0.244833
         },
         {
+          "id": "family-446006ba29e26c95d3445d5ee93c0629a369ced750a8dde278661a4de6cab18f",
+          "reasons": [
+            "sharedGenre",
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.240833
+        },
+        {
           "id": "family-33cc638c573fd8da7c47af90847f95131eb0aef8c0065fb701f03eb26d8a53bf",
           "reasons": [
             "sharedGenre",
@@ -52620,18 +52623,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.229741
-        },
-        {
-          "id": "family-446006ba29e26c95d3445d5ee93c0629a369ced750a8dde278661a4de6cab18f",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.223472
+          "score": 0.227018
         },
         {
           "id": "family-385d3a07ed3da0e00419f30b68fdb61102912400739e374b1fbb034fcdd5878f",
@@ -52645,7 +52637,7 @@
           "score": 0.211444
         },
         {
-          "id": "family-61b316d310e3cb14c965ef4c9672435019fadb0d9fb07a74e7f20e0b3053d860",
+          "id": "family-79be1502193f9c560a94a791352fe0d20eeb4588807dddf1b8eae01919c250b3",
           "reasons": [
             "sharedGenre",
             "sharedPlayerMode",
@@ -52653,7 +52645,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.208654
+          "score": 0.207482
         },
         {
           "id": "family-e9e7bb6af52d32c79bf6a24a6704193d7128ef01d07240c70d716eb4cdb7d10a",
@@ -52703,6 +52695,17 @@
           "score": 0.366
         },
         {
+          "id": "family-446006ba29e26c95d3445d5ee93c0629a369ced750a8dde278661a4de6cab18f",
+          "reasons": [
+            "sharedGenre",
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.36
+        },
+        {
           "id": "family-790f371fcd22dca3ed9d62bd4a6ac8d94a4a1296eb2ef4abb2ce1744142806d2",
           "reasons": [
             "sharedGenre",
@@ -52745,17 +52748,6 @@
             "samePlatform"
           ],
           "score": 0.340046
-        },
-        {
-          "id": "family-446006ba29e26c95d3445d5ee93c0629a369ced750a8dde278661a4de6cab18f",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.335
         },
         {
           "id": "family-385d3a07ed3da0e00419f30b68fdb61102912400739e374b1fbb034fcdd5878f",
@@ -52838,6 +52830,17 @@
           "score": 0.366
         },
         {
+          "id": "family-446006ba29e26c95d3445d5ee93c0629a369ced750a8dde278661a4de6cab18f",
+          "reasons": [
+            "sharedGenre",
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.36
+        },
+        {
           "id": "family-790f371fcd22dca3ed9d62bd4a6ac8d94a4a1296eb2ef4abb2ce1744142806d2",
           "reasons": [
             "sharedGenre",
@@ -52880,17 +52883,6 @@
             "samePlatform"
           ],
           "score": 0.340046
-        },
-        {
-          "id": "family-446006ba29e26c95d3445d5ee93c0629a369ced750a8dde278661a4de6cab18f",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.335
         },
         {
           "id": "family-385d3a07ed3da0e00419f30b68fdb61102912400739e374b1fbb034fcdd5878f",
@@ -58422,13 +58414,23 @@
           "score": 0.194414
         },
         {
-          "id": "family-b9da3408e29dfbdec99ec6c1f5ab38011939e85f27139d4ecb2c1122a8d547dd",
+          "id": "family-4925193c64ede978b97cc414e444ce44985610772a8ab42e40cc66afad89aa8f",
           "reasons": [
             "sharedGenre",
+            "sharedKeywords",
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.165323
+          "score": 0.15834
+        },
+        {
+          "id": "family-4d9e5bc876c798b3863f823f3be50fcc8618dca80884ad8f435b79d266ef7245",
+          "reasons": [
+            "sharedGenre",
+            "closeReleaseEra",
+            "sameTier"
+          ],
+          "score": 0.152204
         },
         {
           "id": "family-b29e50089b883ebd2cc6d0066e02f3fab56ea9303b07e970564c387ba59e81f5",
@@ -58490,15 +58492,6 @@
             "samePlatform"
           ],
           "score": 0.106358
-        },
-        {
-          "id": "family-1bd84c3c4407e333c99ee1ea8a4523d83a3d732fce3eccddbfaf6d2f4d264dba",
-          "reasons": [
-            "sharedGenre",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.091222
         }
       ],
       "sameMode": [],
@@ -68167,15 +68160,6 @@
           "score": 0.08765
         },
         {
-          "id": "family-21150f16ba783d555aa672d3e2a83a3707e0ba3ab9042aea987f2821437fa61c",
-          "reasons": [
-            "sharedGenre",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.086643
-        },
-        {
           "id": "family-d4faef0341cb4d6ae8bed40464ba44ed9083a3d629683d3a53aad63da34080cc",
           "reasons": [
             "sharedGenre",
@@ -68201,6 +68185,15 @@
             "samePlatform"
           ],
           "score": 0.081586
+        },
+        {
+          "id": "family-bf6f8d21b3e3627612f70753795b32239a90c1d7bcf43e7a5114416cdbaf3002",
+          "reasons": [
+            "sharedGenre",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.079245
         }
       ],
       "sameMode": [],
@@ -72094,18 +72087,6 @@
           "score": 0.261466
         },
         {
-          "id": "family-28614695a6c63967fcd06ea40679bd1308f3f0271602d262e6c57413f2e4950c",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.250609
-        },
-        {
           "id": "family-a4d087e887d2deda124986de7ee2c0b569f23d4f22726989093fd99e11afb731",
           "reasons": [
             "sharedGenre",
@@ -72141,6 +72122,17 @@
           "score": 0.233319
         },
         {
+          "id": "family-4270e5a2436244dd355f3fb52e64e3e6bfcbe4fa8a0a24f0afc08653fbd7e8ce",
+          "reasons": [
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.228567
+        },
+        {
           "id": "family-4c3134d394bce29c974d777654ecddf19146416723b5e4c126a6e0c846919c55",
           "reasons": [
             "sharedGenre",
@@ -72164,17 +72156,6 @@
           "score": 0.221668
         },
         {
-          "id": "family-4270e5a2436244dd355f3fb52e64e3e6bfcbe4fa8a0a24f0afc08653fbd7e8ce",
-          "reasons": [
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.221614
-        },
-        {
           "id": "family-5ec85e05524f74a6c242fc57c13b6fde04b54a5b50cc221e7f609bd5862c1d80",
           "reasons": [
             "sharedGenre",
@@ -72196,6 +72177,18 @@
             "samePlatform"
           ],
           "score": 0.218333
+        },
+        {
+          "id": "family-28614695a6c63967fcd06ea40679bd1308f3f0271602d262e6c57413f2e4950c",
+          "reasons": [
+            "sharedGenre",
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.217985
         }
       ],
       "sameMode": [
@@ -72248,18 +72241,6 @@
           "score": 0.355005
         },
         {
-          "id": "family-28614695a6c63967fcd06ea40679bd1308f3f0271602d262e6c57413f2e4950c",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.349727
-        },
-        {
           "id": "family-ca7a4ef2a400fb2a0a943e120fe396ba63deee1e240678845cd425e1057a8a9d",
           "reasons": [
             "sharedGenre",
@@ -72338,6 +72319,17 @@
             "samePlatform"
           ],
           "score": 0.332
+        },
+        {
+          "id": "family-06ef877b6e62e44c332431cc9f1bc04f0e7d9e42393062f2ed2619aabec6c864",
+          "reasons": [
+            "sharedGenre",
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.33
         }
       ],
       "similar": [
@@ -72390,18 +72382,6 @@
           "score": 0.355005
         },
         {
-          "id": "family-28614695a6c63967fcd06ea40679bd1308f3f0271602d262e6c57413f2e4950c",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.349727
-        },
-        {
           "id": "family-ca7a4ef2a400fb2a0a943e120fe396ba63deee1e240678845cd425e1057a8a9d",
           "reasons": [
             "sharedGenre",
@@ -72480,6 +72460,17 @@
             "samePlatform"
           ],
           "score": 0.332
+        },
+        {
+          "id": "family-06ef877b6e62e44c332431cc9f1bc04f0e7d9e42393062f2ed2619aabec6c864",
+          "reasons": [
+            "sharedGenre",
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.33
         }
       ]
     },
@@ -75877,17 +75868,6 @@
           "score": 0.260926
         },
         {
-          "id": "family-28614695a6c63967fcd06ea40679bd1308f3f0271602d262e6c57413f2e4950c",
-          "reasons": [
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.252388
-        },
-        {
           "id": "family-9ada33fdf388132ae0ca6c07a46a45f7849c42e84046a6216826a89e01b2e7ab",
           "reasons": [
             "sharedGenre",
@@ -75898,6 +75878,17 @@
             "samePlatform"
           ],
           "score": 0.248851
+        },
+        {
+          "id": "family-3fde5be78272a014911e8662881871241bae72937b37bd82af0a11ec331f79f9",
+          "reasons": [
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.243104
         },
         {
           "id": "family-bfcd91577b42333b9c759c43566a8985a067687d86310f35136dd3655aa6a1f2",
@@ -75935,17 +75926,6 @@
           "score": 0.229319
         },
         {
-          "id": "family-ee2feac2e88e53a2e3c94ecf06bea3ff08825a22bb2195c4d05f10b81c6a65f9",
-          "reasons": [
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.226288
-        },
-        {
           "id": "family-9fffeac0a1c47623ba507a067f4c0cbee132f7365ab5b0208bbcccbfffa89b06",
           "reasons": [
             "sharedGenre",
@@ -75956,6 +75936,18 @@
             "samePlatform"
           ],
           "score": 0.225906
+        },
+        {
+          "id": "family-452d2127c0cdfefa4506a2ab7f62a06d2b299cebcf72da22a85b51a0d569c5a3",
+          "reasons": [
+            "sharedGenre",
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.224702
         }
       ],
       "sameMode": [
@@ -77999,7 +77991,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.41343
+          "score": 0.43843
         },
         {
           "id": "family-1154990fe69b03632c52b3e25ef2b5173b0e10d37bf010fe00bca0e1407304e1",
@@ -78010,7 +78002,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.258056
+          "score": 0.283056
         },
         {
           "id": "family-790f371fcd22dca3ed9d62bd4a6ac8d94a4a1296eb2ef4abb2ce1744142806d2",
@@ -78022,19 +78014,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.238684
-        },
-        {
-          "id": "family-1b82db56c6a803212af101c81a17cefef2d759136dff33eee29f37f5c4cd336b",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.234111
+          "score": 0.263684
         },
         {
           "id": "family-0b06a79882a350f98e706d114f44664c63c7fa175399de1e8ee1a26d8593d624",
@@ -78043,9 +78023,10 @@
             "sharedPlayerMode",
             "closeReleaseEra",
             "sharedKeywords",
-            "sameTier"
+            "sameTier",
+            "samePlatform"
           ],
-          "score": 0.22459
+          "score": 0.24959
         },
         {
           "id": "family-df244704852130f417f3d966ac0ec9c2eab8fe70f597ab926b228c161c796d55",
@@ -78057,7 +78038,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.223856
+          "score": 0.248856
         },
         {
           "id": "family-2cdb48eb7d49d1a7c94264eca22c48d3608c87929ede1429e7c3ae133e2d185a",
@@ -78068,19 +78049,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.22102
-        },
-        {
-          "id": "family-01d60a153a7307d3cc7b5f658b758e770e7a7b0adfe135cb7f35173ae9f78ad7",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.212926
+          "score": 0.24602
         },
         {
           "id": "family-7dd776de4f761ce431847e1711fcc9fa4f3aee6036a099e15d6f897fc2eaae0a",
@@ -78091,7 +78060,19 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.212461
+          "score": 0.237461
+        },
+        {
+          "id": "family-61b316d310e3cb14c965ef4c9672435019fadb0d9fb07a74e7f20e0b3053d860",
+          "reasons": [
+            "sharedGenre",
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.235287
         },
         {
           "id": "family-6a08b2471ed7a61896f6b515b6c8abc864550ddfab93b8aee5fa8180e5259158",
@@ -78103,7 +78084,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.206785
+          "score": 0.231785
         },
         {
           "id": "family-be2c37dc91c8d39b74c20234ce981a9feb5387f8d87460e48b311f84bddeebe1",
@@ -78115,7 +78096,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.202047
+          "score": 0.227047
         },
         {
           "id": "family-c3762986ff030f158a932b5e980628439aa281ffbf82fa5d3b459834f7dbefb9",
@@ -78127,7 +78108,18 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.199709
+          "score": 0.224709
+        },
+        {
+          "id": "family-c7384f114c9a5d3c140d0de953a1d1684c43df1859e1b828dfcbbaee734f4674",
+          "reasons": [
+            "sharedGenre",
+            "sharedPlayerMode",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.215497
         }
       ],
       "sameMode": [
@@ -78141,7 +78133,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.41343
+          "score": 0.43843
         },
         {
           "id": "family-1154990fe69b03632c52b3e25ef2b5173b0e10d37bf010fe00bca0e1407304e1",
@@ -78152,7 +78144,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.365
+          "score": 0.39
         },
         {
           "id": "family-790f371fcd22dca3ed9d62bd4a6ac8d94a4a1296eb2ef4abb2ce1744142806d2",
@@ -78164,7 +78156,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.357851
+          "score": 0.382851
         },
         {
           "id": "family-0b06a79882a350f98e706d114f44664c63c7fa175399de1e8ee1a26d8593d624",
@@ -78173,9 +78165,10 @@
             "sharedPlayerMode",
             "closeReleaseEra",
             "sharedKeywords",
-            "sameTier"
+            "sameTier",
+            "samePlatform"
           ],
-          "score": 0.353567
+          "score": 0.378567
         },
         {
           "id": "family-df244704852130f417f3d966ac0ec9c2eab8fe70f597ab926b228c161c796d55",
@@ -78187,19 +78180,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.35247
-        },
-        {
-          "id": "family-1b82db56c6a803212af101c81a17cefef2d759136dff33eee29f37f5c4cd336b",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.33884
+          "score": 0.37747
         },
         {
           "id": "family-2cdb48eb7d49d1a7c94264eca22c48d3608c87929ede1429e7c3ae133e2d185a",
@@ -78210,7 +78191,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.335
+          "score": 0.36
         },
         {
           "id": "family-385d3a07ed3da0e00419f30b68fdb61102912400739e374b1fbb034fcdd5878f",
@@ -78221,7 +78202,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.32641
+          "score": 0.35141
         },
         {
           "id": "family-61b316d310e3cb14c965ef4c9672435019fadb0d9fb07a74e7f20e0b3053d860",
@@ -78233,7 +78214,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.324165
+          "score": 0.349165
         },
         {
           "id": "family-c3762986ff030f158a932b5e980628439aa281ffbf82fa5d3b459834f7dbefb9",
@@ -78245,7 +78226,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.32289
+          "score": 0.34789
         },
         {
           "id": "family-602b5fb66033eab409dedad22ace5236afa4c6c15cec6bc2dfa41241c563f0d1",
@@ -78257,10 +78238,21 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.319141
+          "score": 0.344141
         },
         {
-          "id": "family-01d60a153a7307d3cc7b5f658b758e770e7a7b0adfe135cb7f35173ae9f78ad7",
+          "id": "family-7dd776de4f761ce431847e1711fcc9fa4f3aee6036a099e15d6f897fc2eaae0a",
+          "reasons": [
+            "sharedGenre",
+            "sharedPlayerMode",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.342846
+        },
+        {
+          "id": "family-be2c37dc91c8d39b74c20234ce981a9feb5387f8d87460e48b311f84bddeebe1",
           "reasons": [
             "sharedGenre",
             "sharedPlayerMode",
@@ -78269,7 +78261,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.318367
+          "score": 0.341306
         }
       ],
       "similar": [
@@ -78283,7 +78275,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.41343
+          "score": 0.43843
         },
         {
           "id": "family-1154990fe69b03632c52b3e25ef2b5173b0e10d37bf010fe00bca0e1407304e1",
@@ -78294,7 +78286,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.365
+          "score": 0.39
         },
         {
           "id": "family-790f371fcd22dca3ed9d62bd4a6ac8d94a4a1296eb2ef4abb2ce1744142806d2",
@@ -78306,7 +78298,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.357851
+          "score": 0.382851
         },
         {
           "id": "family-0b06a79882a350f98e706d114f44664c63c7fa175399de1e8ee1a26d8593d624",
@@ -78315,9 +78307,10 @@
             "sharedPlayerMode",
             "closeReleaseEra",
             "sharedKeywords",
-            "sameTier"
+            "sameTier",
+            "samePlatform"
           ],
-          "score": 0.353567
+          "score": 0.378567
         },
         {
           "id": "family-df244704852130f417f3d966ac0ec9c2eab8fe70f597ab926b228c161c796d55",
@@ -78329,19 +78322,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.35247
-        },
-        {
-          "id": "family-1b82db56c6a803212af101c81a17cefef2d759136dff33eee29f37f5c4cd336b",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.33884
+          "score": 0.37747
         },
         {
           "id": "family-2cdb48eb7d49d1a7c94264eca22c48d3608c87929ede1429e7c3ae133e2d185a",
@@ -78352,7 +78333,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.335
+          "score": 0.36
         },
         {
           "id": "family-385d3a07ed3da0e00419f30b68fdb61102912400739e374b1fbb034fcdd5878f",
@@ -78363,7 +78344,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.32641
+          "score": 0.35141
         },
         {
           "id": "family-61b316d310e3cb14c965ef4c9672435019fadb0d9fb07a74e7f20e0b3053d860",
@@ -78375,7 +78356,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.324165
+          "score": 0.349165
         },
         {
           "id": "family-c3762986ff030f158a932b5e980628439aa281ffbf82fa5d3b459834f7dbefb9",
@@ -78387,7 +78368,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.32289
+          "score": 0.34789
         },
         {
           "id": "family-602b5fb66033eab409dedad22ace5236afa4c6c15cec6bc2dfa41241c563f0d1",
@@ -78399,10 +78380,21 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.319141
+          "score": 0.344141
         },
         {
-          "id": "family-01d60a153a7307d3cc7b5f658b758e770e7a7b0adfe135cb7f35173ae9f78ad7",
+          "id": "family-7dd776de4f761ce431847e1711fcc9fa4f3aee6036a099e15d6f897fc2eaae0a",
+          "reasons": [
+            "sharedGenre",
+            "sharedPlayerMode",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.342846
+        },
+        {
+          "id": "family-be2c37dc91c8d39b74c20234ce981a9feb5387f8d87460e48b311f84bddeebe1",
           "reasons": [
             "sharedGenre",
             "sharedPlayerMode",
@@ -78411,7 +78403,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.318367
+          "score": 0.341306
         }
       ]
     },
@@ -79754,14 +79746,14 @@
           "score": 0.084568
         },
         {
-          "id": "family-247b54bff6fbb7d6d42980facafe38bdcb117bfdc7f34ac7f9bcf1b1977366e3",
+          "id": "family-28614695a6c63967fcd06ea40679bd1308f3f0271602d262e6c57413f2e4950c",
           "reasons": [
             "sharedGenre",
             "closeReleaseEra",
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.080187
+          "score": 0.081889
         }
       ],
       "sameMode": [],
@@ -80839,15 +80831,15 @@
           "score": 0.235501
         },
         {
-          "id": "family-64fa0aa780ed9221af0664108b17211c54f7e831a9e0723ec2bd7d4cc53d074c",
+          "id": "family-21150f16ba783d555aa672d3e2a83a3707e0ba3ab9042aea987f2821437fa61c",
           "reasons": [
             "sharedGenre",
-            "sharedPlayerMode",
             "closeReleaseEra",
+            "sharedKeywords",
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.229056
+          "score": 0.233326
         }
       ],
       "sameMode": [
@@ -83485,6 +83477,18 @@
           "score": 0.408572
         },
         {
+          "id": "family-b9da3408e29dfbdec99ec6c1f5ab38011939e85f27139d4ecb2c1122a8d547dd",
+          "reasons": [
+            "sharedGenre",
+            "sameDeveloper",
+            "closeReleaseEra",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.386834
+        },
+        {
           "id": "family-e490c71c6191d6e92d9cfeca68096e329e1112c50f88cb9fad99583e0b5904c8",
           "reasons": [
             "sharedGenre",
@@ -83505,18 +83509,6 @@
             "samePlatform"
           ],
           "score": 0.359881
-        },
-        {
-          "id": "family-b9da3408e29dfbdec99ec6c1f5ab38011939e85f27139d4ecb2c1122a8d547dd",
-          "reasons": [
-            "sharedGenre",
-            "sameDeveloper",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.356834
         },
         {
           "id": "family-28fe7f513f2eacded3d01d0dc64afbc56d8e8878e2b19675af7eb5247583685d",
@@ -86771,6 +86763,16 @@
           "score": 0.124688
         },
         {
+          "id": "family-28614695a6c63967fcd06ea40679bd1308f3f0271602d262e6c57413f2e4950c",
+          "reasons": [
+            "sharedGenre",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.123784
+        },
+        {
           "id": "family-d817dfd551bd19c14005c842431e710b3795ee900081f778c3212f7b51d85fba",
           "reasons": [
             "sharedGenre",
@@ -86831,15 +86833,6 @@
             "samePlatform"
           ],
           "score": 0.103796
-        },
-        {
-          "id": "family-f1349293349ae5a2f52795f5d9b7eb18032f00189460b7a0d72213120a198277",
-          "reasons": [
-            "closeReleaseEra",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.103204
         }
       ],
       "sameMode": [],
@@ -89862,6 +89855,16 @@
           "score": 0.299
         },
         {
+          "id": "family-b9da3408e29dfbdec99ec6c1f5ab38011939e85f27139d4ecb2c1122a8d547dd",
+          "reasons": [
+            "sharedGenre",
+            "samePublisher",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.295
+        },
+        {
           "id": "family-f09ead31d733c273e4b880f7961812ff7c01a2259aece29df75ee38c66ba251e",
           "reasons": [
             "sharedGenre",
@@ -89944,16 +89947,6 @@
             "samePlatform"
           ],
           "score": 0.278033
-        },
-        {
-          "id": "family-b9da3408e29dfbdec99ec6c1f5ab38011939e85f27139d4ecb2c1122a8d547dd",
-          "reasons": [
-            "sharedGenre",
-            "samePublisher",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.275
         }
       ]
     },
@@ -97842,6 +97835,17 @@
           "score": 0.196493
         },
         {
+          "id": "family-28614695a6c63967fcd06ea40679bd1308f3f0271602d262e6c57413f2e4950c",
+          "reasons": [
+            "sharedGenre",
+            "sharedPlayerMode",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.187673
+        },
+        {
           "id": "family-303faf3d0c12b53fafe644aa97dbf4a36622363cbe29b5efc912da4be73f7f0c",
           "reasons": [
             "sharedGenre",
@@ -97883,17 +97887,6 @@
           "score": 0.171957
         },
         {
-          "id": "family-e01a4caa2a573ed09ab85cd6bb6ed5d57b4e22c1bd51af67ca4f4b526de78e57",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.170246
-        },
-        {
           "id": "family-85f46dca926d533ba31418a19719a1b93a6dc63f1d9ab643e29ba0ce63624e1c",
           "reasons": [
             "sharedGenre",
@@ -97916,6 +97909,17 @@
           "score": 0.165782
         },
         {
+          "id": "family-36d79d12398de60f608f8e122c0567d093b72f3619d1f3f3fa324a4e40d711f7",
+          "reasons": [
+            "sharedGenre",
+            "sharedPlayerMode",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.1652
+        },
+        {
           "id": "family-685b2491dd9d2eaa68a648d3a52482d1314ca35fc91f4c3990ee911e0f25a18a",
           "reasons": [
             "sharedGenre",
@@ -97924,16 +97928,6 @@
             "samePlatform"
           ],
           "score": 0.165055
-        },
-        {
-          "id": "family-fb6ca162737c2c8dd40b605b7aa1a47d8ff0bc878a3e9f95e1f3b188c24be08a",
-          "reasons": [
-            "sharedPlayerMode",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.162537
         }
       ],
       "sameMode": [
@@ -97979,6 +97973,17 @@
           "score": 0.272407
         },
         {
+          "id": "family-28614695a6c63967fcd06ea40679bd1308f3f0271602d262e6c57413f2e4950c",
+          "reasons": [
+            "sharedGenre",
+            "sharedPlayerMode",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.271378
+        },
+        {
           "id": "family-36d79d12398de60f608f8e122c0567d093b72f3619d1f3f3fa324a4e40d711f7",
           "reasons": [
             "sharedGenre",
@@ -98052,17 +98057,6 @@
             "samePlatform"
           ],
           "score": 0.264617
-        },
-        {
-          "id": "family-7a70f044b0ef3231d5f8e28d7aeb36df5f38ae75e9341c1df098d67413455bdf",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.264428
         }
       ],
       "similar": [
@@ -98108,6 +98102,17 @@
           "score": 0.272407
         },
         {
+          "id": "family-28614695a6c63967fcd06ea40679bd1308f3f0271602d262e6c57413f2e4950c",
+          "reasons": [
+            "sharedGenre",
+            "sharedPlayerMode",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.271378
+        },
+        {
           "id": "family-36d79d12398de60f608f8e122c0567d093b72f3619d1f3f3fa324a4e40d711f7",
           "reasons": [
             "sharedGenre",
@@ -98181,17 +98186,6 @@
             "samePlatform"
           ],
           "score": 0.264617
-        },
-        {
-          "id": "family-7a70f044b0ef3231d5f8e28d7aeb36df5f38ae75e9341c1df098d67413455bdf",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.264428
         }
       ]
     },
@@ -106354,18 +106348,6 @@
           "score": 0.249398
         },
         {
-          "id": "family-28614695a6c63967fcd06ea40679bd1308f3f0271602d262e6c57413f2e4950c",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.24013
-        },
-        {
           "id": "family-2ffe83ab79f3b8b996fac38ac949f1720162ed3b28ced1b04c1fd8efde963d61",
           "reasons": [
             "sharedGenre",
@@ -106435,6 +106417,18 @@
             "samePlatform"
           ],
           "score": 0.223356
+        },
+        {
+          "id": "family-c96e4e807cf6499bed5efddf6f506a5e84fb527a137245927ff563fb588d001a",
+          "reasons": [
+            "sharedGenre",
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.222296
         }
       ],
       "sameMode": [
@@ -106545,18 +106539,6 @@
           "score": 0.337598
         },
         {
-          "id": "family-28614695a6c63967fcd06ea40679bd1308f3f0271602d262e6c57413f2e4950c",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.335929
-        },
-        {
           "id": "family-a235fa76f1ac15ee1c8cf7af1678c80c3d2437fe913613f1a5a30c3a1451b89e",
           "reasons": [
             "sharedGenre",
@@ -106578,6 +106560,18 @@
             "samePlatform"
           ],
           "score": 0.332055
+        },
+        {
+          "id": "family-47a44135674331a8c7308fc780ead5dbdaae29953cf164ceb1079d938dd7d9d6",
+          "reasons": [
+            "sharedGenre",
+            "samePublisher",
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.330667
         }
       ],
       "similar": [
@@ -106688,18 +106682,6 @@
           "score": 0.337598
         },
         {
-          "id": "family-28614695a6c63967fcd06ea40679bd1308f3f0271602d262e6c57413f2e4950c",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.335929
-        },
-        {
           "id": "family-a235fa76f1ac15ee1c8cf7af1678c80c3d2437fe913613f1a5a30c3a1451b89e",
           "reasons": [
             "sharedGenre",
@@ -106721,6 +106703,18 @@
             "samePlatform"
           ],
           "score": 0.332055
+        },
+        {
+          "id": "family-47a44135674331a8c7308fc780ead5dbdaae29953cf164ceb1079d938dd7d9d6",
+          "reasons": [
+            "sharedGenre",
+            "samePublisher",
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.330667
         }
       ]
     },
@@ -110286,18 +110280,6 @@
           "score": 0.208295
         },
         {
-          "id": "family-28614695a6c63967fcd06ea40679bd1308f3f0271602d262e6c57413f2e4950c",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.207058
-        },
-        {
           "id": "family-679c82814bba0a2b8a792cfbd719893b965913995ca80434fe5c748f1a1f5cb5",
           "reasons": [
             "sharedGenre",
@@ -110308,6 +110290,18 @@
             "samePlatform"
           ],
           "score": 0.206636
+        },
+        {
+          "id": "family-e01a4caa2a573ed09ab85cd6bb6ed5d57b4e22c1bd51af67ca4f4b526de78e57",
+          "reasons": [
+            "sharedGenre",
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.200162
         }
       ],
       "sameMode": [
@@ -117780,6 +117774,18 @@
           "score": 0.225007
         },
         {
+          "id": "family-446006ba29e26c95d3445d5ee93c0629a369ced750a8dde278661a4de6cab18f",
+          "reasons": [
+            "sharedGenre",
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.220045
+        },
+        {
           "id": "family-e9a56e01e2bfe286d064ff7678c86e1c92ad7b7f2032a93a246f28152dd58e38",
           "reasons": [
             "sharedGenre",
@@ -117801,18 +117807,6 @@
             "samePlatform"
           ],
           "score": 0.212799
-        },
-        {
-          "id": "family-446006ba29e26c95d3445d5ee93c0629a369ced750a8dde278661a4de6cab18f",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.202684
         },
         {
           "id": "family-f03059010e44ac244f2a1ff58d85789ff47787d9ac2e8b60cd74e2f782de70c0",
@@ -117921,6 +117915,18 @@
           "score": 0.341387
         },
         {
+          "id": "family-446006ba29e26c95d3445d5ee93c0629a369ced750a8dde278661a4de6cab18f",
+          "reasons": [
+            "sharedGenre",
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.339212
+        },
+        {
           "id": "family-602b5fb66033eab409dedad22ace5236afa4c6c15cec6bc2dfa41241c563f0d1",
           "reasons": [
             "sharedGenre",
@@ -117977,18 +117983,6 @@
             "samePlatform"
           ],
           "score": 0.319881
-        },
-        {
-          "id": "family-446006ba29e26c95d3445d5ee93c0629a369ced750a8dde278661a4de6cab18f",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.314212
         },
         {
           "id": "family-57ec0b920507b3d28055c6e656b6c805a66385ec6d21ebd5bd6c6432872ea354",
@@ -118063,6 +118057,18 @@
           "score": 0.341387
         },
         {
+          "id": "family-446006ba29e26c95d3445d5ee93c0629a369ced750a8dde278661a4de6cab18f",
+          "reasons": [
+            "sharedGenre",
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.339212
+        },
+        {
           "id": "family-602b5fb66033eab409dedad22ace5236afa4c6c15cec6bc2dfa41241c563f0d1",
           "reasons": [
             "sharedGenre",
@@ -118119,18 +118125,6 @@
             "samePlatform"
           ],
           "score": 0.319881
-        },
-        {
-          "id": "family-446006ba29e26c95d3445d5ee93c0629a369ced750a8dde278661a4de6cab18f",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.314212
         },
         {
           "id": "family-57ec0b920507b3d28055c6e656b6c805a66385ec6d21ebd5bd6c6432872ea354",
@@ -131107,15 +131101,16 @@
           "score": 0.269167
         },
         {
-          "id": "family-0acfe4583fe41e24da6d97a512b124a8dcce2332891a817a6f44c68daab1a7cd",
+          "id": "family-446006ba29e26c95d3445d5ee93c0629a369ced750a8dde278661a4de6cab18f",
           "reasons": [
             "sharedGenre",
             "sharedPlayerMode",
             "closeReleaseEra",
+            "sharedKeywords",
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.267388
+          "score": 0.267513
         },
         {
           "id": "family-9c502d5d3f0becf3cee65016b38009bf6dec32513ca586ac51e84b0043ea3978",
@@ -131130,7 +131125,7 @@
           "score": 0.262484
         },
         {
-          "id": "family-1154990fe69b03632c52b3e25ef2b5173b0e10d37bf010fe00bca0e1407304e1",
+          "id": "family-0acfe4583fe41e24da6d97a512b124a8dcce2332891a817a6f44c68daab1a7cd",
           "reasons": [
             "sharedGenre",
             "sharedPlayerMode",
@@ -131138,7 +131133,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.258977
+          "score": 0.256035
         },
         {
           "id": "family-385d3a07ed3da0e00419f30b68fdb61102912400739e374b1fbb034fcdd5878f",
@@ -131149,6 +131144,17 @@
             "samePlatform"
           ],
           "score": 0.250664
+        },
+        {
+          "id": "family-1154990fe69b03632c52b3e25ef2b5173b0e10d37bf010fe00bca0e1407304e1",
+          "reasons": [
+            "sharedGenre",
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.246833
         },
         {
           "id": "family-ffeca34574a44647c0107fc2ad7b31b68917ac3864c6ce54d8293dfa105cb74b",
@@ -131172,18 +131178,6 @@
             "samePlatform"
           ],
           "score": 0.237119
-        },
-        {
-          "id": "family-446006ba29e26c95d3445d5ee93c0629a369ced750a8dde278661a4de6cab18f",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.231525
         },
         {
           "id": "family-2cdb48eb7d49d1a7c94264eca22c48d3608c87929ede1429e7c3ae133e2d185a",
@@ -131243,6 +131237,18 @@
           "score": 0.388
         },
         {
+          "id": "family-446006ba29e26c95d3445d5ee93c0629a369ced750a8dde278661a4de6cab18f",
+          "reasons": [
+            "sharedGenre",
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.382851
+        },
+        {
           "id": "family-be2c37dc91c8d39b74c20234ce981a9feb5387f8d87460e48b311f84bddeebe1",
           "reasons": [
             "sharedGenre",
@@ -131297,18 +131303,6 @@
             "samePlatform"
           ],
           "score": 0.359084
-        },
-        {
-          "id": "family-446006ba29e26c95d3445d5ee93c0629a369ced750a8dde278661a4de6cab18f",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.357851
         },
         {
           "id": "family-0b06a79882a350f98e706d114f44664c63c7fa175399de1e8ee1a26d8593d624",
@@ -131380,6 +131374,18 @@
           "score": 0.388
         },
         {
+          "id": "family-446006ba29e26c95d3445d5ee93c0629a369ced750a8dde278661a4de6cab18f",
+          "reasons": [
+            "sharedGenre",
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.382851
+        },
+        {
           "id": "family-be2c37dc91c8d39b74c20234ce981a9feb5387f8d87460e48b311f84bddeebe1",
           "reasons": [
             "sharedGenre",
@@ -131434,18 +131440,6 @@
             "samePlatform"
           ],
           "score": 0.359084
-        },
-        {
-          "id": "family-446006ba29e26c95d3445d5ee93c0629a369ced750a8dde278661a4de6cab18f",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.357851
         },
         {
           "id": "family-0b06a79882a350f98e706d114f44664c63c7fa175399de1e8ee1a26d8593d624",
@@ -137046,6 +137040,17 @@
           "score": 0.26358
         },
         {
+          "id": "family-446006ba29e26c95d3445d5ee93c0629a369ced750a8dde278661a4de6cab18f",
+          "reasons": [
+            "sharedGenre",
+            "sharedPlayerMode",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.241277
+        },
+        {
           "id": "family-385d3a07ed3da0e00419f30b68fdb61102912400739e374b1fbb034fcdd5878f",
           "reasons": [
             "sharedGenre",
@@ -137077,18 +137082,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.233431
-        },
-        {
-          "id": "family-0acfe4583fe41e24da6d97a512b124a8dcce2332891a817a6f44c68daab1a7cd",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.230416
+          "score": 0.22757
         },
         {
           "id": "family-4242366ca69a3dcb77f60f234bb947a0823030e9ac99edbbf7110546f7575266",
@@ -137124,15 +137118,15 @@
           "score": 0.211272
         },
         {
-          "id": "family-a235fa76f1ac15ee1c8cf7af1678c80c3d2437fe913613f1a5a30c3a1451b89e",
+          "id": "family-0acfe4583fe41e24da6d97a512b124a8dcce2332891a817a6f44c68daab1a7cd",
           "reasons": [
             "sharedGenre",
             "sharedPlayerMode",
-            "closeReleaseEra",
+            "sharedKeywords",
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.207593
+          "score": 0.210932
         }
       ],
       "sameMode": [
@@ -137243,6 +137237,17 @@
           "score": 0.344897
         },
         {
+          "id": "family-446006ba29e26c95d3445d5ee93c0629a369ced750a8dde278661a4de6cab18f",
+          "reasons": [
+            "sharedGenre",
+            "sharedPlayerMode",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.342846
+        },
+        {
           "id": "family-4242366ca69a3dcb77f60f234bb947a0823030e9ac99edbbf7110546f7575266",
           "reasons": [
             "sharedGenre",
@@ -137264,18 +137269,6 @@
             "samePlatform"
           ],
           "score": 0.330388
-        },
-        {
-          "id": "family-c660a89181612ed4c5b2025178f0fa62bfd0c0d52670ac763c7a1c2f771059f7",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.329664
         }
       ],
       "similar": [
@@ -152479,18 +152472,6 @@
           "score": 0.254665
         },
         {
-          "id": "family-28614695a6c63967fcd06ea40679bd1308f3f0271602d262e6c57413f2e4950c",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.252888
-        },
-        {
           "id": "family-f03059010e44ac244f2a1ff58d85789ff47787d9ac2e8b60cd74e2f782de70c0",
           "reasons": [
             "sharedGenre",
@@ -152536,6 +152517,18 @@
             "samePlatform"
           ],
           "score": 0.230739
+        },
+        {
+          "id": "family-28614695a6c63967fcd06ea40679bd1308f3f0271602d262e6c57413f2e4950c",
+          "reasons": [
+            "sharedGenre",
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.224312
         },
         {
           "id": "family-2bb78f743a3430b74aaa44eada214e0f01bcc63209484122ac96c015be1018d4",
@@ -152646,18 +152639,6 @@
           "score": 0.360266
         },
         {
-          "id": "family-28614695a6c63967fcd06ea40679bd1308f3f0271602d262e6c57413f2e4950c",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.352006
-        },
-        {
           "id": "family-485e7a5d688b82d1cd241baad62f8de6903b1a178140f06156184351d11a0ccf",
           "reasons": [
             "sharedGenre",
@@ -152692,6 +152673,18 @@
             "samePlatform"
           ],
           "score": 0.340235
+        },
+        {
+          "id": "family-35e5493cd13568f223bafb607ee8220e1a0bf8e22f9a08e850b3a30c5bffa1e8",
+          "reasons": [
+            "sharedGenre",
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.339334
         }
       ],
       "similar": [
@@ -152790,18 +152783,6 @@
           "score": 0.360266
         },
         {
-          "id": "family-28614695a6c63967fcd06ea40679bd1308f3f0271602d262e6c57413f2e4950c",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.352006
-        },
-        {
           "id": "family-485e7a5d688b82d1cd241baad62f8de6903b1a178140f06156184351d11a0ccf",
           "reasons": [
             "sharedGenre",
@@ -152836,6 +152817,18 @@
             "samePlatform"
           ],
           "score": 0.340235
+        },
+        {
+          "id": "family-35e5493cd13568f223bafb607ee8220e1a0bf8e22f9a08e850b3a30c5bffa1e8",
+          "reasons": [
+            "sharedGenre",
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.339334
         }
       ]
     },
@@ -160572,7 +160565,7 @@
           "score": 0.199098
         },
         {
-          "id": "family-28614695a6c63967fcd06ea40679bd1308f3f0271602d262e6c57413f2e4950c",
+          "id": "family-a5b2eb44f0e069b5c8ce59b79866becd957c430a2d94a071b64e6e21dd2a70c4",
           "reasons": [
             "sharedGenre",
             "sharedPlayerMode",
@@ -160581,7 +160574,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.191401
+          "score": 0.189547
         }
       ],
       "sameMode": [
@@ -166235,6 +166228,17 @@
           "score": 0.253805
         },
         {
+          "id": "family-21150f16ba783d555aa672d3e2a83a3707e0ba3ab9042aea987f2821437fa61c",
+          "reasons": [
+            "sharedGenre",
+            "closeReleaseEra",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.249676
+        },
+        {
           "id": "family-899908425c7c84090878f970f1fe681a86ffaeb970baa7b0852386e7f7a23ae5",
           "reasons": [
             "sharedGenre",
@@ -166277,17 +166281,6 @@
             "samePlatform"
           ],
           "score": 0.236521
-        },
-        {
-          "id": "family-64fa0aa780ed9221af0664108b17211c54f7e831a9e0723ec2bd7d4cc53d074c",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.235056
         }
       ],
       "sameMode": [
@@ -178267,7 +178260,7 @@
           "score": 0.174555
         },
         {
-          "id": "family-242baec569b5c3c223f6fb460abe5687d16708836950e98a8b0be617aad7c602",
+          "id": "family-446006ba29e26c95d3445d5ee93c0629a369ced750a8dde278661a4de6cab18f",
           "reasons": [
             "sharedGenre",
             "sharedPlayerMode",
@@ -178276,7 +178269,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.168004
+          "score": 0.171374
         }
       ],
       "sameMode": [
@@ -178324,6 +178317,18 @@
             "samePlatform"
           ],
           "score": 0.311172
+        },
+        {
+          "id": "family-446006ba29e26c95d3445d5ee93c0629a369ced750a8dde278661a4de6cab18f",
+          "reasons": [
+            "sharedGenre",
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.305339
         },
         {
           "id": "family-ab72df94f5e48bb94da49e42fc36aaa4fcf74ba0012684a4590d9cbddbb2314e",
@@ -178393,16 +178398,6 @@
         },
         {
           "id": "family-23297ef9e7c7a61755be609a66f839914ff3c6c4d2934408bc5e32660932332a",
-          "reasons": [
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.286
-        },
-        {
-          "id": "family-c4c9cd57d41e5dce8fd1708d3fe76ee99d191221463b3089cb978a0252b90dc1",
           "reasons": [
             "sharedPlayerMode",
             "closeReleaseEra",
@@ -178459,6 +178454,18 @@
           "score": 0.311172
         },
         {
+          "id": "family-446006ba29e26c95d3445d5ee93c0629a369ced750a8dde278661a4de6cab18f",
+          "reasons": [
+            "sharedGenre",
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.305339
+        },
+        {
           "id": "family-ab72df94f5e48bb94da49e42fc36aaa4fcf74ba0012684a4590d9cbddbb2314e",
           "reasons": [
             "sharedPlayerMode",
@@ -178526,16 +178533,6 @@
         },
         {
           "id": "family-23297ef9e7c7a61755be609a66f839914ff3c6c4d2934408bc5e32660932332a",
-          "reasons": [
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.286
-        },
-        {
-          "id": "family-c4c9cd57d41e5dce8fd1708d3fe76ee99d191221463b3089cb978a0252b90dc1",
           "reasons": [
             "sharedPlayerMode",
             "closeReleaseEra",
@@ -184017,6 +184014,16 @@
           "score": 0.158331
         },
         {
+          "id": "family-21150f16ba783d555aa672d3e2a83a3707e0ba3ab9042aea987f2821437fa61c",
+          "reasons": [
+            "sharedGenre",
+            "closeReleaseEra",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.152797
+        },
+        {
           "id": "family-102d5a8334763cc2ae38700bc61028158a174f7acff727decbde5cbbe0c40fca",
           "reasons": [
             "sharedGenre",
@@ -184048,17 +184055,6 @@
             "samePlatform"
           ],
           "score": 0.141002
-        },
-        {
-          "id": "family-a7c0f849821cae88623d788790c1742d1388db7dee4bd63f973aa88ae7218cdf",
-          "reasons": [
-            "sharedGenre",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.136389
         }
       ],
       "sameMode": [],
@@ -194577,6 +194573,18 @@
           "score": 0.596062
         },
         {
+          "id": "family-b9da3408e29dfbdec99ec6c1f5ab38011939e85f27139d4ecb2c1122a8d547dd",
+          "reasons": [
+            "sharedGenre",
+            "sameDeveloper",
+            "closeReleaseEra",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.354189
+        },
+        {
           "id": "family-cc00916e193fff86808c289270aabc2d73a59027a91ba49e7a00f229878ac861",
           "reasons": [
             "sharedGenre",
@@ -194587,18 +194595,6 @@
             "samePlatform"
           ],
           "score": 0.345388
-        },
-        {
-          "id": "family-b9da3408e29dfbdec99ec6c1f5ab38011939e85f27139d4ecb2c1122a8d547dd",
-          "reasons": [
-            "sharedGenre",
-            "sameDeveloper",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.333356
         },
         {
           "id": "family-fac63f3d891d9a61aa9e1635e37f26a4ddb7a8807e156ed1a4116d7b68c341d8",
@@ -194877,7 +194873,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.499149
+          "score": 0.529149
         },
         {
           "id": "family-cc00916e193fff86808c289270aabc2d73a59027a91ba49e7a00f229878ac861",
@@ -205289,16 +205285,17 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.443593
+          "score": 0.473593
         },
         {
-          "id": "family-f61bbcaea3f3fc3ededb8d6837e387babc6980462e281b460057d1f6e50c0917",
+          "id": "family-cc9896fd8d1a29611a82ac795253558b935b4fb2298ea7f600c837c60de7e96f",
           "reasons": [
             "sharedGenre",
+            "sharedKeywords",
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.207257
+          "score": 0.228275
         },
         {
           "id": "family-4a011a81e35a6d4827fe3d02418f45bdab0818249fded09ddf4db78a08ab23ea",
@@ -205309,17 +205306,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.189699
-        },
-        {
-          "id": "family-cc9896fd8d1a29611a82ac795253558b935b4fb2298ea7f600c837c60de7e96f",
-          "reasons": [
-            "sharedGenre",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.174528
+          "score": 0.219699
         },
         {
           "id": "family-f09ead31d733c273e4b880f7961812ff7c01a2259aece29df75ee38c66ba251e",
@@ -205332,7 +205319,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.170822
+          "score": 0.200822
         },
         {
           "id": "family-4242366ca69a3dcb77f60f234bb947a0823030e9ac99edbbf7110546f7575266",
@@ -205343,7 +205330,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.164614
+          "score": 0.194614
         },
         {
           "id": "family-8ed141bb9cc4eb087cb6db6ac034edbaedee1ba8467ad897c7aa9f980cbd7672",
@@ -205354,7 +205341,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.160713
+          "score": 0.190713
         },
         {
           "id": "family-1b85fd8dea9093e9353e1966de07ced9326b7bc45b1ae05aff25e32d12518546",
@@ -205365,7 +205352,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.15802
+          "score": 0.18802
         },
         {
           "id": "family-c9784d4001ed4011ef7fbbea3840a21d13c433410537acf5c5ee7f8400fa67f0",
@@ -205375,17 +205362,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.150389
-        },
-        {
-          "id": "family-b29e50089b883ebd2cc6d0066e02f3fab56ea9303b07e970564c387ba59e81f5",
-          "reasons": [
-            "sharedGenre",
-            "closeReleaseEra",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.148938
+          "score": 0.180389
         },
         {
           "id": "family-94026b174b1e4d04b0d332989a7eeb287da4bd0802c27187a4deaf24dfba8d16",
@@ -205395,10 +205372,20 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.14263
+          "score": 0.17263
         },
         {
-          "id": "family-a3ad14715a213209fe4552d3d7bb57171fbccb81a2fdf3bf09a16495e4d4f3ba",
+          "id": "family-811da5139cd58b5cb8c45c2c6ad4986c0fc50f0d9056f8eac2abd4edb08b36e0",
+          "reasons": [
+            "sharedGenre",
+            "closeReleaseEra",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.160919
+        },
+        {
+          "id": "family-ffeca34574a44647c0107fc2ad7b31b68917ac3864c6ce54d8293dfa105cb74b",
           "reasons": [
             "sharedGenre",
             "closeReleaseEra",
@@ -205406,7 +205393,16 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.138377
+          "score": 0.155194
+        },
+        {
+          "id": "family-1bd84c3c4407e333c99ee1ea8a4523d83a3d732fce3eccddbfaf6d2f4d264dba",
+          "reasons": [
+            "sharedGenre",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.15108
         }
       ],
       "sameMode": [],
@@ -205422,7 +205418,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.520191
+          "score": 0.550191
         },
         {
           "id": "family-aeb2594fd0e8971f1c6ac2e0d8c3f412d2d27618b0f7f668dd57e646b7d5e35d",
@@ -205434,7 +205430,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.499149
+          "score": 0.529149
         },
         {
           "id": "family-c7ab4fed5bb7c738e00d259c12118c767076bdc696c6d85619eefd50089d367f",
@@ -205444,7 +205440,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.360777
+          "score": 0.390777
         },
         {
           "id": "family-4925193c64ede978b97cc414e444ce44985610772a8ab42e40cc66afad89aa8f",
@@ -205456,7 +205452,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.356834
+          "score": 0.386834
         },
         {
           "id": "family-c3762986ff030f158a932b5e980628439aa281ffbf82fa5d3b459834f7dbefb9",
@@ -205468,7 +205464,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.342
+          "score": 0.362
         },
         {
           "id": "family-b5b916f0e6eed03f66469e078b023d689dc4f0924c149da1cc6354c593c5b39e",
@@ -205479,7 +205475,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.331
+          "score": 0.361
         },
         {
           "id": "family-4a011a81e35a6d4827fe3d02418f45bdab0818249fded09ddf4db78a08ab23ea",
@@ -205490,7 +205486,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.312411
+          "score": 0.342411
         },
         {
           "id": "family-42dc9c9b1c689f2e782e0944105ba43979ad3e87198dd38f4d0068882af5866e",
@@ -205502,7 +205498,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.308855
+          "score": 0.338855
         },
         {
           "id": "family-8ed141bb9cc4eb087cb6db6ac034edbaedee1ba8467ad897c7aa9f980cbd7672",
@@ -205513,7 +205509,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.303939
+          "score": 0.333939
         },
         {
           "id": "family-38b37d588be1cd4b21847f581037889b8f21ce2a9cf593c2fd5a057e1eb0f433",
@@ -205523,7 +205519,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.3
+          "score": 0.33
         },
         {
           "id": "family-0e7cebe7414775e23c8370b07d8475822368e18d43d05afbc7959c14c7ad4cd7",
@@ -205533,7 +205529,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.294
+          "score": 0.324
         },
         {
           "id": "family-13bbb88b7a30486f9251ff7817077197be57c7ab41b0273329bb77d9de0770ac",
@@ -205543,7 +205539,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.294
+          "score": 0.324
         }
       ]
     },
@@ -207240,7 +207236,7 @@
           "score": 0.213198
         },
         {
-          "id": "family-9c502d5d3f0becf3cee65016b38009bf6dec32513ca586ac51e84b0043ea3978",
+          "id": "family-446006ba29e26c95d3445d5ee93c0629a369ced750a8dde278661a4de6cab18f",
           "reasons": [
             "sharedGenre",
             "sharedPlayerMode",
@@ -207249,7 +207245,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.206426
+          "score": 0.207341
         }
       ],
       "sameMode": [
@@ -207324,6 +207320,18 @@
           "score": 0.341742
         },
         {
+          "id": "family-446006ba29e26c95d3445d5ee93c0629a369ced750a8dde278661a4de6cab18f",
+          "reasons": [
+            "sharedGenre",
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.341306
+        },
+        {
           "id": "family-a7310cb65fac4652fe3c89e483a6f048f9a4ba9ff0957302c035cdd764f49464",
           "reasons": [
             "sharedGenre",
@@ -207377,18 +207385,6 @@
             "samePlatform"
           ],
           "score": 0.325133
-        },
-        {
-          "id": "family-602b5fb66033eab409dedad22ace5236afa4c6c15cec6bc2dfa41241c563f0d1",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.324607
         }
       ],
       "similar": [
@@ -207463,6 +207459,18 @@
           "score": 0.341742
         },
         {
+          "id": "family-446006ba29e26c95d3445d5ee93c0629a369ced750a8dde278661a4de6cab18f",
+          "reasons": [
+            "sharedGenre",
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.341306
+        },
+        {
           "id": "family-a7310cb65fac4652fe3c89e483a6f048f9a4ba9ff0957302c035cdd764f49464",
           "reasons": [
             "sharedGenre",
@@ -207516,18 +207524,6 @@
             "samePlatform"
           ],
           "score": 0.325133
-        },
-        {
-          "id": "family-602b5fb66033eab409dedad22ace5236afa4c6c15cec6bc2dfa41241c563f0d1",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.324607
         }
       ]
     },
@@ -220406,6 +220402,18 @@
           "score": 0.236294
         },
         {
+          "id": "family-28614695a6c63967fcd06ea40679bd1308f3f0271602d262e6c57413f2e4950c",
+          "reasons": [
+            "sharedGenre",
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.236065
+        },
+        {
           "id": "family-9fffeac0a1c47623ba507a067f4c0cbee132f7365ab5b0208bbcccbfffa89b06",
           "reasons": [
             "sharedGenre",
@@ -220415,18 +220423,6 @@
             "samePlatform"
           ],
           "score": 0.234407
-        },
-        {
-          "id": "family-1114557264426d154b9ba386af7454dda6d68ad4ac050176ebb1df2e928e45e1",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.233261
         }
       ],
       "sameMode": [
@@ -231710,17 +231706,17 @@
           "score": 0.369505
         },
         {
-          "id": "family-38b37d588be1cd4b21847f581037889b8f21ce2a9cf593c2fd5a057e1eb0f433",
+          "id": "family-b9da3408e29dfbdec99ec6c1f5ab38011939e85f27139d4ecb2c1122a8d547dd",
           "reasons": [
             "sharedGenre",
             "sharedKeywords",
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.222087
+          "score": 0.225067
         },
         {
-          "id": "family-1f24309a950e099315e644bb17ae654fda48ca2f9c70244a582459c264a481da",
+          "id": "family-a598303babb7d662c2f7e53a511aaa48558bd6bf8c960c4ffdfd82f44526038a",
           "reasons": [
             "sharedGenre",
             "closeReleaseEra",
@@ -231728,27 +231724,17 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.214127
+          "score": 0.221428
         },
         {
-          "id": "family-4925193c64ede978b97cc414e444ce44985610772a8ab42e40cc66afad89aa8f",
+          "id": "family-811da5139cd58b5cb8c45c2c6ad4986c0fc50f0d9056f8eac2abd4edb08b36e0",
           "reasons": [
             "sharedGenre",
             "sharedKeywords",
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.166778
-        },
-        {
-          "id": "family-1b85fd8dea9093e9353e1966de07ced9326b7bc45b1ae05aff25e32d12518546",
-          "reasons": [
-            "sharedGenre",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.161529
+          "score": 0.18826
         },
         {
           "id": "family-63bb756ec5802540436829e18262ae877de9a91e94caa69f90f37319445be09b",
@@ -231762,6 +231748,16 @@
           "score": 0.160343
         },
         {
+          "id": "family-1b85fd8dea9093e9353e1966de07ced9326b7bc45b1ae05aff25e32d12518546",
+          "reasons": [
+            "sharedGenre",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.155812
+        },
+        {
           "id": "family-4242366ca69a3dcb77f60f234bb947a0823030e9ac99edbbf7110546f7575266",
           "reasons": [
             "sharedGenre",
@@ -231769,17 +231765,17 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.155268
+          "score": 0.151022
         },
         {
-          "id": "family-811da5139cd58b5cb8c45c2c6ad4986c0fc50f0d9056f8eac2abd4edb08b36e0",
+          "id": "family-8ed141bb9cc4eb087cb6db6ac034edbaedee1ba8467ad897c7aa9f980cbd7672",
           "reasons": [
             "sharedGenre",
             "sharedKeywords",
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.145482
+          "score": 0.139339
         },
         {
           "id": "family-505867893b241778777b9570130b65ec4bd67fed4671a24e5581066d9ed843c0",
@@ -231800,27 +231796,26 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.135197
+          "score": 0.135892
         },
         {
-          "id": "family-8ed141bb9cc4eb087cb6db6ac034edbaedee1ba8467ad897c7aa9f980cbd7672",
+          "id": "family-6e02fa61d14e54f9d5aa7758dc9e6e9417134bdb59b502a03d982a0b5e2acc44",
           "reasons": [
             "sharedGenre",
             "sharedKeywords",
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.13412
+          "score": 0.132821
         },
         {
-          "id": "family-94026b174b1e4d04b0d332989a7eeb287da4bd0802c27187a4deaf24dfba8d16",
+          "id": "family-1bd84c3c4407e333c99ee1ea8a4523d83a3d732fce3eccddbfaf6d2f4d264dba",
           "reasons": [
             "sharedGenre",
-            "sharedKeywords",
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.128991
+          "score": 0.128222
         }
       ],
       "sameMode": [],
@@ -231902,6 +231897,16 @@
           "score": 0.291987
         },
         {
+          "id": "family-b9da3408e29dfbdec99ec6c1f5ab38011939e85f27139d4ecb2c1122a8d547dd",
+          "reasons": [
+            "sharedGenre",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.290761
+        },
+        {
           "id": "family-38b37d588be1cd4b21847f581037889b8f21ce2a9cf593c2fd5a057e1eb0f433",
           "reasons": [
             "sharedGenre",
@@ -231941,16 +231946,6 @@
             "samePlatform"
           ],
           "score": 0.28176
-        },
-        {
-          "id": "family-f61bbcaea3f3fc3ededb8d6837e387babc6980462e281b460057d1f6e50c0917",
-          "reasons": [
-            "sharedGenre",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.28056
         }
       ]
     },
@@ -233309,16 +233304,6 @@
           "score": 0.060093
         },
         {
-          "id": "family-28614695a6c63967fcd06ea40679bd1308f3f0271602d262e6c57413f2e4950c",
-          "reasons": [
-            "sharedGenre",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.059116
-        },
-        {
           "id": "family-c8f1b368f631173de1e04393a7dc7ff341b10a703c21cdb8ddbe494e802453dd",
           "reasons": [
             "sharedGenre",
@@ -233357,6 +233342,16 @@
             "samePlatform"
           ],
           "score": 0.003117
+        },
+        {
+          "id": "family-91a1007eb02a6168c056c595ee56faea6e8745ef8ebe0a26fe851bd4f6d57f43",
+          "reasons": [
+            "samePublisher",
+            "closeReleaseEra",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.001389
         }
       ],
       "sameMode": [],
@@ -234411,18 +234406,6 @@
           "score": 0.239897
         },
         {
-          "id": "family-28614695a6c63967fcd06ea40679bd1308f3f0271602d262e6c57413f2e4950c",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.221091
-        },
-        {
           "id": "family-29eea510e02c2112c574ef2188237d17bc73bfd9f76dd78feb0bcdc4a701799d",
           "reasons": [
             "sharedGenre",
@@ -234433,6 +234416,18 @@
             "samePlatform"
           ],
           "score": 0.208191
+        },
+        {
+          "id": "family-28614695a6c63967fcd06ea40679bd1308f3f0271602d262e6c57413f2e4950c",
+          "reasons": [
+            "sharedGenre",
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.200257
         },
         {
           "id": "family-a5b2eb44f0e069b5c8ce59b79866becd957c430a2d94a071b64e6e21dd2a70c4",
@@ -234478,6 +234473,17 @@
           "score": 0.177935
         },
         {
+          "id": "family-5ec85e05524f74a6c242fc57c13b6fde04b54a5b50cc221e7f609bd5862c1d80",
+          "reasons": [
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.17489
+        },
+        {
           "id": "family-3e8f7b89b26af8fc36330efe4476dee9018161309b0c4176aa8ad838874194ca",
           "reasons": [
             "sharedPlayerMode",
@@ -234486,17 +234492,6 @@
             "samePlatform"
           ],
           "score": 0.174739
-        },
-        {
-          "id": "family-612b2c7054224dadfca5124e5ddc3406e1fb33c1b0ca7fad97d0eb0e69cdd4d1",
-          "reasons": [
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.174235
         }
       ],
       "sameMode": [
@@ -237290,16 +237285,6 @@
           "score": 0.158018
         },
         {
-          "id": "family-28614695a6c63967fcd06ea40679bd1308f3f0271602d262e6c57413f2e4950c",
-          "reasons": [
-            "sharedGenre",
-            "closeReleaseEra",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.157139
-        },
-        {
           "id": "family-50bdd754667ef81cebdd520fe476bd2ae0b64249613bee7046e73cf22b60da95",
           "reasons": [
             "sharedGenre",
@@ -237309,6 +237294,17 @@
             "samePlatform"
           ],
           "score": 0.156727
+        },
+        {
+          "id": "family-5ec85e05524f74a6c242fc57c13b6fde04b54a5b50cc221e7f609bd5862c1d80",
+          "reasons": [
+            "sharedGenre",
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.156401
         },
         {
           "id": "family-e505578f56b9e0266bbcae5754960632909c22b1a9c8eade1cb29c644b749bc3",
@@ -237323,14 +237319,16 @@
           "score": 0.155854
         },
         {
-          "id": "family-e24c348f81c6e20475cc968ed36f3982d6d19a566778de24785643ca3466dbb8",
+          "id": "family-ddebb612647b7d4f71958b0e8d46d0463d07e7a7fca3c3cf765647066d776d39",
           "reasons": [
             "sharedGenre",
             "sharedPlayerMode",
+            "closeReleaseEra",
+            "sharedKeywords",
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.154692
+          "score": 0.154665
         }
       ],
       "sameMode": [
@@ -253952,6 +253950,18 @@
           "score": 0.382827
         },
         {
+          "id": "family-446006ba29e26c95d3445d5ee93c0629a369ced750a8dde278661a4de6cab18f",
+          "reasons": [
+            "sharedGenre",
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.37747
+        },
+        {
           "id": "family-736dec2045f864cb330e6fe82fb9acd3527c2cea6a5bb45884c773063977bc42",
           "reasons": [
             "sharedGenre",
@@ -253974,17 +253984,6 @@
             "samePlatform"
           ],
           "score": 0.372255
-        },
-        {
-          "id": "family-7343a7d0df9a9191a7803a697a07a49b1ee47704afe7aa1b3d6bf13509066e93",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.371406
         }
       ],
       "similar": [
@@ -254099,6 +254098,18 @@
           "score": 0.382827
         },
         {
+          "id": "family-446006ba29e26c95d3445d5ee93c0629a369ced750a8dde278661a4de6cab18f",
+          "reasons": [
+            "sharedGenre",
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.37747
+        },
+        {
           "id": "family-736dec2045f864cb330e6fe82fb9acd3527c2cea6a5bb45884c773063977bc42",
           "reasons": [
             "sharedGenre",
@@ -254121,17 +254132,6 @@
             "samePlatform"
           ],
           "score": 0.372255
-        },
-        {
-          "id": "family-7343a7d0df9a9191a7803a697a07a49b1ee47704afe7aa1b3d6bf13509066e93",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.371406
         }
       ]
     },
@@ -254986,15 +254986,16 @@
           "score": 0.227286
         },
         {
-          "id": "family-fb47a9497b447b1c6b41900d7c7a35f1208b623ef2cc77858374ae80194caee5",
+          "id": "family-28614695a6c63967fcd06ea40679bd1308f3f0271602d262e6c57413f2e4950c",
           "reasons": [
             "sharedGenre",
             "sharedPlayerMode",
             "closeReleaseEra",
+            "sharedKeywords",
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.225412
+          "score": 0.227258
         }
       ],
       "sameMode": [
@@ -258260,6 +258261,17 @@
           "score": 0.199564
         },
         {
+          "id": "family-446006ba29e26c95d3445d5ee93c0629a369ced750a8dde278661a4de6cab18f",
+          "reasons": [
+            "sharedGenre",
+            "sharedPlayerMode",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.198443
+        },
+        {
           "id": "family-790f371fcd22dca3ed9d62bd4a6ac8d94a4a1296eb2ef4abb2ce1744142806d2",
           "reasons": [
             "sharedGenre",
@@ -258269,17 +258281,6 @@
             "samePlatform"
           ],
           "score": 0.196074
-        },
-        {
-          "id": "family-df244704852130f417f3d966ac0ec9c2eab8fe70f597ab926b228c161c796d55",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "closeReleaseEra",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.195997
         }
       ],
       "sameMode": [
@@ -258414,16 +258415,15 @@
           "score": 0.333333
         },
         {
-          "id": "family-d8546bdc2a0e262580cdcc1a49628372aa022498321f7d3417c3aa2514e1b043",
+          "id": "family-446006ba29e26c95d3445d5ee93c0629a369ced750a8dde278661a4de6cab18f",
           "reasons": [
-            "samePublisher",
+            "sharedGenre",
             "sharedPlayerMode",
-            "closeReleaseEra",
             "sharedKeywords",
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.330905
+          "score": 0.332408
         }
       ],
       "similar": [
@@ -261250,17 +261250,6 @@
           "score": 0.242472
         },
         {
-          "id": "family-28614695a6c63967fcd06ea40679bd1308f3f0271602d262e6c57413f2e4950c",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.215243
-        },
-        {
           "id": "family-ad5b5570dca6983f1efda06536b30e3c4fc57f2c8c4b2b90fe2ce5dd034e62f3",
           "reasons": [
             "sharedPlayerMode",
@@ -261270,6 +261259,16 @@
             "samePlatform"
           ],
           "score": 0.211659
+        },
+        {
+          "id": "family-69f5f6b542951838659961d9a2cdddb5c4529176a40ad9fecc1cbab1d5983610",
+          "reasons": [
+            "sharedPlayerMode",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.197298
         },
         {
           "id": "family-68b80da698f4bd7c1d964d96f20528aa5d56203321d0f869e8325cbaea20db20",
@@ -261284,14 +261283,15 @@
           "score": 0.196616
         },
         {
-          "id": "family-69f5f6b542951838659961d9a2cdddb5c4529176a40ad9fecc1cbab1d5983610",
+          "id": "family-28614695a6c63967fcd06ea40679bd1308f3f0271602d262e6c57413f2e4950c",
           "reasons": [
+            "sharedGenre",
             "sharedPlayerMode",
             "sharedKeywords",
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.193809
+          "score": 0.19441
         },
         {
           "id": "family-571fa73c10a5c8d6e2db00eb68bf7bd2dd103c0001ef8080c47aa68efc482d7c",
@@ -276787,7 +276787,17 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.422969
+          "score": 0.452969
+        },
+        {
+          "id": "family-7dd776de4f761ce431847e1711fcc9fa4f3aee6036a099e15d6f897fc2eaae0a",
+          "reasons": [
+            "sharedGenre",
+            "sharedKeywords",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.263087
         },
         {
           "id": "family-557195344607d6cac44a723bbb34261cbf1cb07322430de2c1cb3dd3b85e450d",
@@ -276798,17 +276808,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.270016
-        },
-        {
-          "id": "family-7dd776de4f761ce431847e1711fcc9fa4f3aee6036a099e15d6f897fc2eaae0a",
-          "reasons": [
-            "sharedGenre",
-            "sharedKeywords",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.255625
+          "score": 0.260849
         },
         {
           "id": "family-1de16974efdeb7409c25c357584740b42762bc38ea377d19d5dbb11514bde18a",
@@ -276861,7 +276861,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.185434
+          "score": 0.181156
         },
         {
           "id": "family-c9784d4001ed4011ef7fbbea3840a21d13c433410537acf5c5ee7f8400fa67f0",
@@ -276916,7 +276916,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.520191
+          "score": 0.550191
         },
         {
           "id": "family-4925193c64ede978b97cc414e444ce44985610772a8ab42e40cc66afad89aa8f",
@@ -280960,7 +280960,7 @@
           "score": 0.186517
         },
         {
-          "id": "family-446006ba29e26c95d3445d5ee93c0629a369ced750a8dde278661a4de6cab18f",
+          "id": "family-1154990fe69b03632c52b3e25ef2b5173b0e10d37bf010fe00bca0e1407304e1",
           "reasons": [
             "sharedGenre",
             "sharedPlayerMode",
@@ -280968,7 +280968,7 @@
             "sameTier",
             "samePlatform"
           ],
-          "score": 0.181922
+          "score": 0.180667
         },
         {
           "id": "family-4242366ca69a3dcb77f60f234bb947a0823030e9ac99edbbf7110546f7575266",
@@ -289193,6 +289193,17 @@
           "score": 0.331293
         },
         {
+          "id": "family-446006ba29e26c95d3445d5ee93c0629a369ced750a8dde278661a4de6cab18f",
+          "reasons": [
+            "sharedGenre",
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.33
+        },
+        {
           "id": "family-e13ebbd1dfe88521f5bfc0a0b765c32fccdc613110ed183924b894679a956980",
           "reasons": [
             "sharedGenre",
@@ -289235,16 +289246,6 @@
             "samePlatform"
           ],
           "score": 0.323796
-        },
-        {
-          "id": "family-7dd776de4f761ce431847e1711fcc9fa4f3aee6036a099e15d6f897fc2eaae0a",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.321333
         }
       ],
       "similar": [
@@ -289329,6 +289330,17 @@
           "score": 0.331293
         },
         {
+          "id": "family-446006ba29e26c95d3445d5ee93c0629a369ced750a8dde278661a4de6cab18f",
+          "reasons": [
+            "sharedGenre",
+            "sharedPlayerMode",
+            "closeReleaseEra",
+            "sameTier",
+            "samePlatform"
+          ],
+          "score": 0.33
+        },
+        {
           "id": "family-e13ebbd1dfe88521f5bfc0a0b765c32fccdc613110ed183924b894679a956980",
           "reasons": [
             "sharedGenre",
@@ -289371,16 +289383,6 @@
             "samePlatform"
           ],
           "score": 0.323796
-        },
-        {
-          "id": "family-7dd776de4f761ce431847e1711fcc9fa4f3aee6036a099e15d6f897fc2eaae0a",
-          "reasons": [
-            "sharedGenre",
-            "sharedPlayerMode",
-            "sameTier",
-            "samePlatform"
-          ],
-          "score": 0.321333
         }
       ]
     }

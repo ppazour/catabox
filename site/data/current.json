@@ -1,22 +1,22 @@
 {
-  "catalogHash": "9f22477958844ae5b98895222a10cbd7e7ba315fdb7d5a8a1370a4261a9174a5",
+  "catalogHash": "77e43c2d661317ceb0aa8b090d4c80a1bb4a5523fc610308b0c09ce7497b27be",
   "counts": {
     "diffs": {
       "essentialNotPremium": 0,
       "essentialNotUltimate": 0,
-      "premiumNotEssential": 423,
+      "premiumNotEssential": 426,
       "premiumNotUltimate": 0,
       "ultimateNotEssential": 765,
-      "ultimateNotPremium": 342
+      "ultimateNotPremium": 339
     },
-    "leavingSoon": 0,
+    "leavingSoon": 7,
     "leavingSoonPlatforms": {
-      "console": 0,
-      "pc": 0
+      "console": 6,
+      "pc": 6
     },
     "platforms": {
       "console": 617,
-      "pc": 595
+      "pc": 596
     },
     "segments": {
       "allTiers": 130,
@@ -24,26 +24,26 @@
       "premiumEssential": 0,
       "premiumOnly": 0,
       "ultimateEssential": 0,
-      "ultimateOnly": 342,
-      "ultimatePremium": 423
+      "ultimateOnly": 339,
+      "ultimatePremium": 426
     },
     "tierPlatforms": {
       "essential": {
         "console": 97,
-        "pc": 84
+        "pc": 85
       },
       "premium": {
-        "console": 420,
-        "pc": 397
+        "console": 423,
+        "pc": 401
       },
       "ultimate": {
         "console": 617,
-        "pc": 595
+        "pc": 596
       }
     },
     "tiers": {
       "essential": 130,
-      "premium": 553,
+      "premium": 556,
       "ultimate": 895
     },
     "total": 895
@@ -183,6 +183,7 @@
       "9NJ5WV40PD08",
       "9NJC29JG70LM",
       "9NJCVGS6T30K",
+      "9NJJVQZ3BVPX",
       "9NJRRVNZ8MRJ",
       "9NJWFF2KHL6H",
       "9NJWTJSVGVLJ",
@@ -248,6 +249,7 @@
       "9NV8BWGH15GN",
       "9NVC9KWJVLT0",
       "9NVQBQ3F6W9W",
+      "9NVV0M74W05C",
       "9NWB9PL1L2PQ",
       "9NWDPFPPK30V",
       "9NWNLS28ZG37",
@@ -324,6 +326,7 @@
       "9P8NKVVB0XQJ",
       "9P8NSTDMZ11P",
       "9P8PS6993LSL",
+      "9P8RMKXRML7D",
       "9P8S1MN4066K",
       "9P8V7HR160B4",
       "9P8XKV2D5DZ5",
@@ -1332,7 +1335,6 @@
       "9NHMC3SJBGZK",
       "9NJ67TQQ51Z0",
       "9NJ71RH89RJ5",
-      "9NJJVQZ3BVPX",
       "9NJRSC0B0K88",
       "9NK039GWVTVC",
       "9NK13T4QFPQW",
@@ -1380,7 +1382,6 @@
       "9NVJ4L71DF5Q",
       "9NVQ4ZLJGMDV",
       "9NVRJS95FLM9",
-      "9NVV0M74W05C",
       "9NVZ03XT8S2P",
       "9NWPW7F19FS5",
       "9NWS5S7ZGD9T",
@@ -1435,7 +1436,6 @@
       "9P861V1542BL",
       "9P8H220G3S4P",
       "9P8RC7S4NRQ3",
-      "9P8RMKXRML7D",
       "9P8X6TVW9ZW8",
       "9P96HK15H8W8",
       "9P9FTXPKQ35P",
@@ -9976,8 +9976,11 @@
       ],
       "heroArt": "https://store-images.s-microsoft.com/image/apps.63442.13656707570024266.6eb12281-8416-458c-8123-d1d704e3a0c1.dab1e435-5e21-4bba-b3dd-4852c5fb6e42",
       "id": "family-e8e9dbae442a9c3e9b4188d0ede31e9d6fcc22dba80fca94fb3966bd003e8c22",
-      "leavingSoon": false,
-      "leavingSoonPlatforms": [],
+      "leavingSoon": true,
+      "leavingSoonPlatforms": [
+        "console",
+        "pc"
+      ],
       "memberships": [
         "ultimate",
         "premium"
@@ -11010,10 +11013,15 @@
       "leavingSoon": false,
       "leavingSoonPlatforms": [],
       "memberships": [
-        "ultimate"
+        "ultimate",
+        "premium"
       ],
       "pegiRating": "PEGI 3",
       "platformByTier": {
+        "premium": [
+          "console",
+          "pc"
+        ],
         "ultimate": [
           "console",
           "pc"
@@ -11043,7 +11051,7 @@
         "https://store-images.s-microsoft.com/image/apps.19209.13675289401486045.33005549-bcc0-4a86-b902-fde3b1faf781.ba494a6b-55e3-4ec3-baee-12f0212367b7?w=640&h=360&q=80&format=jpg",
         "https://store-images.s-microsoft.com/image/apps.43215.13675289401486045.33005549-bcc0-4a86-b902-fde3b1faf781.8593695e-7214-4bf3-8530-19e004c54aeb?w=640&h=360&q=80&format=jpg"
       ],
-      "segment": "ultimateOnly",
+      "segment": "ultimatePremium",
       "shortDescription": "Time to clock in at DE NILE SHIPPING, the world’s “most efficient” warehouse! Work together in online co-op with up to 4 players to fulfill orders of increasingly chaotic, physics-based boxes. Time is money, and safety is no concern… just try not to crash out!",
       "sortTitle": "crashout crew",
       "supportsCoop": true,
@@ -14904,13 +14912,13 @@
       "releaseDate": "2026-09-22",
       "screenshots": [
         "https://store-images.s-microsoft.com/image/apps.4760.14221973547534254.c9400a22-a0eb-4428-bc72-11e2270ad849.7960bb1d-7dbf-4f4c-a195-f9a2b5015e74?w=640&h=360&q=80&format=jpg",
-        "https://store-images.s-microsoft.com/image/apps.5221.14221973547534254.c9400a22-a0eb-4428-bc72-11e2270ad849.ccbadb30-f4a6-4fb4-9076-d0afa54af41d?w=640&h=360&q=80&format=jpg",
-        "https://store-images.s-microsoft.com/image/apps.59490.14221973547534254.c9400a22-a0eb-4428-bc72-11e2270ad849.ada16457-6dcc-4efe-848e-ea42e132a8e9?w=640&h=360&q=80&format=jpg",
-        "https://store-images.s-microsoft.com/image/apps.30859.14221973547534254.c9400a22-a0eb-4428-bc72-11e2270ad849.02a1fd44-39a1-4d8e-9c8c-141ea85f32a2?w=640&h=360&q=80&format=jpg",
-        "https://store-images.s-microsoft.com/image/apps.48821.14221973547534254.c9400a22-a0eb-4428-bc72-11e2270ad849.dd0d0ad6-6f8d-4de1-89ba-0e289143d609?w=640&h=360&q=80&format=jpg",
-        "https://store-images.s-microsoft.com/image/apps.59482.14221973547534254.51738891-52ac-485b-a4fa-72a87ef9f7c8.c9e2cb85-0f2d-42e8-8af6-93937f5d6030?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.61577.14221973547534254.7a7b46a0-3e57-4b75-8aa1-6ffcb8b12afe.7a6f16ae-52ab-446f-8830-0052da0fcb72?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.35141.14221973547534254.7a7b46a0-3e57-4b75-8aa1-6ffcb8b12afe.ecf65f1c-9fea-4a4b-8fd1-48b2c98616b2?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.38418.14221973547534254.7a7b46a0-3e57-4b75-8aa1-6ffcb8b12afe.93f11738-a253-40d2-86a8-a4995aa827cd?w=640&h=360&q=80&format=jpg",
         "https://store-images.s-microsoft.com/image/apps.35885.14221973547534254.51738891-52ac-485b-a4fa-72a87ef9f7c8.af3ae0e1-11fe-49eb-9caa-3d392fddb847?w=640&h=360&q=80&format=jpg",
-        "https://store-images.s-microsoft.com/image/apps.22298.14221973547534254.c9400a22-a0eb-4428-bc72-11e2270ad849.88678f12-ac41-4c21-bcad-bb783ef4d825?w=640&h=360&q=80&format=jpg"
+        "https://store-images.s-microsoft.com/image/apps.5221.14221973547534254.c9400a22-a0eb-4428-bc72-11e2270ad849.ccbadb30-f4a6-4fb4-9076-d0afa54af41d?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.22185.14221973547534254.366b3073-4b22-49e4-8f99-23ba3e1d9300.2b4d9bb9-08d1-4622-8bbb-f76a491da1bd?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.58126.14221973547534254.7a7b46a0-3e57-4b75-8aa1-6ffcb8b12afe.20a8dd57-7d2d-4dba-b06c-d6031b61d3fb?w=640&h=360&q=80&format=jpg"
       ],
       "segment": "ultimatePremium",
       "shortDescription": "Explore the most immersive Arrakis ever created in Dune: Awakening, an epic open-world survival adventure. Master the slow blade, outrun the sandworm, craft an ornithopter, build a home, and unravel a cinematic storyline with friends or in single-player.",
@@ -19377,7 +19385,7 @@
       "publisher": "SQUARE ENIX",
       "ratingId": "PEGI:16",
       "ratingSystem": "PEGI",
-      "releaseDate": "2026-01-22",
+      "releaseDate": "2026-01-21",
       "screenshots": [
         "https://store-images.s-microsoft.com/image/apps.19531.14378305291947412.bd502b16-8ce7-4985-8334-40c582006123.7c96de38-14a7-42b2-a134-b78737779c9b?w=640&h=360&q=80&format=jpg",
         "https://store-images.s-microsoft.com/image/apps.47826.14378305291947412.bd502b16-8ce7-4985-8334-40c582006123.585ccd8b-c239-4e65-b920-cc45efee889f?w=640&h=360&q=80&format=jpg",
@@ -20096,8 +20104,11 @@
       ],
       "heroArt": "https://store-images.s-microsoft.com/image/apps.11794.14401580739712929.1516cf95-6368-4bda-ba63-aea64b42d32f.4458b648-1d9d-4798-8525-94ef88449729",
       "id": "family-7f714efbdb1a08a7088ffd9d8fd2db983e29ab2aba4c20e602369af50234f553",
-      "leavingSoon": false,
-      "leavingSoonPlatforms": [],
+      "leavingSoon": true,
+      "leavingSoonPlatforms": [
+        "console",
+        "pc"
+      ],
       "memberships": [
         "ultimate",
         "premium"
@@ -20726,8 +20737,11 @@
       ],
       "heroArt": "https://store-images.s-microsoft.com/image/apps.53246.13643221603035245.ddde7541-3c1c-43b1-8b36-964427f91e73.117e0b3f-3f9b-42c1-af93-941770647d68",
       "id": "family-47a44135674331a8c7308fc780ead5dbdaae29953cf164ceb1079d938dd7d9d6",
-      "leavingSoon": false,
-      "leavingSoonPlatforms": [],
+      "leavingSoon": true,
+      "leavingSoonPlatforms": [
+        "console",
+        "pc"
+      ],
       "memberships": [
         "ultimate",
         "premium"
@@ -25184,10 +25198,15 @@
       "leavingSoon": false,
       "leavingSoonPlatforms": [],
       "memberships": [
-        "ultimate"
+        "ultimate",
+        "premium"
       ],
       "pegiRating": "PEGI 3",
       "platformByTier": {
+        "premium": [
+          "console",
+          "pc"
+        ],
         "ultimate": [
           "console",
           "pc"
@@ -25214,7 +25233,7 @@
         "https://store-images.s-microsoft.com/image/apps.46418.14457562359158030.5e16d94e-ba1b-4212-969b-21b5f41f5ec2.b9840410-8c5f-49b6-8e8a-e54cebcee34b?w=640&h=360&q=80&format=jpg",
         "https://store-images.s-microsoft.com/image/apps.58987.14457562359158030.5e16d94e-ba1b-4212-969b-21b5f41f5ec2.ecdef788-86eb-4888-9a2b-439766b2eb63?w=640&h=360&q=80&format=jpg"
       ],
-      "segment": "ultimateOnly",
+      "segment": "ultimatePremium",
       "shortDescription": "inKONBINI: One Store. Many Stories is a cozy slice-of-life game about running a small-town convenience store, inspired by early 1990s Japan. Meet regulars, stock shelves, and watch quiet, everyday moments turn into meaningful stories.",
       "sortTitle": "inkonbini: one store. many stories",
       "supportsCoop": false,
@@ -27445,8 +27464,11 @@
       ],
       "heroArt": "https://store-images.s-microsoft.com/image/apps.62243.13933652051346116.c41b4cf9-820f-47bf-ac28-da520f92a616.70594bae-0022-4e96-aff5-ae54666e1971",
       "id": "family-3e11d549b8a533ae5ede7966c7eae2bc71a3ee8a2c8261945de38b9bc5e08162",
-      "leavingSoon": false,
-      "leavingSoonPlatforms": [],
+      "leavingSoon": true,
+      "leavingSoonPlatforms": [
+        "console",
+        "pc"
+      ],
       "memberships": [
         "ultimate",
         "premium"
@@ -30273,8 +30295,11 @@
       ],
       "heroArt": "https://store-images.s-microsoft.com/image/apps.43786.13871023289633408.3b8d784d-b4cc-454a-bad2-973666e4a18a.885e7178-5ca4-471f-84dd-ea15a80352f6",
       "id": "family-0137f13aa467e210a40f99990606d563c6489307e790335ee93177736aa110b3",
-      "leavingSoon": false,
-      "leavingSoonPlatforms": [],
+      "leavingSoon": true,
+      "leavingSoonPlatforms": [
+        "console",
+        "pc"
+      ],
       "memberships": [
         "ultimate",
         "premium",
@@ -33116,10 +33141,15 @@
       "leavingSoon": false,
       "leavingSoonPlatforms": [],
       "memberships": [
-        "ultimate"
+        "ultimate",
+        "premium"
       ],
       "pegiRating": "PEGI PEGI:18P",
       "platformByTier": {
+        "premium": [
+          "console",
+          "pc"
+        ],
         "ultimate": [
           "console",
           "pc"
@@ -33146,7 +33176,7 @@
         "https://store-images.s-microsoft.com/image/apps.46016.14086924108488409.8dd1428c-d108-469c-b8d2-05e105d1cd97.99898e98-1490-420d-b045-39b186239e46?w=640&h=360&q=80&format=jpg",
         "https://store-images.s-microsoft.com/image/apps.13103.14086924108488409.8dd1428c-d108-469c-b8d2-05e105d1cd97.15c44208-c671-4ffa-a605-d89ec89d9a13?w=640&h=360&q=80&format=jpg"
       ],
-      "segment": "ultimateOnly",
+      "segment": "ultimatePremium",
       "shortDescription": "The Outer Worlds 2 is the sequel to the award-winning first-person sci-fi RPG from Obsidian Entertainment.",
       "sortTitle": "outer worlds 2",
       "supportsCoop": false,
@@ -43092,8 +43122,11 @@
       ],
       "heroArt": "https://store-images.s-microsoft.com/image/apps.38776.13510847361693800.60401b82-c495-4eb5-9aae-6b84c459941e.e2dcabbf-42bc-49d8-a9a7-c3a0a8e61f75",
       "id": "family-df1d6de99ce1bff5bcf809eaea7ba9bc8b27868f260494f074b50bcf43e84269",
-      "leavingSoon": false,
-      "leavingSoonPlatforms": [],
+      "leavingSoon": true,
+      "leavingSoonPlatforms": [
+        "console",
+        "pc"
+      ],
       "memberships": [
         "ultimate",
         "premium"
@@ -48691,17 +48724,21 @@
       "pegiRating": "PEGI 16",
       "platformByTier": {
         "essential": [
-          "console"
+          "console",
+          "pc"
         ],
         "premium": [
-          "console"
+          "console",
+          "pc"
         ],
         "ultimate": [
-          "console"
+          "console",
+          "pc"
         ]
       },
       "platforms": [
-        "console"
+        "console",
+        "pc"
       ],
       "playerModes": [
         "Online co-op",
@@ -49631,7 +49668,7 @@
     },
     {
       "availableInFR": true,
-      "boxArt": "https://store-images.s-microsoft.com/image/apps.16023.13914660851585642.9f8fad79-398d-4e02-8c2d-0e82d5db2e14.bbde161d-e55b-4b24-af08-ed43669ee72d",
+      "boxArt": "https://store-images.s-microsoft.com/image/apps.13709.13914660851585642.c86b5e1a-1876-4f90-9d8d-670a48ce5840.2b89b207-3483-4b48-be81-452734ad70a7",
       "description": "World of Tanks: HEAT is a free-to-play PvP vehicle shooter with powerful hero abilities and explosive team combat. Pilot customizable tanks, unleash Agent skills, and take control in 10v10 online battles where tactical warfare meets FPS-style intensity.",
       "developer": "Wargaming.net",
       "familyKey": "world of tanks heat",
@@ -49671,7 +49708,7 @@
       "playerModes": [
         "Online multiplayer (2-20)"
       ],
-      "poster": "https://store-images.s-microsoft.com/image/apps.1633.13914660851585642.9f8fad79-398d-4e02-8c2d-0e82d5db2e14.345778d3-efb1-4381-bed7-e88d3ce0df31",
+      "poster": "https://store-images.s-microsoft.com/image/apps.24293.13914660851585642.c86b5e1a-1876-4f90-9d8d-670a48ce5840.32dbf72a-3ea2-414e-a89e-4025a2257295",
       "primaryVariantId": "9N11JM7F5CXK",
       "publisher": "Wargaming.net",
       "ratingId": "PEGI:16",
@@ -49706,7 +49743,7 @@
     },
     {
       "availableInFR": true,
-      "boxArt": "https://store-images.s-microsoft.com/image/apps.26657.13660342589962425.83c35c19-74e3-4695-9f5e-d36d0fcd1705.c3a30a27-cb29-455f-b385-d4e6b5653acf",
+      "boxArt": "https://store-images.s-microsoft.com/image/apps.61114.13660342589962425.ce7012f1-fb7f-4d27-9e07-5d6fa6db6330.f547b101-7f20-4fe6-9d2a-b0d333d8c371",
       "description": "World of Warships is a free-to-play naval action game where you command over 800 historical warships in tactical team battles. Choose your ship type, master its strengths, and outplay rivals at sea. Build a fleet and rule the sea!",
       "developer": "Wargaming Group Limited",
       "familyKey": "world of warships",
@@ -49716,7 +49753,7 @@
         "Simulation",
         "Strategy"
       ],
-      "heroArt": "https://store-images.s-microsoft.com/image/apps.60668.13660342589962425.83c35c19-74e3-4695-9f5e-d36d0fcd1705.4af43d3b-ab05-4fce-88e9-c1e3a4774885",
+      "heroArt": "https://store-images.s-microsoft.com/image/apps.63581.13660342589962425.ce7012f1-fb7f-4d27-9e07-5d6fa6db6330.0ebe5d70-2fe0-4379-9fdf-9dd51ed64b4e",
       "id": "family-775c82637827ce4530e0968421888521ec86c71afd54cbc7d0223dece2afc556",
       "leavingSoon": false,
       "leavingSoonPlatforms": [],
@@ -49744,7 +49781,7 @@
         "Online co-op (2-12)",
         "Online multiplayer (2-24)"
       ],
-      "poster": "https://store-images.s-microsoft.com/image/apps.24728.13660342589962425.83c35c19-74e3-4695-9f5e-d36d0fcd1705.d32f03d7-3c2e-4a7c-9399-971eb467f09f",
+      "poster": "https://store-images.s-microsoft.com/image/apps.57774.13660342589962425.ce7012f1-fb7f-4d27-9e07-5d6fa6db6330.6b684dc4-027f-4466-9134-d4fde6a945fb",
       "primaryVariantId": "9NK9K07FDPJV",
       "publisher": "Wargaming Group Limited",
       "ratingId": "PEGI:16",
@@ -50555,19 +50592,19 @@
     "diffs": {
       "essentialNotPremium": 0,
       "essentialNotUltimate": 0,
-      "premiumNotEssential": 362,
+      "premiumNotEssential": 365,
       "premiumNotUltimate": 0,
       "ultimateNotEssential": 611,
-      "ultimateNotPremium": 249
+      "ultimateNotPremium": 246
     },
-    "leavingSoon": 0,
+    "leavingSoon": 6,
     "leavingSoonPlatforms": {
-      "console": 0,
-      "pc": 0
+      "console": 6,
+      "pc": 6
     },
     "platforms": {
       "console": 607,
-      "pc": 594
+      "pc": 595
     },
     "segments": {
       "allTiers": 110,
@@ -50575,26 +50612,26 @@
       "premiumEssential": 0,
       "premiumOnly": 0,
       "ultimateEssential": 0,
-      "ultimateOnly": 249,
-      "ultimatePremium": 362
+      "ultimateOnly": 246,
+      "ultimatePremium": 365
     },
     "tierPlatforms": {
       "essential": {
         "console": 95,
-        "pc": 84
+        "pc": 85
       },
       "premium": {
-        "console": 416,
-        "pc": 396
+        "console": 419,
+        "pc": 400
       },
       "ultimate": {
         "console": 607,
-        "pc": 594
+        "pc": 595
       }
     },
     "tiers": {
       "essential": 110,
-      "premium": 472,
+      "premium": 475,
       "ultimate": 721
     },
     "total": 721
@@ -50656,6 +50693,7 @@
       "family-1ffa2b6e2603296f279c9c66eeee1a52eb84257676a31b26e78fd89990bcc027",
       "family-2069ab02b7109159e37a2a84003b695651d69d972aa3da9d506a25f267efaf31",
       "family-20d3161318d2def42885901e8d397ffe7535f1712f60c1599c7471c6b8ad674f",
+      "family-21150f16ba783d555aa672d3e2a83a3707e0ba3ab9042aea987f2821437fa61c",
       "family-230904975adb7fd1eab1ffcddbf3004a7af39f2c2583b1baf64cb6307b07519b",
       "family-235daca5da4fde79ee7261555db78efae7661fde6a4b26b2e68b954f20ca9a89",
       "family-24020ba80b7efc10782907ee629346bab68ab0942f3168e3c8a25259ae4af39d",
@@ -50666,6 +50704,7 @@
       "family-25a63d8ecd870f91139c2832f246e71939e91ae8d05a5eaf80bc55e682a89383",
       "family-2602b4b687d9db499209af5c1039ef95c4691a9070876561982fb9251731f690",
       "family-282a77adf19029d42299e030bb3cf54f48efedd977d1f96168ac316e92f6fa3b",
+      "family-28614695a6c63967fcd06ea40679bd1308f3f0271602d262e6c57413f2e4950c",
       "family-28fe7f513f2eacded3d01d0dc64afbc56d8e8878e2b19675af7eb5247583685d",
       "family-297d4f4dc81157f66948c0695dde74a56af91bb5adbc72e39023c57cc4e5c443",
       "family-2a2ae6405cf31deb43c853fee0dc3c2c5a3139f3fe02bb786be482946c307d6e",
@@ -50864,6 +50903,7 @@
       "family-b6e98b3821a020c368cb04b02a0f4303f4beac8094a52e6514dec56f6daa2c70",
       "family-b87a59392d8ce11bff8573a2377050254d68877800994c63ed744d94ac77afdf",
       "family-b9c0a1f9fc0517773a5cd1828af15c999051fbadee24edafc22b68846d392d8d",
+      "family-b9da3408e29dfbdec99ec6c1f5ab38011939e85f27139d4ecb2c1122a8d547dd",
       "family-bc2ab01c7985e74cb371cb450c54acc9ceccc186185fe25708b235a4a3ecac3f",
       "family-be0f7699f578b829838e74851a6de8442b325faf294e05031d99bcec6795a06f",
       "family-bf0f7781e6f7a8e1df383d53942c257cb23e09e7c2a406afe6ee7f35e93806ff",
@@ -51611,7 +51651,6 @@
       "family-1cea7c43f4964710c9242c114cd91ca2440121ca0a855ef69273523a8cdb3177",
       "family-1e891ebc1e3f7436118b2f44eee5d15661df91abd9b028fe7cae5f17078d1788",
       "family-1f8a1b85141e78528bc067ad9e69e8527fcb363bb6ed3ab83b3c66dea2ac5e87",
-      "family-21150f16ba783d555aa672d3e2a83a3707e0ba3ab9042aea987f2821437fa61c",
       "family-211d5aefb5c301afc4815f74b7f157142fa4813903cd094869da601efc78e33c",
       "family-2372726c85a5c937e05b99ecdf433411adac26b5e685e0d11de7848fa4d06000",
       "family-2374199d1da145e35bf576ddbc313cb7678895c7d248041fc9b448be51d831d9",
@@ -51621,7 +51660,6 @@
       "family-260cf9d601299478e944a22da956d9b34ecc00ee28d9b424db6eeb3817a89823",
       "family-27aeffb9ec64a966e2646e52150d8e153ab304a548457d5606be86f373e4b8a2",
       "family-27f56d7c1b47ff89c495df86e969eae4ae4230e0bd8dd12234af674181c5047c",
-      "family-28614695a6c63967fcd06ea40679bd1308f3f0271602d262e6c57413f2e4950c",
       "family-29eea510e02c2112c574ef2188237d17bc73bfd9f76dd78feb0bcdc4a701799d",
       "family-2a7f8996d9aa1cca3e0d8ff996827209e572c78dc630b326e2df8c148c5b1d7e",
       "family-2c1a4af8a9b3d3dc89cdb47adb2523040581ded80ed7e74dde7322559762ce28",
@@ -51755,7 +51793,6 @@
       "family-b3540543008b44440c66ce2805ed3a763d1cd109875cdecef6d63f7b20dcf9c9",
       "family-b7407705df99c4b9de7ba28f16a230a74f2fdbd3e60cda5e703e31a9d2a8cd1f",
       "family-b8682800fa954fd4112d436eec33eb1ca3f5ded4a99a06d2db414897b21d8926",
-      "family-b9da3408e29dfbdec99ec6c1f5ab38011939e85f27139d4ecb2c1122a8d547dd",
       "family-bd8bb835acc009dfbafed576202f2aaf0d96bbdd729594a7755b80b61657acea",
       "family-bec4b5d0a134d40f0ba0e01b9223f9fb19cecdd83433bf03876223b93af38658",
       "family-bfabceb9b4b45509a9422af17e876f8dbcd4e02682c6a9e2d67c3f4e17df4fe3",
@@ -51832,7 +51869,7 @@
       "family-fd4705f4895fbd944ea692ce1e49c04e6d85c9eb013becebcca1704d7ea59bf9"
     ]
   },
-  "familyHash": "c8eed419f69496f5bf43045d059be516c38593d3c3caed6b0884289ba2f27c5d",
+  "familyHash": "f343f416f277eabece96018364488cdd0efbbedbe36c7df100daaa1e91a3b74a",
   "familySegments": {
     "allTiers": [
       "family-012e41cf02148984e24435be4dd5f3b1a699130cc5bbfdc12dd37bbfb5aae9aa",
@@ -51981,7 +52018,6 @@
       "family-1cea7c43f4964710c9242c114cd91ca2440121ca0a855ef69273523a8cdb3177",
       "family-1e891ebc1e3f7436118b2f44eee5d15661df91abd9b028fe7cae5f17078d1788",
       "family-1f8a1b85141e78528bc067ad9e69e8527fcb363bb6ed3ab83b3c66dea2ac5e87",
-      "family-21150f16ba783d555aa672d3e2a83a3707e0ba3ab9042aea987f2821437fa61c",
       "family-211d5aefb5c301afc4815f74b7f157142fa4813903cd094869da601efc78e33c",
       "family-2372726c85a5c937e05b99ecdf433411adac26b5e685e0d11de7848fa4d06000",
       "family-2374199d1da145e35bf576ddbc313cb7678895c7d248041fc9b448be51d831d9",
@@ -51991,7 +52027,6 @@
       "family-260cf9d601299478e944a22da956d9b34ecc00ee28d9b424db6eeb3817a89823",
       "family-27aeffb9ec64a966e2646e52150d8e153ab304a548457d5606be86f373e4b8a2",
       "family-27f56d7c1b47ff89c495df86e969eae4ae4230e0bd8dd12234af674181c5047c",
-      "family-28614695a6c63967fcd06ea40679bd1308f3f0271602d262e6c57413f2e4950c",
       "family-29eea510e02c2112c574ef2188237d17bc73bfd9f76dd78feb0bcdc4a701799d",
       "family-2a7f8996d9aa1cca3e0d8ff996827209e572c78dc630b326e2df8c148c5b1d7e",
       "family-2c1a4af8a9b3d3dc89cdb47adb2523040581ded80ed7e74dde7322559762ce28",
@@ -52125,7 +52160,6 @@
       "family-b3540543008b44440c66ce2805ed3a763d1cd109875cdecef6d63f7b20dcf9c9",
       "family-b7407705df99c4b9de7ba28f16a230a74f2fdbd3e60cda5e703e31a9d2a8cd1f",
       "family-b8682800fa954fd4112d436eec33eb1ca3f5ded4a99a06d2db414897b21d8926",
-      "family-b9da3408e29dfbdec99ec6c1f5ab38011939e85f27139d4ecb2c1122a8d547dd",
       "family-bd8bb835acc009dfbafed576202f2aaf0d96bbdd729594a7755b80b61657acea",
       "family-bec4b5d0a134d40f0ba0e01b9223f9fb19cecdd83433bf03876223b93af38658",
       "family-bfabceb9b4b45509a9422af17e876f8dbcd4e02682c6a9e2d67c3f4e17df4fe3",
@@ -52255,6 +52289,7 @@
       "family-1ffa2b6e2603296f279c9c66eeee1a52eb84257676a31b26e78fd89990bcc027",
       "family-2069ab02b7109159e37a2a84003b695651d69d972aa3da9d506a25f267efaf31",
       "family-20d3161318d2def42885901e8d397ffe7535f1712f60c1599c7471c6b8ad674f",
+      "family-21150f16ba783d555aa672d3e2a83a3707e0ba3ab9042aea987f2821437fa61c",
       "family-230904975adb7fd1eab1ffcddbf3004a7af39f2c2583b1baf64cb6307b07519b",
       "family-235daca5da4fde79ee7261555db78efae7661fde6a4b26b2e68b954f20ca9a89",
       "family-24020ba80b7efc10782907ee629346bab68ab0942f3168e3c8a25259ae4af39d",
@@ -52265,6 +52300,7 @@
       "family-25a63d8ecd870f91139c2832f246e71939e91ae8d05a5eaf80bc55e682a89383",
       "family-2602b4b687d9db499209af5c1039ef95c4691a9070876561982fb9251731f690",
       "family-282a77adf19029d42299e030bb3cf54f48efedd977d1f96168ac316e92f6fa3b",
+      "family-28614695a6c63967fcd06ea40679bd1308f3f0271602d262e6c57413f2e4950c",
       "family-28fe7f513f2eacded3d01d0dc64afbc56d8e8878e2b19675af7eb5247583685d",
       "family-297d4f4dc81157f66948c0695dde74a56af91bb5adbc72e39023c57cc4e5c443",
       "family-2a2ae6405cf31deb43c853fee0dc3c2c5a3139f3fe02bb786be482946c307d6e",
@@ -52463,6 +52499,7 @@
       "family-b6e98b3821a020c368cb04b02a0f4303f4beac8094a52e6514dec56f6daa2c70",
       "family-b87a59392d8ce11bff8573a2377050254d68877800994c63ed744d94ac77afdf",
       "family-b9c0a1f9fc0517773a5cd1828af15c999051fbadee24edafc22b68846d392d8d",
+      "family-b9da3408e29dfbdec99ec6c1f5ab38011939e85f27139d4ecb2c1122a8d547dd",
       "family-bc2ab01c7985e74cb371cb450c54acc9ceccc186185fe25708b235a4a3ecac3f",
       "family-be0f7699f578b829838e74851a6de8442b325faf294e05031d99bcec6795a06f",
       "family-bf0f7781e6f7a8e1df383d53942c257cb23e09e7c2a406afe6ee7f35e93806ff",
@@ -61371,8 +61408,11 @@
       ],
       "heroArt": "https://store-images.s-microsoft.com/image/apps.63442.13656707570024266.6eb12281-8416-458c-8123-d1d704e3a0c1.dab1e435-5e21-4bba-b3dd-4852c5fb6e42",
       "id": "9NKHKBQJSSC3",
-      "leavingSoon": false,
-      "leavingSoonPlatforms": [],
+      "leavingSoon": true,
+      "leavingSoonPlatforms": [
+        "console",
+        "pc"
+      ],
       "memberships": [
         "ultimate",
         "premium"
@@ -62519,10 +62559,15 @@
       "leavingSoon": false,
       "leavingSoonPlatforms": [],
       "memberships": [
-        "ultimate"
+        "ultimate",
+        "premium"
       ],
       "pegiRating": "PEGI 3",
       "platformByTier": {
+        "premium": [
+          "console",
+          "pc"
+        ],
         "ultimate": [
           "console",
           "pc"
@@ -62551,7 +62596,7 @@
         "https://store-images.s-microsoft.com/image/apps.19209.13675289401486045.33005549-bcc0-4a86-b902-fde3b1faf781.ba494a6b-55e3-4ec3-baee-12f0212367b7?w=640&h=360&q=80&format=jpg",
         "https://store-images.s-microsoft.com/image/apps.43215.13675289401486045.33005549-bcc0-4a86-b902-fde3b1faf781.8593695e-7214-4bf3-8530-19e004c54aeb?w=640&h=360&q=80&format=jpg"
       ],
-      "segment": "ultimateOnly",
+      "segment": "ultimatePremium",
       "shortDescription": "Time to clock in at DE NILE SHIPPING, the world’s “most efficient” warehouse! Work together in online co-op with up to 4 players to fulfill orders of increasingly chaotic, physics-based boxes. Time is money, and safety is no concern… just try not to crash out!",
       "sortTitle": "crashout crew",
       "supportsCoop": true,
@@ -66967,13 +67012,13 @@
       "releaseDate": "2026-09-22",
       "screenshots": [
         "https://store-images.s-microsoft.com/image/apps.4760.14221973547534254.c9400a22-a0eb-4428-bc72-11e2270ad849.7960bb1d-7dbf-4f4c-a195-f9a2b5015e74?w=640&h=360&q=80&format=jpg",
-        "https://store-images.s-microsoft.com/image/apps.5221.14221973547534254.c9400a22-a0eb-4428-bc72-11e2270ad849.ccbadb30-f4a6-4fb4-9076-d0afa54af41d?w=640&h=360&q=80&format=jpg",
-        "https://store-images.s-microsoft.com/image/apps.59490.14221973547534254.c9400a22-a0eb-4428-bc72-11e2270ad849.ada16457-6dcc-4efe-848e-ea42e132a8e9?w=640&h=360&q=80&format=jpg",
-        "https://store-images.s-microsoft.com/image/apps.30859.14221973547534254.c9400a22-a0eb-4428-bc72-11e2270ad849.02a1fd44-39a1-4d8e-9c8c-141ea85f32a2?w=640&h=360&q=80&format=jpg",
-        "https://store-images.s-microsoft.com/image/apps.48821.14221973547534254.c9400a22-a0eb-4428-bc72-11e2270ad849.dd0d0ad6-6f8d-4de1-89ba-0e289143d609?w=640&h=360&q=80&format=jpg",
-        "https://store-images.s-microsoft.com/image/apps.59482.14221973547534254.51738891-52ac-485b-a4fa-72a87ef9f7c8.c9e2cb85-0f2d-42e8-8af6-93937f5d6030?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.61577.14221973547534254.7a7b46a0-3e57-4b75-8aa1-6ffcb8b12afe.7a6f16ae-52ab-446f-8830-0052da0fcb72?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.35141.14221973547534254.7a7b46a0-3e57-4b75-8aa1-6ffcb8b12afe.ecf65f1c-9fea-4a4b-8fd1-48b2c98616b2?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.38418.14221973547534254.7a7b46a0-3e57-4b75-8aa1-6ffcb8b12afe.93f11738-a253-40d2-86a8-a4995aa827cd?w=640&h=360&q=80&format=jpg",
         "https://store-images.s-microsoft.com/image/apps.35885.14221973547534254.51738891-52ac-485b-a4fa-72a87ef9f7c8.af3ae0e1-11fe-49eb-9caa-3d392fddb847?w=640&h=360&q=80&format=jpg",
-        "https://store-images.s-microsoft.com/image/apps.22298.14221973547534254.c9400a22-a0eb-4428-bc72-11e2270ad849.88678f12-ac41-4c21-bcad-bb783ef4d825?w=640&h=360&q=80&format=jpg"
+        "https://store-images.s-microsoft.com/image/apps.5221.14221973547534254.c9400a22-a0eb-4428-bc72-11e2270ad849.ccbadb30-f4a6-4fb4-9076-d0afa54af41d?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.22185.14221973547534254.366b3073-4b22-49e4-8f99-23ba3e1d9300.2b4d9bb9-08d1-4622-8bbb-f76a491da1bd?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.58126.14221973547534254.7a7b46a0-3e57-4b75-8aa1-6ffcb8b12afe.20a8dd57-7d2d-4dba-b06c-d6031b61d3fb?w=640&h=360&q=80&format=jpg"
       ],
       "segment": "ultimatePremium",
       "shortDescription": "Explore the most immersive Arrakis ever created in Dune: Awakening, an epic open-world survival adventure. Master the slow blade, outrun the sandworm, craft an ornithopter, build a home, and unravel a cinematic storyline with friends or in single-player.",
@@ -72105,7 +72150,7 @@
       "publisher": "SQUARE ENIX",
       "ratingId": "PEGI:16",
       "ratingSystem": "PEGI",
-      "releaseDate": "2026-01-22",
+      "releaseDate": "2026-01-21",
       "screenshots": [
         "https://store-images.s-microsoft.com/image/apps.19531.14378305291947412.bd502b16-8ce7-4985-8334-40c582006123.7c96de38-14a7-42b2-a134-b78737779c9b?w=640&h=360&q=80&format=jpg",
         "https://store-images.s-microsoft.com/image/apps.47826.14378305291947412.bd502b16-8ce7-4985-8334-40c582006123.585ccd8b-c239-4e65-b920-cc45efee889f?w=640&h=360&q=80&format=jpg",
@@ -72748,8 +72793,11 @@
       ],
       "heroArt": "https://store-images.s-microsoft.com/image/apps.11794.14401580739712929.1516cf95-6368-4bda-ba63-aea64b42d32f.4458b648-1d9d-4798-8525-94ef88449729",
       "id": "9NVC9KWJVLT0",
-      "leavingSoon": false,
-      "leavingSoonPlatforms": [],
+      "leavingSoon": true,
+      "leavingSoonPlatforms": [
+        "console",
+        "pc"
+      ],
       "memberships": [
         "ultimate",
         "premium"
@@ -73315,8 +73363,11 @@
       ],
       "heroArt": "https://store-images.s-microsoft.com/image/apps.53246.13643221603035245.ddde7541-3c1c-43b1-8b36-964427f91e73.117e0b3f-3f9b-42c1-af93-941770647d68",
       "id": "9NGLST31DG26",
-      "leavingSoon": false,
-      "leavingSoonPlatforms": [],
+      "leavingSoon": true,
+      "leavingSoonPlatforms": [
+        "console",
+        "pc"
+      ],
       "memberships": [
         "ultimate",
         "premium"
@@ -77905,10 +77956,15 @@
       "leavingSoon": false,
       "leavingSoonPlatforms": [],
       "memberships": [
-        "ultimate"
+        "ultimate",
+        "premium"
       ],
       "pegiRating": "PEGI 3",
       "platformByTier": {
+        "premium": [
+          "console",
+          "pc"
+        ],
         "ultimate": [
           "console",
           "pc"
@@ -77934,7 +77990,7 @@
         "https://store-images.s-microsoft.com/image/apps.46418.14457562359158030.5e16d94e-ba1b-4212-969b-21b5f41f5ec2.b9840410-8c5f-49b6-8e8a-e54cebcee34b?w=640&h=360&q=80&format=jpg",
         "https://store-images.s-microsoft.com/image/apps.58987.14457562359158030.5e16d94e-ba1b-4212-969b-21b5f41f5ec2.ecdef788-86eb-4888-9a2b-439766b2eb63?w=640&h=360&q=80&format=jpg"
       ],
-      "segment": "ultimateOnly",
+      "segment": "ultimatePremium",
       "shortDescription": "inKONBINI: One Store. Many Stories is a cozy slice-of-life game about running a small-town convenience store, inspired by early 1990s Japan. Meet regulars, stock shelves, and watch quiet, everyday moments turn into meaningful stories.",
       "sortTitle": "inkonbini: one store. many stories",
       "supportsCoop": false,
@@ -80203,8 +80259,11 @@
       ],
       "heroArt": "https://store-images.s-microsoft.com/image/apps.62243.13933652051346116.c41b4cf9-820f-47bf-ac28-da520f92a616.70594bae-0022-4e96-aff5-ae54666e1971",
       "id": "9N3F1LW9HC6C",
-      "leavingSoon": false,
-      "leavingSoonPlatforms": [],
+      "leavingSoon": true,
+      "leavingSoonPlatforms": [
+        "console",
+        "pc"
+      ],
       "memberships": [
         "ultimate",
         "premium"
@@ -83344,8 +83403,10 @@
       ],
       "heroArt": "https://store-images.s-microsoft.com/image/apps.43786.13871023289633408.3b8d784d-b4cc-454a-bad2-973666e4a18a.885e7178-5ca4-471f-84dd-ea15a80352f6",
       "id": "9MZNS9NZ97PF",
-      "leavingSoon": false,
-      "leavingSoonPlatforms": [],
+      "leavingSoon": true,
+      "leavingSoonPlatforms": [
+        "console"
+      ],
       "memberships": [
         "ultimate",
         "premium",
@@ -83409,8 +83470,10 @@
       ],
       "heroArt": "https://store-images.s-microsoft.com/image/apps.43786.14110383629447010.17706117-8769-46af-985e-db557adb3449.9655d7cb-4193-4988-8af3-060f3123596d",
       "id": "9PBWWQGXVMKC",
-      "leavingSoon": false,
-      "leavingSoonPlatforms": [],
+      "leavingSoon": true,
+      "leavingSoonPlatforms": [
+        "pc"
+      ],
       "memberships": [
         "ultimate",
         "premium",
@@ -86295,10 +86358,15 @@
       "leavingSoon": false,
       "leavingSoonPlatforms": [],
       "memberships": [
-        "ultimate"
+        "ultimate",
+        "premium"
       ],
       "pegiRating": "PEGI PEGI:18P",
       "platformByTier": {
+        "premium": [
+          "console",
+          "pc"
+        ],
         "ultimate": [
           "console",
           "pc"
@@ -86324,7 +86392,7 @@
         "https://store-images.s-microsoft.com/image/apps.46016.14086924108488409.8dd1428c-d108-469c-b8d2-05e105d1cd97.99898e98-1490-420d-b045-39b186239e46?w=640&h=360&q=80&format=jpg",
         "https://store-images.s-microsoft.com/image/apps.13103.14086924108488409.8dd1428c-d108-469c-b8d2-05e105d1cd97.15c44208-c671-4ffa-a605-d89ec89d9a13?w=640&h=360&q=80&format=jpg"
       ],
-      "segment": "ultimateOnly",
+      "segment": "ultimatePremium",
       "shortDescription": "The Outer Worlds 2 is the sequel to the award-winning first-person sci-fi RPG from Obsidian Entertainment.",
       "sortTitle": "outer worlds 2",
       "supportsCoop": false,
@@ -97217,8 +97285,11 @@
       ],
       "heroArt": "https://store-images.s-microsoft.com/image/apps.38776.13510847361693800.60401b82-c495-4eb5-9aae-6b84c459941e.e2dcabbf-42bc-49d8-a9a7-c3a0a8e61f75",
       "id": "9NBLHDB0WLHZ",
-      "leavingSoon": false,
-      "leavingSoonPlatforms": [],
+      "leavingSoon": true,
+      "leavingSoonPlatforms": [
+        "console",
+        "pc"
+      ],
       "memberships": [
         "ultimate",
         "premium"
@@ -103462,17 +103533,21 @@
       "pegiRating": "PEGI 16",
       "platformByTier": {
         "essential": [
-          "console"
+          "console",
+          "pc"
         ],
         "premium": [
-          "console"
+          "console",
+          "pc"
         ],
         "ultimate": [
-          "console"
+          "console",
+          "pc"
         ]
       },
       "platforms": [
-        "console"
+        "console",
+        "pc"
       ],
       "playerModes": [
         "Online multiplayer (2-300)",
@@ -104519,7 +104594,7 @@
     },
     {
       "availableInFR": true,
-      "boxArt": "https://store-images.s-microsoft.com/image/apps.16023.13914660851585642.9f8fad79-398d-4e02-8c2d-0e82d5db2e14.bbde161d-e55b-4b24-af08-ed43669ee72d",
+      "boxArt": "https://store-images.s-microsoft.com/image/apps.13709.13914660851585642.c86b5e1a-1876-4f90-9d8d-670a48ce5840.2b89b207-3483-4b48-be81-452734ad70a7",
       "description": "World of Tanks: HEAT is a free-to-play PvP vehicle shooter with powerful hero abilities and explosive team combat. Pilot customizable tanks, unleash Agent skills, and take control in 10v10 online battles where tactical warfare meets FPS-style intensity.",
       "developer": "Wargaming.net",
       "genres": [
@@ -104557,7 +104632,7 @@
       "playerModes": [
         "Online multiplayer (2-20)"
       ],
-      "poster": "https://store-images.s-microsoft.com/image/apps.1633.13914660851585642.9f8fad79-398d-4e02-8c2d-0e82d5db2e14.345778d3-efb1-4381-bed7-e88d3ce0df31",
+      "poster": "https://store-images.s-microsoft.com/image/apps.24293.13914660851585642.c86b5e1a-1876-4f90-9d8d-670a48ce5840.32dbf72a-3ea2-414e-a89e-4025a2257295",
       "publisher": "Wargaming.net",
       "ratingId": "PEGI:16",
       "ratingSystem": "PEGI",
@@ -104587,7 +104662,7 @@
     },
     {
       "availableInFR": true,
-      "boxArt": "https://store-images.s-microsoft.com/image/apps.26657.13660342589962425.83c35c19-74e3-4695-9f5e-d36d0fcd1705.c3a30a27-cb29-455f-b385-d4e6b5653acf",
+      "boxArt": "https://store-images.s-microsoft.com/image/apps.61114.13660342589962425.ce7012f1-fb7f-4d27-9e07-5d6fa6db6330.f547b101-7f20-4fe6-9d2a-b0d333d8c371",
       "description": "World of Warships is a free-to-play naval action game where you command over 800 historical warships in tactical team battles. Choose your ship type, master its strengths, and outplay rivals at sea. Build a fleet and rule the sea!",
       "developer": "Wargaming Group Limited",
       "genres": [
@@ -104595,7 +104670,7 @@
         "Simulation",
         "Strategy"
       ],
-      "heroArt": "https://store-images.s-microsoft.com/image/apps.60668.13660342589962425.83c35c19-74e3-4695-9f5e-d36d0fcd1705.4af43d3b-ab05-4fce-88e9-c1e3a4774885",
+      "heroArt": "https://store-images.s-microsoft.com/image/apps.63581.13660342589962425.ce7012f1-fb7f-4d27-9e07-5d6fa6db6330.0ebe5d70-2fe0-4379-9fdf-9dd51ed64b4e",
       "id": "9NK9K07FDPJV",
       "leavingSoon": false,
       "leavingSoonPlatforms": [],
@@ -104623,7 +104698,7 @@
         "Online co-op (2-12)",
         "Online multiplayer (2-24)"
       ],
-      "poster": "https://store-images.s-microsoft.com/image/apps.24728.13660342589962425.83c35c19-74e3-4695-9f5e-d36d0fcd1705.d32f03d7-3c2e-4a7c-9399-971eb467f09f",
+      "poster": "https://store-images.s-microsoft.com/image/apps.57774.13660342589962425.ce7012f1-fb7f-4d27-9e07-5d6fa6db6330.6b684dc4-027f-4466-9134-d4fde6a945fb",
       "publisher": "Wargaming Group Limited",
       "ratingId": "PEGI:16",
       "ratingSystem": "PEGI",
@@ -105448,7 +105523,7 @@
       "url": "https://www.xbox.com/en-us/games/store/zumas-revenge/BR9MPWXFBCRC"
     }
   ],
-  "generatedAt": "2026-12-01T23:56:11.803Z",
+  "generatedAt": "2026-12-03T05:07:15.519Z",
   "labels": {
     "diffs": {
       "essentialNotPremium": "Essential not Premium",
@@ -105479,9 +105554,31 @@
   },
   "language": "en-us",
   "leavingSoon": {
-    "all": [],
-    "console": [],
-    "pc": [],
+    "all": [
+      "9MZNS9NZ97PF",
+      "9N3F1LW9HC6C",
+      "9NBLHDB0WLHZ",
+      "9NGLST31DG26",
+      "9NKHKBQJSSC3",
+      "9NVC9KWJVLT0",
+      "9PBWWQGXVMKC"
+    ],
+    "console": [
+      "9MZNS9NZ97PF",
+      "9N3F1LW9HC6C",
+      "9NBLHDB0WLHZ",
+      "9NGLST31DG26",
+      "9NKHKBQJSSC3",
+      "9NVC9KWJVLT0"
+    ],
+    "pc": [
+      "9N3F1LW9HC6C",
+      "9NBLHDB0WLHZ",
+      "9NGLST31DG26",
+      "9NKHKBQJSSC3",
+      "9NVC9KWJVLT0",
+      "9PBWWQGXVMKC"
+    ],
     "unmatched": {
       "console": [],
       "pc": []
@@ -105489,28 +105586,28 @@
   },
   "leavingSoonSourceLists": [
     {
-      "count": 0,
+      "count": 6,
       "description": "Don't want the fun to end? Save on these games now.",
-      "fetchedAt": "2026-12-01T23:56:11.803Z",
+      "fetchedAt": "2026-12-03T05:07:15.519Z",
       "kind": "leavingSoon",
       "platform": "console",
       "platformLabel": "Console",
       "siglId": "393f05bf-e596-4ef6-9487-6d4fa0eab987",
-      "sourceCount": 0,
+      "sourceCount": 6,
       "status": "ok",
       "swapsApplied": [],
       "title": "Leaving soon",
       "url": "https://catalog.gamepass.com/sigls/v2?id=393f05bf-e596-4ef6-9487-6d4fa0eab987&language=en-us&market=AT"
     },
     {
-      "count": 0,
+      "count": 6,
       "description": "Don't want the fun to end? Save on these games now.",
-      "fetchedAt": "2026-12-01T23:56:11.803Z",
+      "fetchedAt": "2026-12-03T05:07:15.519Z",
       "kind": "leavingSoon",
       "platform": "pc",
       "platformLabel": "PC",
       "siglId": "cc7fc951-d00f-410e-9e02-5e4628e04163",
-      "sourceCount": 0,
+      "sourceCount": 6,
       "status": "ok",
       "swapsApplied": [],
       "title": "Leaving soon",
@@ -105956,6 +106053,7 @@
         "9NJ5WV40PD08",
         "9NJC29JG70LM",
         "9NJCVGS6T30K",
+        "9NJJVQZ3BVPX",
         "9NJRRVNZ8MRJ",
         "9NJWFF2KHL6H",
         "9NJWTJSVGVLJ",
@@ -106037,6 +106135,7 @@
         "9NV8W1KJSQLL",
         "9NVC9KWJVLT0",
         "9NVQBQ3F6W9W",
+        "9NVV0M74W05C",
         "9NWB9PL1L2PQ",
         "9NWDPFPPK30V",
         "9NWNLS28ZG37",
@@ -106122,6 +106221,7 @@
         "9P8NKVVB0XQJ",
         "9P8NSTDMZ11P",
         "9P8PS6993LSL",
+        "9P8RMKXRML7D",
         "9P8S1MN4066K",
         "9P8SQQJ5T94B",
         "9P8V7HR160B4",
@@ -106682,6 +106782,7 @@
         "9N464X6CT772",
         "9N4X0WFZ2STM",
         "9N5K7HWXL4Q6",
+        "9N76QGDS5GJR",
         "9N7CJX93ZGWN",
         "9N7GCF5SGCXC",
         "9N8CD0XZKLP4",
@@ -106920,6 +107021,7 @@
         "9NJ5WV40PD08",
         "9NJC29JG70LM",
         "9NJCVGS6T30K",
+        "9NJJVQZ3BVPX",
         "9NJRRVNZ8MRJ",
         "9NJWFF2KHL6H",
         "9NJWTJSVGVLJ",
@@ -107001,6 +107103,7 @@
         "9NV8W1KJSQLL",
         "9NVC9KWJVLT0",
         "9NVQBQ3F6W9W",
+        "9NVV0M74W05C",
         "9NWB9PL1L2PQ",
         "9NWDPFPPK30V",
         "9NWNLS28ZG37",
@@ -107086,6 +107189,7 @@
         "9P8NKVVB0XQJ",
         "9P8NSTDMZ11P",
         "9P8PS6993LSL",
+        "9P8RMKXRML7D",
         "9P8S1MN4066K",
         "9P8SQQJ5T94B",
         "9P8V7HR160B4",
@@ -107427,6 +107531,7 @@
         "9NJ5WV40PD08",
         "9NJC29JG70LM",
         "9NJCVGS6T30K",
+        "9NJJVQZ3BVPX",
         "9NJWFF2KHL6H",
         "9NK4NTBFWW81",
         "9NK8947Z28XL",
@@ -107481,6 +107586,7 @@
         "9NV8W1KJSQLL",
         "9NVC9KWJVLT0",
         "9NVQBQ3F6W9W",
+        "9NVV0M74W05C",
         "9NWDPFPPK30V",
         "9NWWL1CBWFCG",
         "9NX6K9HN4F4K",
@@ -107539,6 +107645,7 @@
         "9P8NKVVB0XQJ",
         "9P8NSTDMZ11P",
         "9P8PS6993LSL",
+        "9P8RMKXRML7D",
         "9P8S1MN4066K",
         "9P8SQQJ5T94B",
         "9P8V7HR160B4",
@@ -107805,6 +107912,7 @@
         "9N72SFQ24KW8",
         "9N732VFPMWKT",
         "9N7358JZPX1Z",
+        "9N76QGDS5GJR",
         "9N79TQTZTQQ4",
         "9N7CJX93ZGWN",
         "9N7GCF5SGCXC",
@@ -107877,6 +107985,7 @@
         "9NJ5WV40PD08",
         "9NJC29JG70LM",
         "9NJCVGS6T30K",
+        "9NJJVQZ3BVPX",
         "9NJRRVNZ8MRJ",
         "9NJWFF2KHL6H",
         "9NJWTJSVGVLJ",
@@ -107947,6 +108056,7 @@
         "9NV8BWGH15GN",
         "9NV8W1KJSQLL",
         "9NVC9KWJVLT0",
+        "9NVV0M74W05C",
         "9NWB9PL1L2PQ",
         "9NWDPFPPK30V",
         "9NWNLS28ZG37",
@@ -108027,6 +108137,7 @@
         "9P8NKVVB0XQJ",
         "9P8NSTDMZ11P",
         "9P8PS6993LSL",
+        "9P8RMKXRML7D",
         "9P8S1MN4066K",
         "9P8SQQJ5T94B",
         "9P8V7HR160B4",
@@ -109768,6 +109879,7 @@
         "9N732VFPMWKT",
         "9N7358JZPX1Z",
         "9N74SVVP5FS4",
+        "9N76QGDS5GJR",
         "9N79TQTZTQQ4",
         "9N7CJX93ZGWN",
         "9N7GCF5SGCXC",
@@ -110475,7 +110587,6 @@
       "9NHMC3SJBGZK",
       "9NJ67TQQ51Z0",
       "9NJ71RH89RJ5",
-      "9NJJVQZ3BVPX",
       "9NJRSC0B0K88",
       "9NK039GWVTVC",
       "9NK13T4QFPQW",
@@ -110523,7 +110634,6 @@
       "9NVJ4L71DF5Q",
       "9NVQ4ZLJGMDV",
       "9NVRJS95FLM9",
-      "9NVV0M74W05C",
       "9NVZ03XT8S2P",
       "9NWPW7F19FS5",
       "9NWS5S7ZGD9T",
@@ -110578,7 +110688,6 @@
       "9P861V1542BL",
       "9P8H220G3S4P",
       "9P8RC7S4NRQ3",
-      "9P8RMKXRML7D",
       "9P8X6TVW9ZW8",
       "9P96HK15H8W8",
       "9P9FTXPKQ35P",
@@ -110863,6 +110972,7 @@
       "9NJ5WV40PD08",
       "9NJC29JG70LM",
       "9NJCVGS6T30K",
+      "9NJJVQZ3BVPX",
       "9NJRRVNZ8MRJ",
       "9NJWFF2KHL6H",
       "9NJWTJSVGVLJ",
@@ -110928,6 +111038,7 @@
       "9NV8BWGH15GN",
       "9NVC9KWJVLT0",
       "9NVQBQ3F6W9W",
+      "9NVV0M74W05C",
       "9NWB9PL1L2PQ",
       "9NWDPFPPK30V",
       "9NWNLS28ZG37",
@@ -111004,6 +111115,7 @@
       "9P8NKVVB0XQJ",
       "9P8NSTDMZ11P",
       "9P8PS6993LSL",
+      "9P8RMKXRML7D",
       "9P8S1MN4066K",
       "9P8V7HR160B4",
       "9P8XKV2D5DZ5",
@@ -111161,7 +111273,7 @@
     {
       "count": 617,
       "description": "Discover your next favorite game",
-      "fetchedAt": "2026-12-01T23:56:11.803Z",
+      "fetchedAt": "2026-12-03T05:07:15.519Z",
       "platform": "console",
       "platformContext": "ConsoleGen8;ConsoleGen9",
       "platformLabel": "Console",
@@ -111176,14 +111288,14 @@
       "url": "https://catalog.gamepass.com/sigls/v3?id=97c6c862-d28a-4907-a3d5-c401f2296a53&language=en-us&market=AT&platformContext=ConsoleGen8%3BConsoleGen9&subscriptionContext=cfq7ttc0khs0"
     },
     {
-      "count": 595,
+      "count": 596,
       "description": "Discover your next favorite game",
-      "fetchedAt": "2026-12-01T23:56:11.803Z",
+      "fetchedAt": "2026-12-03T05:07:15.519Z",
       "platform": "pc",
       "platformContext": "pc",
       "platformLabel": "PC",
       "siglId": "97c6c862-d28a-4907-a3d5-c401f2296a53",
-      "sourceCount": 595,
+      "sourceCount": 596,
       "status": "ok",
       "subscriptionContext": "cfq7ttc0khs0",
       "swapsApplied": [],
@@ -111193,14 +111305,14 @@
       "url": "https://catalog.gamepass.com/sigls/v3?id=97c6c862-d28a-4907-a3d5-c401f2296a53&language=en-us&market=AT&platformContext=pc&subscriptionContext=cfq7ttc0khs0"
     },
     {
-      "count": 420,
+      "count": 423,
       "description": "Games included in your Game Pass Premium membership",
-      "fetchedAt": "2026-12-01T23:56:11.803Z",
+      "fetchedAt": "2026-12-03T05:07:15.519Z",
       "platform": "console",
       "platformContext": "ConsoleGen8;ConsoleGen9",
       "platformLabel": "Console",
       "siglId": "09a72c0d-c466-426a-9580-b78955d8173a",
-      "sourceCount": 420,
+      "sourceCount": 423,
       "status": "ok",
       "subscriptionContext": "cfq7ttc0p85b",
       "swapsApplied": [],
@@ -111210,14 +111322,14 @@
       "url": "https://catalog.gamepass.com/sigls/v3?id=09a72c0d-c466-426a-9580-b78955d8173a&language=en-us&market=AT&platformContext=ConsoleGen8%3BConsoleGen9&subscriptionContext=cfq7ttc0p85b"
     },
     {
-      "count": 397,
+      "count": 401,
       "description": "Games included in your Game Pass Premium membership",
-      "fetchedAt": "2026-12-01T23:56:11.803Z",
+      "fetchedAt": "2026-12-03T05:07:15.519Z",
       "platform": "pc",
       "platformContext": "pc",
       "platformLabel": "PC",
       "siglId": "09a72c0d-c466-426a-9580-b78955d8173a",
-      "sourceCount": 397,
+      "sourceCount": 401,
       "status": "ok",
       "subscriptionContext": "cfq7ttc0p85b",
       "swapsApplied": [],
@@ -111229,7 +111341,7 @@
     {
       "count": 97,
       "description": "Games included in your Game Pass Essential membership",
-      "fetchedAt": "2026-12-01T23:56:11.803Z",
+      "fetchedAt": "2026-12-03T05:07:15.519Z",
       "platform": "console",
       "platformContext": "ConsoleGen8;ConsoleGen9",
       "platformLabel": "Console",
@@ -111244,14 +111356,14 @@
       "url": "https://catalog.gamepass.com/sigls/v3?id=34031711-5a70-4196-bab7-45757dc2294e&language=en-us&market=AT&platformContext=ConsoleGen8%3BConsoleGen9&subscriptionContext=cfq7ttc0k5dj"
     },
     {
-      "count": 84,
+      "count": 85,
       "description": "Games included in your Game Pass Essential membership",
-      "fetchedAt": "2026-12-01T23:56:11.803Z",
+      "fetchedAt": "2026-12-03T05:07:15.519Z",
       "platform": "pc",
       "platformContext": "pc",
       "platformLabel": "PC",
       "siglId": "34031711-5a70-4196-bab7-45757dc2294e",
-      "sourceCount": 84,
+      "sourceCount": 85,
       "status": "ok",
       "subscriptionContext": "cfq7ttc0k5dj",
       "swapsApplied": [],
