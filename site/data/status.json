@@ -1,36 +1,39 @@
 {
-  "actionRunNumber": "65",
-  "actionRunUrl": "https://github.com/ppazour/catabox/actions/runs/47277855169",
+  "actionRunNumber": "66",
+  "actionRunUrl": "https://github.com/ppazour/catabox/actions/runs/47530474142",
   "baseline": false,
-  "catalogGeneratedAt": "2026-12-04T05:59:31.819Z",
-  "catalogHash": "7b118ff5082b81fd2a07274901fa37fe8d416ca5b1ff7563fe51f6fca698329c",
+  "catalogGeneratedAt": "2026-12-05T14:25:56.334Z",
+  "catalogHash": "b0fa8c91cc71d0f6a46e33d6774b446308b1f95b44be1a5c470797717628c70b",
   "changed": true,
   "errors": [],
   "eventCounts": {
-    "added": 3
+    "added": 2,
+    "removed": 1
   },
   "familyChanged": true,
   "familyEventCounts": {
-    "added": 3
+    "added": 2,
+    "removed": 1
   },
-  "familyHash": "c0d3b3ea3e9650084c30616ed023136b434a31a44df392359759e4e331b7fa81",
-  "generatedAt": "2026-12-04T05:59:31.819Z",
+  "familyHash": "d2071949fd765573f7d5aad5a666849a64c82f950275b1175f56b74a350c9bd5",
+  "generatedAt": "2026-12-05T14:25:56.334Z",
   "language": "en-us",
-  "lastGoodCatalogHash": "77e43c2d661317ceb0aa8b090d4c80a1bb4a5523fc610308b0c09ce7497b27be",
-  "lastGoodGeneratedAt": "2026-12-03T05:07:15.519Z",
+  "lastGoodCatalogHash": "7b118ff5082b81fd2a07274901fa37fe8d416ca5b1ff7563fe51f6fca698329c",
+  "lastGoodGeneratedAt": "2026-12-04T05:59:31.819Z",
   "leavingSoonAdded": [],
   "leavingSoonTotal": 6,
   "market": "AT",
   "productChanged": true,
   "productEventCounts": {
-    "added": 3
+    "added": 2,
+    "removed": 1
   },
-  "productTotal": 898,
+  "productTotal": 899,
   "sourceHealth": {
     "displayCatalog": {
       "missingProductIds": [],
-      "requested": 898,
-      "returned": 898,
+      "requested": 899,
+      "returned": 899,
       "status": "ok"
     },
     "leavingSoon": [
@@ -51,17 +54,17 @@
     ],
     "sigls": [
       {
-        "count": 619,
+        "count": 620,
         "platform": "console",
-        "sourceCount": 619,
+        "sourceCount": 620,
         "status": "ok",
         "tier": "ultimate",
         "url": "https://catalog.gamepass.com/sigls/v3?id=97c6c862-d28a-4907-a3d5-c401f2296a53&language=en-us&market=AT&platformContext=ConsoleGen8%3BConsoleGen9&subscriptionContext=cfq7ttc0khs0"
       },
       {
-        "count": 599,
+        "count": 600,
         "platform": "pc",
-        "sourceCount": 599,
+        "sourceCount": 600,
         "status": "ok",
         "tier": "ultimate",
         "url": "https://catalog.gamepass.com/sigls/v3?id=97c6c862-d28a-4907-a3d5-c401f2296a53&language=en-us&market=AT&platformContext=pc&subscriptionContext=cfq7ttc0khs0"
@@ -101,6 +104,6 @@
     ]
   },
   "state": "success",
-  "total": 724,
+  "total": 725,
   "warnings": []
 }

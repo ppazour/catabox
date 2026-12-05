@@ -1,13 +1,13 @@
 {
-  "catalogHash": "7b118ff5082b81fd2a07274901fa37fe8d416ca5b1ff7563fe51f6fca698329c",
+  "catalogHash": "b0fa8c91cc71d0f6a46e33d6774b446308b1f95b44be1a5c470797717628c70b",
   "counts": {
     "diffs": {
       "essentialNotPremium": 0,
       "essentialNotUltimate": 0,
       "premiumNotEssential": 427,
       "premiumNotUltimate": 0,
-      "ultimateNotEssential": 768,
-      "ultimateNotPremium": 341
+      "ultimateNotEssential": 769,
+      "ultimateNotPremium": 342
     },
     "leavingSoon": 7,
     "leavingSoonPlatforms": {
@@ -15,8 +15,8 @@
       "pc": 6
     },
     "platforms": {
-      "console": 619,
-      "pc": 599
+      "console": 620,
+      "pc": 600
     },
     "segments": {
       "allTiers": 130,
@@ -24,7 +24,7 @@
       "premiumEssential": 0,
       "premiumOnly": 0,
       "ultimateEssential": 0,
-      "ultimateOnly": 341,
+      "ultimateOnly": 342,
       "ultimatePremium": 427
     },
     "tierPlatforms": {
@@ -37,16 +37,16 @@
         "pc": 402
       },
       "ultimate": {
-        "console": 619,
-        "pc": 599
+        "console": 620,
+        "pc": 600
       }
     },
     "tiers": {
       "essential": 130,
       "premium": 557,
-      "ultimate": 898
+      "ultimate": 899
     },
-    "total": 898
+    "total": 899
   },
   "diffs": {
     "essentialNotPremium": [],
@@ -564,6 +564,7 @@
       "9N3P3TRJGWV0",
       "9N3XQQ1LHJ4X",
       "9N40901WDQJD",
+      "9N40V65R2R3R",
       "9N42CT1J5WGW",
       "9N42SSSX2MTG",
       "9N431PX143P8",
@@ -633,6 +634,7 @@
       "9N9X9PC8V9CP",
       "9NB6BVL3MTG4",
       "9NB993S1TWSH",
+      "9NB9DVK9HXVF",
       "9NBFGKQLMV33",
       "9NBLGGH1Z6FB",
       "9NBLGGH1Z6FQ",
@@ -719,7 +721,6 @@
       "9NKX70BBCDRN",
       "9NL3468NRPBG",
       "9NL4714VTLRS",
-      "9NL8MF491NRZ",
       "9NL9QN69HCL7",
       "9NLB6V0GNC9P",
       "9NLD3ZRWF8DT",
@@ -1285,6 +1286,7 @@
       "9N3F9256SF8K",
       "9N3XQQ1LHJ4X",
       "9N40901WDQJD",
+      "9N40V65R2R3R",
       "9N431PX143P8",
       "9N436FQM30HX",
       "9N4NKMXDZCX6",
@@ -1314,6 +1316,7 @@
       "9N9PDJ7Z8S2R",
       "9N9QJG4S82B5",
       "9NB993S1TWSH",
+      "9NB9DVK9HXVF",
       "9NBLGGH5WLR0",
       "9NBLGGH6H0RV",
       "9NBNXX6V9J43",
@@ -1345,7 +1348,6 @@
       "9NK4NC5LFCQ7",
       "9NKD0MLJ3Z3X",
       "9NKDZ44LZR2R",
-      "9NL8MF491NRZ",
       "9NL9QN69HCL7",
       "9NLB6V0GNC9P",
       "9NLHVWSFB0FC",
@@ -20726,17 +20728,16 @@
     },
     {
       "availableInFR": true,
-      "boxArt": "https://store-images.s-microsoft.com/image/apps.4783.13716374112172288.606f83a3-2215-4208-9cfd-633b290839ea.7718b2b5-8067-456d-bd72-26d35dc07cef",
-      "description": "FreeStyle Football 2 is an online multiplayer football game featuring 5v5 matches with unique character roles and skills.",
+      "boxArt": "https://store-images.s-microsoft.com/image/apps.4783.13997035844336362.b1777ef6-a7db-477e-b74e-987a36867662.a4987b51-7d2c-42c3-85ce-70ab4d5b4666",
+      "description": "FreeStyle Football 2 - Standard Edition",
       "developer": "WOORE",
-      "familyKey": "freestyle football 2",
+      "familyKey": "freestyle football 2 standard edition",
       "familySchemaVersion": 1,
       "genres": [
-        "Action & adventure",
         "Sports"
       ],
-      "heroArt": "https://store-images.s-microsoft.com/image/apps.8290.13716374112172288.606f83a3-2215-4208-9cfd-633b290839ea.dd93d157-8915-4baf-a2d3-e51ddd0eb706",
-      "id": "family-37e6e2b2c34acc7ad817184380cf34169e7707eba29dbea8b1454bf28498fc87",
+      "heroArt": "https://store-images.s-microsoft.com/image/apps.8290.13997035844336362.b1777ef6-a7db-477e-b74e-987a36867662.66426b86-5311-4fc0-ab08-96d8dfed4d7b",
+      "id": "family-53f349a43b3bef6c7fc656fa4a7bd442739ab5cb7fb23bfa4a08ff01a98cf553",
       "leavingSoon": false,
       "leavingSoonPlatforms": [],
       "memberships": [
@@ -20753,38 +20754,43 @@
         "console",
         "pc"
       ],
-      "playerModes": [],
-      "poster": "https://store-images.s-microsoft.com/image/apps.64518.13716374112172288.1dc7c132-a683-426d-9071-58c8fbda35a9.faae214a-8165-4d58-ab37-899d9e309a96",
-      "primaryVariantId": "9NL8MF491NRZ",
+      "playerModes": [
+        "Local multiplayer",
+        "Online co-op",
+        "Online multiplayer",
+        "Single player"
+      ],
+      "poster": "https://store-images.s-microsoft.com/image/apps.64518.13997035844336362.b1777ef6-a7db-477e-b74e-987a36867662.c475188c-c6bc-49a8-8bcf-7806a42c6a05",
+      "primaryVariantId": "9N40V65R2R3R",
       "publisher": "JOYCITY Corp.",
       "ratingId": "PEGI:3",
       "ratingSystem": "PEGI",
       "releaseDate": "2026-12-03",
       "screenshots": [
-        "https://store-images.s-microsoft.com/image/apps.35563.13716374112172288.54dec129-d2e6-4bba-8bca-81aa6353558e.c70d2c4d-cb67-43cc-b564-cbe5796c5f39?w=640&h=360&q=80&format=jpg",
-        "https://store-images.s-microsoft.com/image/apps.19080.13716374112172288.54dec129-d2e6-4bba-8bca-81aa6353558e.0c271dcc-527f-45a9-b3c3-4a8f3a38f61e?w=640&h=360&q=80&format=jpg",
-        "https://store-images.s-microsoft.com/image/apps.61648.13716374112172288.54dec129-d2e6-4bba-8bca-81aa6353558e.a40e7638-35f3-4268-b1cf-71fe01c26c2a?w=640&h=360&q=80&format=jpg",
-        "https://store-images.s-microsoft.com/image/apps.3697.13716374112172288.606f83a3-2215-4208-9cfd-633b290839ea.ee8f0461-9e77-4644-8976-f525d2f1a299?w=640&h=360&q=80&format=jpg",
-        "https://store-images.s-microsoft.com/image/apps.23829.13716374112172288.54dec129-d2e6-4bba-8bca-81aa6353558e.5292d3ef-aa01-453b-8775-6ecc7a6e909f?w=640&h=360&q=80&format=jpg",
-        "https://store-images.s-microsoft.com/image/apps.29869.13716374112172288.606f83a3-2215-4208-9cfd-633b290839ea.ca0d8ed6-6693-4e08-87e7-5530608a0fc7?w=640&h=360&q=80&format=jpg",
-        "https://store-images.s-microsoft.com/image/apps.55169.13716374112172288.54dec129-d2e6-4bba-8bca-81aa6353558e.c9efe3c8-4134-4bca-91aa-0cb417d98f65?w=640&h=360&q=80&format=jpg",
-        "https://store-images.s-microsoft.com/image/apps.34642.13716374112172288.606f83a3-2215-4208-9cfd-633b290839ea.1ddea632-f1ab-4ea1-b4e6-162bf573f271?w=640&h=360&q=80&format=jpg"
+        "https://store-images.s-microsoft.com/image/apps.22160.13997035844336362.b791ec6d-04cb-44ea-8b3e-1ab39fe9f506.ae2c1de3-5c29-46d3-863f-9dd831ab0540?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.40953.13997035844336362.b1777ef6-a7db-477e-b74e-987a36867662.c58a3164-9aea-4d01-a7aa-dbc8896fcea0?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.49366.13997035844336362.b1777ef6-a7db-477e-b74e-987a36867662.9d68992c-05d6-4957-b05f-21f4b6c1768a?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.55991.13997035844336362.b1777ef6-a7db-477e-b74e-987a36867662.e6ecbe78-9359-4150-aca0-89b817cbe03c?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.29869.13997035844336362.b1777ef6-a7db-477e-b74e-987a36867662.44143586-92f9-4725-b074-e4a42abb38f7?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.34642.13997035844336362.b1777ef6-a7db-477e-b74e-987a36867662.8a2b87b6-c0a5-4c91-a1aa-24d9aaa92762?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.64075.13997035844336362.b56c0e78-680b-416d-91ec-74f85ae0b7c0.46b3db5f-248e-43e6-ad08-72c006c50d5f?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.36484.13997035844336362.b56c0e78-680b-416d-91ec-74f85ae0b7c0.9c60f3f9-aca4-4282-8a59-9eb0dd8f3ae5?w=640&h=360&q=80&format=jpg"
       ],
       "segment": "ultimateOnly",
-      "shortDescription": "FreeStyle Football 2 is an online multiplayer football game featuring 5v5 matches with unique character roles and skills.",
-      "sortTitle": "freestyle football 2",
-      "supportsCoop": false,
+      "shortDescription": "",
+      "sortTitle": "freestyle football 2 - standard edition",
+      "supportsCoop": true,
       "supportsLocalCoop": false,
-      "supportsLocalMultiplayer": false,
-      "supportsMultiplayer": false,
-      "supportsOnlineCoop": false,
-      "supportsOnlineMultiplayer": false,
-      "supportsSinglePlayer": false,
-      "title": "FreeStyle Football 2",
-      "url": "https://www.xbox.com/en-us/games/store/freestyle-football-2/9NL8MF491NRZ",
+      "supportsLocalMultiplayer": true,
+      "supportsMultiplayer": true,
+      "supportsOnlineCoop": true,
+      "supportsOnlineMultiplayer": true,
+      "supportsSinglePlayer": true,
+      "title": "FreeStyle Football 2 - Standard Edition",
+      "url": "https://www.xbox.com/en-us/games/store/freestyle-football-2-standard-edition/9N40V65R2R3R",
       "variantCount": 1,
       "variantIds": [
-        "9NL8MF491NRZ"
+        "9N40V65R2R3R"
       ]
     },
     {
@@ -21000,6 +21006,72 @@
       "variantCount": 1,
       "variantIds": [
         "9NGLST31DG26"
+      ]
+    },
+    {
+      "availableInFR": true,
+      "boxArt": "https://store-images.s-microsoft.com/image/apps.10281.13517117757993190.63caa139-fd3a-4c85-bfa9-3a782d16fd6a.a11b9c19-f7b7-4100-b90f-5f9f8fecda2d",
+      "description": "A minimalist game about digging a hole at the beach, now with friends.",
+      "developer": "Mi'pu'mi Games",
+      "familyKey": "a game about digging a hole together",
+      "familySchemaVersion": 1,
+      "genres": [
+        "Simulation"
+      ],
+      "heroArt": "https://store-images.s-microsoft.com/image/apps.26204.13517117757993190.63caa139-fd3a-4c85-bfa9-3a782d16fd6a.cc7d17d3-d746-48b1-b3c8-44c9292411de",
+      "id": "family-5be8261726dcb06ec053c346cae4abc6a77073be1e0c17dd0a04d657cdab4ffd",
+      "leavingSoon": false,
+      "leavingSoonPlatforms": [],
+      "memberships": [
+        "ultimate"
+      ],
+      "pegiRating": "PEGI 7",
+      "platformByTier": {
+        "ultimate": [
+          "console",
+          "pc"
+        ]
+      },
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "playerModes": [
+        "Online co-op (2-4)",
+        "Online multiplayer (2-4)",
+        "Single player"
+      ],
+      "poster": "https://store-images.s-microsoft.com/image/apps.60211.13517117757993190.63caa139-fd3a-4c85-bfa9-3a782d16fd6a.3b09a287-df84-43ca-864e-d2a8b71a1d8c",
+      "primaryVariantId": "9NB9DVK9HXVF",
+      "publisher": "rokaplay",
+      "ratingId": "PEGI:7",
+      "ratingSystem": "PEGI",
+      "releaseDate": "2026-12-04",
+      "screenshots": [
+        "https://store-images.s-microsoft.com/image/apps.16312.13517117757993190.63caa139-fd3a-4c85-bfa9-3a782d16fd6a.659a5d7e-c6c7-424a-ad56-e00121a14b2f?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.22369.13517117757993190.63caa139-fd3a-4c85-bfa9-3a782d16fd6a.afcfc7ba-e3b0-4b34-941b-25f8be854cf4?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.26259.13517117757993190.63caa139-fd3a-4c85-bfa9-3a782d16fd6a.b4f62b01-b60f-45d4-942f-37a95af7d2fd?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.21335.13517117757993190.63caa139-fd3a-4c85-bfa9-3a782d16fd6a.def18990-2c2c-4bf5-80ec-1d669db6dc5d?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.6318.13517117757993190.63caa139-fd3a-4c85-bfa9-3a782d16fd6a.2775dae9-bc5d-4cbe-a9d4-a7e0a4da6e4b?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.47405.13517117757993190.63caa139-fd3a-4c85-bfa9-3a782d16fd6a.50954ae0-1551-4e6a-8a92-6fd8ba1d4c4d?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.21875.13517117757993190.63caa139-fd3a-4c85-bfa9-3a782d16fd6a.e4b1eecc-35bd-439c-9192-d1c99245735a?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.21503.13517117757993190.63caa139-fd3a-4c85-bfa9-3a782d16fd6a.1a47db80-d1ec-4b5e-9fb7-90bcf7ff6bd8?w=640&h=360&q=80&format=jpg"
+      ],
+      "segment": "ultimateOnly",
+      "shortDescription": "A minimalist game about digging a hole at the beach, now with friends.",
+      "sortTitle": "game about digging a hole™ together",
+      "supportsCoop": true,
+      "supportsLocalCoop": false,
+      "supportsLocalMultiplayer": false,
+      "supportsMultiplayer": true,
+      "supportsOnlineCoop": true,
+      "supportsOnlineMultiplayer": true,
+      "supportsSinglePlayer": true,
+      "title": "A Game About Digging A Hole™ Together",
+      "url": "https://www.xbox.com/en-us/games/store/a-game-about-digging-a-holetm-together/9NB9DVK9HXVF",
+      "variantCount": 1,
+      "variantIds": [
+        "9NB9DVK9HXVF"
       ]
     },
     {
@@ -50801,8 +50873,8 @@
       "essentialNotUltimate": 0,
       "premiumNotEssential": 366,
       "premiumNotUltimate": 0,
-      "ultimateNotEssential": 614,
-      "ultimateNotPremium": 248
+      "ultimateNotEssential": 615,
+      "ultimateNotPremium": 249
     },
     "leavingSoon": 6,
     "leavingSoonPlatforms": {
@@ -50810,8 +50882,8 @@
       "pc": 6
     },
     "platforms": {
-      "console": 609,
-      "pc": 598
+      "console": 610,
+      "pc": 599
     },
     "segments": {
       "allTiers": 110,
@@ -50819,7 +50891,7 @@
       "premiumEssential": 0,
       "premiumOnly": 0,
       "ultimateEssential": 0,
-      "ultimateOnly": 248,
+      "ultimateOnly": 249,
       "ultimatePremium": 366
     },
     "tierPlatforms": {
@@ -50832,16 +50904,16 @@
         "pc": 401
       },
       "ultimate": {
-        "console": 609,
-        "pc": 598
+        "console": 610,
+        "pc": 599
       }
     },
     "tiers": {
       "essential": 110,
       "premium": 476,
-      "ultimate": 724
+      "ultimate": 725
     },
-    "total": 724
+    "total": 725
   },
   "familyDiffs": {
     "essentialNotPremium": [],
@@ -51354,7 +51426,6 @@
       "family-36d79d12398de60f608f8e122c0567d093b72f3619d1f3f3fa324a4e40d711f7",
       "family-3710a7f1208a78cbbd705e012fcde771ea63ed48bf0292c4ddfb526576c33f32",
       "family-37543d59c820fc77af52c772e7897c2d7cc51885f7f3eb6eb9d2bb918c1b36ba",
-      "family-37e6e2b2c34acc7ad817184380cf34169e7707eba29dbea8b1454bf28498fc87",
       "family-3873ee3de7fce7c41c55897efc4ea2ba57867fe9114c2b5b288bfdaa81ccf2eb",
       "family-38b37d588be1cd4b21847f581037889b8f21ce2a9cf593c2fd5a057e1eb0f433",
       "family-38f0965b1117866f260670e4a92ab34901e631780fe6be8675b52cfc0ede9fca",
@@ -51419,6 +51490,7 @@
       "family-526834cb4a72d04608f7016685590a946876619fe973364af0893c57909bf2a5",
       "family-529cf63847c9ee6c2ff5f4e4c7b3a9cef9f3a21a0e8139381a344994ecb1dfdc",
       "family-538930f42c001ac2692d958f634239ca19594dd7e6fb66031b9d7b2c8ae69be2",
+      "family-53f349a43b3bef6c7fc656fa4a7bd442739ab5cb7fb23bfa4a08ff01a98cf553",
       "family-557195344607d6cac44a723bbb34261cbf1cb07322430de2c1cb3dd3b85e450d",
       "family-559263f364eefb369098415205906bfb89fd3a0fba16c439c93c3126d9c8eaaf",
       "family-55d88293adf87880cb8b625a993841ebb97651ddb54275478e28b71f347206c2",
@@ -51436,6 +51508,7 @@
       "family-5aa8ee0a4d66194aa6af8eb7b18fe86a9b0d32cbb1e9ef173e4b176f4e79b5de",
       "family-5aed8e21453855864f178c4708c0f4e1bde56e13da1899d4cb29ed3909c9e42d",
       "family-5bc6333adbca39a6d65a0e23cbc814881ca373140ce376fb7c67eed7994f3d1d",
+      "family-5be8261726dcb06ec053c346cae4abc6a77073be1e0c17dd0a04d657cdab4ffd",
       "family-5c608a926921804ae20e14edc8833b05cf09d2fbe9b37e50201d90575b652a32",
       "family-5ccab2e9e80bd4fa9ddf8827cce5d0253c91f1d2313f954616bb5305a8514471",
       "family-5d2ab8f485a9ef7c631d9378e1409852c4071bf59fa220ff33ccb0838cddf74b",
@@ -51885,7 +51958,6 @@
       "family-354b4cbd7dae11609e91ba3c7bb6059058dfa06bd5b5736db007d67151dd889c",
       "family-3564f5a23dbd24d471d1b09f0a4cbb10b66535fa8ea0c097801e9a09fe1bd70a",
       "family-3649cb113ad7b1fe9048ad346256b06c75fbfb331022856ef997f5129cee1e25",
-      "family-37e6e2b2c34acc7ad817184380cf34169e7707eba29dbea8b1454bf28498fc87",
       "family-3873ee3de7fce7c41c55897efc4ea2ba57867fe9114c2b5b288bfdaa81ccf2eb",
       "family-38f0965b1117866f260670e4a92ab34901e631780fe6be8675b52cfc0ede9fca",
       "family-3aee7af87d3f1b56df51885f48b7b118e3418d744943bc65c841c591cc99c6cb",
@@ -51916,6 +51988,7 @@
       "family-4fb78e358103f0c2d8ec786efcc6bde21e1a350daa6b07a59439a267580fd935",
       "family-526834cb4a72d04608f7016685590a946876619fe973364af0893c57909bf2a5",
       "family-538930f42c001ac2692d958f634239ca19594dd7e6fb66031b9d7b2c8ae69be2",
+      "family-53f349a43b3bef6c7fc656fa4a7bd442739ab5cb7fb23bfa4a08ff01a98cf553",
       "family-55d88293adf87880cb8b625a993841ebb97651ddb54275478e28b71f347206c2",
       "family-56894a24651fe81ee24bd637eadec0d9953ddb16c17ac1f552257c6dbd08adc1",
       "family-571fa73c10a5c8d6e2db00eb68bf7bd2dd103c0001ef8080c47aa68efc482d7c",
@@ -51926,6 +51999,7 @@
       "family-5aa8ee0a4d66194aa6af8eb7b18fe86a9b0d32cbb1e9ef173e4b176f4e79b5de",
       "family-5aed8e21453855864f178c4708c0f4e1bde56e13da1899d4cb29ed3909c9e42d",
       "family-5bc6333adbca39a6d65a0e23cbc814881ca373140ce376fb7c67eed7994f3d1d",
+      "family-5be8261726dcb06ec053c346cae4abc6a77073be1e0c17dd0a04d657cdab4ffd",
       "family-5d2fa5a8be5834d35234405a0cc38856f10bcbbdfd1e78db9840a6266227fab4",
       "family-5da0a272d98259d3155c7e58650a937e70d61498887a3cdd28d3b7bbbf0add9f",
       "family-5ec85e05524f74a6c242fc57c13b6fde04b54a5b50cc221e7f609bd5862c1d80",
@@ -52082,7 +52156,7 @@
       "family-fd4705f4895fbd944ea692ce1e49c04e6d85c9eb013becebcca1704d7ea59bf9"
     ]
   },
-  "familyHash": "c0d3b3ea3e9650084c30616ed023136b434a31a44df392359759e4e331b7fa81",
+  "familyHash": "d2071949fd765573f7d5aad5a666849a64c82f950275b1175f56b74a350c9bd5",
   "familySegments": {
     "allTiers": [
       "family-012e41cf02148984e24435be4dd5f3b1a699130cc5bbfdc12dd37bbfb5aae9aa",
@@ -52254,7 +52328,6 @@
       "family-354b4cbd7dae11609e91ba3c7bb6059058dfa06bd5b5736db007d67151dd889c",
       "family-3564f5a23dbd24d471d1b09f0a4cbb10b66535fa8ea0c097801e9a09fe1bd70a",
       "family-3649cb113ad7b1fe9048ad346256b06c75fbfb331022856ef997f5129cee1e25",
-      "family-37e6e2b2c34acc7ad817184380cf34169e7707eba29dbea8b1454bf28498fc87",
       "family-3873ee3de7fce7c41c55897efc4ea2ba57867fe9114c2b5b288bfdaa81ccf2eb",
       "family-38f0965b1117866f260670e4a92ab34901e631780fe6be8675b52cfc0ede9fca",
       "family-3aee7af87d3f1b56df51885f48b7b118e3418d744943bc65c841c591cc99c6cb",
@@ -52285,6 +52358,7 @@
       "family-4fb78e358103f0c2d8ec786efcc6bde21e1a350daa6b07a59439a267580fd935",
       "family-526834cb4a72d04608f7016685590a946876619fe973364af0893c57909bf2a5",
       "family-538930f42c001ac2692d958f634239ca19594dd7e6fb66031b9d7b2c8ae69be2",
+      "family-53f349a43b3bef6c7fc656fa4a7bd442739ab5cb7fb23bfa4a08ff01a98cf553",
       "family-55d88293adf87880cb8b625a993841ebb97651ddb54275478e28b71f347206c2",
       "family-56894a24651fe81ee24bd637eadec0d9953ddb16c17ac1f552257c6dbd08adc1",
       "family-571fa73c10a5c8d6e2db00eb68bf7bd2dd103c0001ef8080c47aa68efc482d7c",
@@ -52295,6 +52369,7 @@
       "family-5aa8ee0a4d66194aa6af8eb7b18fe86a9b0d32cbb1e9ef173e4b176f4e79b5de",
       "family-5aed8e21453855864f178c4708c0f4e1bde56e13da1899d4cb29ed3909c9e42d",
       "family-5bc6333adbca39a6d65a0e23cbc814881ca373140ce376fb7c67eed7994f3d1d",
+      "family-5be8261726dcb06ec053c346cae4abc6a77073be1e0c17dd0a04d657cdab4ffd",
       "family-5d2fa5a8be5834d35234405a0cc38856f10bcbbdfd1e78db9840a6266227fab4",
       "family-5da0a272d98259d3155c7e58650a937e70d61498887a3cdd28d3b7bbbf0add9f",
       "family-5ec85e05524f74a6c242fc57c13b6fde04b54a5b50cc221e7f609bd5862c1d80",
@@ -73564,15 +73639,14 @@
     },
     {
       "availableInFR": true,
-      "boxArt": "https://store-images.s-microsoft.com/image/apps.4783.13716374112172288.606f83a3-2215-4208-9cfd-633b290839ea.7718b2b5-8067-456d-bd72-26d35dc07cef",
-      "description": "FreeStyle Football 2 is an online multiplayer football game featuring 5v5 matches with unique character roles and skills.",
+      "boxArt": "https://store-images.s-microsoft.com/image/apps.4783.13997035844336362.b1777ef6-a7db-477e-b74e-987a36867662.a4987b51-7d2c-42c3-85ce-70ab4d5b4666",
+      "description": "FreeStyle Football 2 - Standard Edition",
       "developer": "WOORE",
       "genres": [
-        "Action & adventure",
         "Sports"
       ],
-      "heroArt": "https://store-images.s-microsoft.com/image/apps.8290.13716374112172288.606f83a3-2215-4208-9cfd-633b290839ea.dd93d157-8915-4baf-a2d3-e51ddd0eb706",
-      "id": "9NL8MF491NRZ",
+      "heroArt": "https://store-images.s-microsoft.com/image/apps.8290.13997035844336362.b1777ef6-a7db-477e-b74e-987a36867662.66426b86-5311-4fc0-ab08-96d8dfed4d7b",
+      "id": "9N40V65R2R3R",
       "leavingSoon": false,
       "leavingSoonPlatforms": [],
       "memberships": [
@@ -73589,34 +73663,39 @@
         "console",
         "pc"
       ],
-      "playerModes": [],
-      "poster": "https://store-images.s-microsoft.com/image/apps.64518.13716374112172288.1dc7c132-a683-426d-9071-58c8fbda35a9.faae214a-8165-4d58-ab37-899d9e309a96",
+      "playerModes": [
+        "Online multiplayer",
+        "Single player",
+        "Local multiplayer",
+        "Online co-op"
+      ],
+      "poster": "https://store-images.s-microsoft.com/image/apps.64518.13997035844336362.b1777ef6-a7db-477e-b74e-987a36867662.c475188c-c6bc-49a8-8bcf-7806a42c6a05",
       "publisher": "JOYCITY Corp.",
       "ratingId": "PEGI:3",
       "ratingSystem": "PEGI",
       "releaseDate": "2026-12-03",
       "screenshots": [
-        "https://store-images.s-microsoft.com/image/apps.35563.13716374112172288.54dec129-d2e6-4bba-8bca-81aa6353558e.c70d2c4d-cb67-43cc-b564-cbe5796c5f39?w=640&h=360&q=80&format=jpg",
-        "https://store-images.s-microsoft.com/image/apps.19080.13716374112172288.54dec129-d2e6-4bba-8bca-81aa6353558e.0c271dcc-527f-45a9-b3c3-4a8f3a38f61e?w=640&h=360&q=80&format=jpg",
-        "https://store-images.s-microsoft.com/image/apps.61648.13716374112172288.54dec129-d2e6-4bba-8bca-81aa6353558e.a40e7638-35f3-4268-b1cf-71fe01c26c2a?w=640&h=360&q=80&format=jpg",
-        "https://store-images.s-microsoft.com/image/apps.3697.13716374112172288.606f83a3-2215-4208-9cfd-633b290839ea.ee8f0461-9e77-4644-8976-f525d2f1a299?w=640&h=360&q=80&format=jpg",
-        "https://store-images.s-microsoft.com/image/apps.23829.13716374112172288.54dec129-d2e6-4bba-8bca-81aa6353558e.5292d3ef-aa01-453b-8775-6ecc7a6e909f?w=640&h=360&q=80&format=jpg",
-        "https://store-images.s-microsoft.com/image/apps.29869.13716374112172288.606f83a3-2215-4208-9cfd-633b290839ea.ca0d8ed6-6693-4e08-87e7-5530608a0fc7?w=640&h=360&q=80&format=jpg",
-        "https://store-images.s-microsoft.com/image/apps.55169.13716374112172288.54dec129-d2e6-4bba-8bca-81aa6353558e.c9efe3c8-4134-4bca-91aa-0cb417d98f65?w=640&h=360&q=80&format=jpg",
-        "https://store-images.s-microsoft.com/image/apps.34642.13716374112172288.606f83a3-2215-4208-9cfd-633b290839ea.1ddea632-f1ab-4ea1-b4e6-162bf573f271?w=640&h=360&q=80&format=jpg"
+        "https://store-images.s-microsoft.com/image/apps.22160.13997035844336362.b791ec6d-04cb-44ea-8b3e-1ab39fe9f506.ae2c1de3-5c29-46d3-863f-9dd831ab0540?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.40953.13997035844336362.b1777ef6-a7db-477e-b74e-987a36867662.c58a3164-9aea-4d01-a7aa-dbc8896fcea0?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.49366.13997035844336362.b1777ef6-a7db-477e-b74e-987a36867662.9d68992c-05d6-4957-b05f-21f4b6c1768a?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.55991.13997035844336362.b1777ef6-a7db-477e-b74e-987a36867662.e6ecbe78-9359-4150-aca0-89b817cbe03c?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.29869.13997035844336362.b1777ef6-a7db-477e-b74e-987a36867662.44143586-92f9-4725-b074-e4a42abb38f7?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.34642.13997035844336362.b1777ef6-a7db-477e-b74e-987a36867662.8a2b87b6-c0a5-4c91-a1aa-24d9aaa92762?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.64075.13997035844336362.b56c0e78-680b-416d-91ec-74f85ae0b7c0.46b3db5f-248e-43e6-ad08-72c006c50d5f?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.36484.13997035844336362.b56c0e78-680b-416d-91ec-74f85ae0b7c0.9c60f3f9-aca4-4282-8a59-9eb0dd8f3ae5?w=640&h=360&q=80&format=jpg"
       ],
       "segment": "ultimateOnly",
-      "shortDescription": "FreeStyle Football 2 is an online multiplayer football game featuring 5v5 matches with unique character roles and skills.",
-      "sortTitle": "freestyle football 2",
-      "supportsCoop": false,
+      "shortDescription": "",
+      "sortTitle": "freestyle football 2 - standard edition",
+      "supportsCoop": true,
       "supportsLocalCoop": false,
-      "supportsLocalMultiplayer": false,
-      "supportsMultiplayer": false,
-      "supportsOnlineCoop": false,
-      "supportsOnlineMultiplayer": false,
-      "supportsSinglePlayer": false,
-      "title": "FreeStyle Football 2",
-      "url": "https://www.xbox.com/en-us/games/store/freestyle-football-2/9NL8MF491NRZ"
+      "supportsLocalMultiplayer": true,
+      "supportsMultiplayer": true,
+      "supportsOnlineCoop": true,
+      "supportsOnlineMultiplayer": true,
+      "supportsSinglePlayer": true,
+      "title": "FreeStyle Football 2 - Standard Edition",
+      "url": "https://www.xbox.com/en-us/games/store/freestyle-football-2-standard-edition/9N40V65R2R3R"
     },
     {
       "availableInFR": true,
@@ -73811,6 +73890,65 @@
       "supportsSinglePlayer": true,
       "title": "A Game About Digging A Hole™",
       "url": "https://www.xbox.com/en-us/games/store/a-game-about-digging-a-holetm/9NGLST31DG26"
+    },
+    {
+      "availableInFR": true,
+      "boxArt": "https://store-images.s-microsoft.com/image/apps.10281.13517117757993190.63caa139-fd3a-4c85-bfa9-3a782d16fd6a.a11b9c19-f7b7-4100-b90f-5f9f8fecda2d",
+      "description": "A minimalist game about digging a hole at the beach, now with friends.",
+      "developer": "Mi'pu'mi Games",
+      "genres": [
+        "Simulation"
+      ],
+      "heroArt": "https://store-images.s-microsoft.com/image/apps.26204.13517117757993190.63caa139-fd3a-4c85-bfa9-3a782d16fd6a.cc7d17d3-d746-48b1-b3c8-44c9292411de",
+      "id": "9NB9DVK9HXVF",
+      "leavingSoon": false,
+      "leavingSoonPlatforms": [],
+      "memberships": [
+        "ultimate"
+      ],
+      "pegiRating": "PEGI 7",
+      "platformByTier": {
+        "ultimate": [
+          "console",
+          "pc"
+        ]
+      },
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "playerModes": [
+        "Online co-op (2-4)",
+        "Online multiplayer (2-4)",
+        "Single player"
+      ],
+      "poster": "https://store-images.s-microsoft.com/image/apps.60211.13517117757993190.63caa139-fd3a-4c85-bfa9-3a782d16fd6a.3b09a287-df84-43ca-864e-d2a8b71a1d8c",
+      "publisher": "rokaplay",
+      "ratingId": "PEGI:7",
+      "ratingSystem": "PEGI",
+      "releaseDate": "2026-12-04",
+      "screenshots": [
+        "https://store-images.s-microsoft.com/image/apps.16312.13517117757993190.63caa139-fd3a-4c85-bfa9-3a782d16fd6a.659a5d7e-c6c7-424a-ad56-e00121a14b2f?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.22369.13517117757993190.63caa139-fd3a-4c85-bfa9-3a782d16fd6a.afcfc7ba-e3b0-4b34-941b-25f8be854cf4?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.26259.13517117757993190.63caa139-fd3a-4c85-bfa9-3a782d16fd6a.b4f62b01-b60f-45d4-942f-37a95af7d2fd?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.21335.13517117757993190.63caa139-fd3a-4c85-bfa9-3a782d16fd6a.def18990-2c2c-4bf5-80ec-1d669db6dc5d?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.6318.13517117757993190.63caa139-fd3a-4c85-bfa9-3a782d16fd6a.2775dae9-bc5d-4cbe-a9d4-a7e0a4da6e4b?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.47405.13517117757993190.63caa139-fd3a-4c85-bfa9-3a782d16fd6a.50954ae0-1551-4e6a-8a92-6fd8ba1d4c4d?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.21875.13517117757993190.63caa139-fd3a-4c85-bfa9-3a782d16fd6a.e4b1eecc-35bd-439c-9192-d1c99245735a?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.21503.13517117757993190.63caa139-fd3a-4c85-bfa9-3a782d16fd6a.1a47db80-d1ec-4b5e-9fb7-90bcf7ff6bd8?w=640&h=360&q=80&format=jpg"
+      ],
+      "segment": "ultimateOnly",
+      "shortDescription": "A minimalist game about digging a hole at the beach, now with friends.",
+      "sortTitle": "game about digging a hole™ together",
+      "supportsCoop": true,
+      "supportsLocalCoop": false,
+      "supportsLocalMultiplayer": false,
+      "supportsMultiplayer": true,
+      "supportsOnlineCoop": true,
+      "supportsOnlineMultiplayer": true,
+      "supportsSinglePlayer": true,
+      "title": "A Game About Digging A Hole™ Together",
+      "url": "https://www.xbox.com/en-us/games/store/a-game-about-digging-a-holetm-together/9NB9DVK9HXVF"
     },
     {
       "availableInFR": true,
@@ -105919,7 +106057,7 @@
       "url": "https://www.xbox.com/en-us/games/store/zumas-revenge/BR9MPWXFBCRC"
     }
   ],
-  "generatedAt": "2026-12-04T05:59:31.819Z",
+  "generatedAt": "2026-12-05T14:25:56.334Z",
   "labels": {
     "diffs": {
       "essentialNotPremium": "Essential not Premium",
@@ -105984,7 +106122,7 @@
     {
       "count": 6,
       "description": "Don't want the fun to end? Save on these games now.",
-      "fetchedAt": "2026-12-04T05:59:31.819Z",
+      "fetchedAt": "2026-12-05T14:25:56.334Z",
       "kind": "leavingSoon",
       "platform": "console",
       "platformLabel": "Console",
@@ -105998,7 +106136,7 @@
     {
       "count": 6,
       "description": "Don't want the fun to end? Save on these games now.",
-      "fetchedAt": "2026-12-04T05:59:31.819Z",
+      "fetchedAt": "2026-12-05T14:25:56.334Z",
       "kind": "leavingSoon",
       "platform": "pc",
       "platformLabel": "PC",
@@ -106014,8 +106152,8 @@
   "metadata": {
     "familyGrouping": {
       "collapsedProductCount": 174,
-      "familyCount": 724,
-      "productCount": 898,
+      "familyCount": 725,
+      "productCount": 899,
       "schemaVersion": 1,
       "strategy": "conservative-normalized-title"
     },
@@ -106859,74 +106997,74 @@
           "requested": 80,
           "returned": 80,
           "status": "ok",
-          "url": "https://displaycatalog.mp.microsoft.com/v7.0/products?bigIds=9N2HB4MWG7HM%2C9N2J0FGV30DX%2C9N2PS831S84N%2C9N2S04LGXXH4%2C9N2SB04LKPFP%2C9N3DKKRHSJBT%2C9N3DWR830CVN%2C9N3F1LW9HC6C%2C9N3F9256SF8K%2C9N3KQH8183GD%2C9N3LGKGF3CC2%2C9N3NTDPJCD9Z%2C9N3P3TRJGWV0%2C9N3XQQ1LHJ4X%2C9N40901WDQJD%2C9N42CT1J5WGW%2C9N42SSSX2MTG%2C9N431PX143P8%2C9N436FQM30HX%2C9N464X6CT772%2C9N4J937WLFPZ%2C9N4NKMXDZCX6%2C9N4PT8HGCDHQ%2C9N4TT1T7H400%2C9N4W31HSMVVD%2C9N4WHFF9HJ7H%2C9N4X0WFZ2STM%2C9N4X39HZ1CSQ%2C9N4ZMKC3GX4M%2C9N51FH42VQDS%2C9N51NR4GX891%2C9N5DDTDLTWCL%2C9N5JRWWGMS1R%2C9N5K7HWXL4Q6%2C9N5PKH0KW2L1%2C9N5VHX8KMVNV%2C9N613NPQ9JJH%2C9N6639H7VGH4%2C9N66JJQFX3RX%2C9N6J4RNFPKKL%2C9N6JF50HZFW9%2C9N6KPQ0XMT2B%2C9N6PHQ93Z451%2C9N6WN0ZHZQ6W%2C9N6Z8DQXSQWH%2C9N7271QN4SGB%2C9N72DFC6GL91%2C9N72SFQ24KW8%2C9N732VFPMWKT%2C9N7358JZPX1Z%2C9N74KFV7253H%2C9N74SVVP5FS4%2C9N76QGDS5GJR%2C9N79TQTZTQQ4%2C9N7CJX93ZGWN%2C9N7GCF5SGCXC%2C9N7H29G7G485%2C9N7LPX50LSCH%2C9N7MVHP2R7VP%2C9N7P8GVMF6SS%2C9N7TFFRRZCC9%2C9N7V5R3VLMJZ%2C9N8117TM8JL3%2C9N863WLSHZGV%2C9N8BRH7PGJMJ%2C9N8C07SS8C9D%2C9N8C8L9MVQ89%2C9N8CD0XZKLP4%2C9N8D2CG0K9LL%2C9N8FQ28Z6QX3%2C9N8H4RRSRV2S%2C9N8KMNW6942X%2C9N8N7NZSVTG3%2C9N8NJ74FZTG9%2C9N8Q6DRTG22H%2C9N8RKWJT32L4%2C9N8RS7CW8CGL%2C9N9097G0XZMB%2C9N926481VT1Z%2C9N92LSHFZ935&market=AT&languages=en-us&MS-CV=DGU1mcuYo0WMMp%2BF.1"
+          "url": "https://displaycatalog.mp.microsoft.com/v7.0/products?bigIds=9N2HB4MWG7HM%2C9N2J0FGV30DX%2C9N2PS831S84N%2C9N2S04LGXXH4%2C9N2SB04LKPFP%2C9N3DKKRHSJBT%2C9N3DWR830CVN%2C9N3F1LW9HC6C%2C9N3F9256SF8K%2C9N3KQH8183GD%2C9N3LGKGF3CC2%2C9N3NTDPJCD9Z%2C9N3P3TRJGWV0%2C9N3XQQ1LHJ4X%2C9N40901WDQJD%2C9N40V65R2R3R%2C9N42CT1J5WGW%2C9N42SSSX2MTG%2C9N431PX143P8%2C9N436FQM30HX%2C9N464X6CT772%2C9N4J937WLFPZ%2C9N4NKMXDZCX6%2C9N4PT8HGCDHQ%2C9N4TT1T7H400%2C9N4W31HSMVVD%2C9N4WHFF9HJ7H%2C9N4X0WFZ2STM%2C9N4X39HZ1CSQ%2C9N4ZMKC3GX4M%2C9N51FH42VQDS%2C9N51NR4GX891%2C9N5DDTDLTWCL%2C9N5JRWWGMS1R%2C9N5K7HWXL4Q6%2C9N5PKH0KW2L1%2C9N5VHX8KMVNV%2C9N613NPQ9JJH%2C9N6639H7VGH4%2C9N66JJQFX3RX%2C9N6J4RNFPKKL%2C9N6JF50HZFW9%2C9N6KPQ0XMT2B%2C9N6PHQ93Z451%2C9N6WN0ZHZQ6W%2C9N6Z8DQXSQWH%2C9N7271QN4SGB%2C9N72DFC6GL91%2C9N72SFQ24KW8%2C9N732VFPMWKT%2C9N7358JZPX1Z%2C9N74KFV7253H%2C9N74SVVP5FS4%2C9N76QGDS5GJR%2C9N79TQTZTQQ4%2C9N7CJX93ZGWN%2C9N7GCF5SGCXC%2C9N7H29G7G485%2C9N7LPX50LSCH%2C9N7MVHP2R7VP%2C9N7P8GVMF6SS%2C9N7TFFRRZCC9%2C9N7V5R3VLMJZ%2C9N8117TM8JL3%2C9N863WLSHZGV%2C9N8BRH7PGJMJ%2C9N8C07SS8C9D%2C9N8C8L9MVQ89%2C9N8CD0XZKLP4%2C9N8D2CG0K9LL%2C9N8FQ28Z6QX3%2C9N8H4RRSRV2S%2C9N8KMNW6942X%2C9N8N7NZSVTG3%2C9N8NJ74FZTG9%2C9N8Q6DRTG22H%2C9N8RKWJT32L4%2C9N8RS7CW8CGL%2C9N9097G0XZMB%2C9N926481VT1Z&market=AT&languages=en-us&MS-CV=DGU1mcuYo0WMMp%2BF.1"
         },
         {
           "requested": 80,
           "returned": 80,
           "status": "ok",
-          "url": "https://displaycatalog.mp.microsoft.com/v7.0/products?bigIds=9N93V5M3TG4N%2C9N944N1WP67T%2C9N94NCGM1Q2N%2C9N9C1TB18R3B%2C9N9C8SV0S16W%2C9N9DKMNL85XZ%2C9N9GCWL14F1N%2C9N9K5QP9G3GL%2C9N9PCZWHVP2L%2C9N9PDJ7Z8S2R%2C9N9QJG4S82B5%2C9N9X9PC8V9CP%2C9NB6BVL3MTG4%2C9NB993S1TWSH%2C9NBFGKQLMV33%2C9NBLGGH1Z6FB%2C9NBLGGH1Z6FQ%2C9NBLGGH3SHM5%2C9NBLGGH43KZB%2C9NBLGGH4PBBM%2C9NBLGGH4SPK6%2C9NBLGGH515BD%2C9NBLGGH5342P%2C9NBLGGH5WLR0%2C9NBLGGH6H0RV%2C9NBLHDB0WLHZ%2C9NBNXX6V9J43%2C9NBR2VXT87SJ%2C9NBZ9JF6TFMD%2C9NC0071DJ6XC%2C9NC4PV16GVT1%2C9NC7NRD0CM11%2C9NC9M1NCZ7SD%2C9NCDMPCPDTQF%2C9NCJSXWZTP88%2C9NCJWHHMVHR0%2C9NCLP4LV5K7Z%2C9NCNBWZSHZR5%2C9NCQ70MVCK24%2C9NCT87FKQ4GM%2C9NCT9L7NFHX7%2C9NCZ8W65H33V%2C9ND19JDMBS3R%2C9NDBKK9G0FHL%2C9NDC5LJS839S%2C9NDF1F263RZ4%2C9NDJLXD2X2DM%2C9NDJPHS21XXG%2C9NDJX252Q5BW%2C9NDKFJ6XDX2M%2C9NDLJ3HM721L%2C9NDP79SDLLLH%2C9NDV7FRVD7ML%2C9NF0D13RPX5L%2C9NF0RBL8SZL6%2C9NF5S7MLM8XT%2C9NF6TK6D2DL9%2C9NF6XPSBTTGB%2C9NF83PRZK6K3%2C9NFB47H2SDRX%2C9NFKN56ZBMR0%2C9NFT3TR6MN9W%2C9NFTC552K3GJ%2C9NFZHXPSB473%2C9NFZSND3LPPN%2C9NG07QJNK38J%2C9NG2F1Q062VV%2C9NG3KNWZ7RZ7%2C9NG66K0Z31LH%2C9NGCFDHR2MV3%2C9NGDQGHWZX13%2C9NGH1FK0RJGL%2C9NGL4GBPXM1G%2C9NGLST31DG26%2C9NGP0DJVKSFL%2C9NH019ZFFHTV%2C9NH0MSG29X6L%2C9NH8K4B707H0%2C9NHCT85MKHCV%2C9NHCW3R1JB1C&market=AT&languages=en-us&MS-CV=DGU1mcuYo0WMMp%2BF.1"
+          "url": "https://displaycatalog.mp.microsoft.com/v7.0/products?bigIds=9N92LSHFZ935%2C9N93V5M3TG4N%2C9N944N1WP67T%2C9N94NCGM1Q2N%2C9N9C1TB18R3B%2C9N9C8SV0S16W%2C9N9DKMNL85XZ%2C9N9GCWL14F1N%2C9N9K5QP9G3GL%2C9N9PCZWHVP2L%2C9N9PDJ7Z8S2R%2C9N9QJG4S82B5%2C9N9X9PC8V9CP%2C9NB6BVL3MTG4%2C9NB993S1TWSH%2C9NB9DVK9HXVF%2C9NBFGKQLMV33%2C9NBLGGH1Z6FB%2C9NBLGGH1Z6FQ%2C9NBLGGH3SHM5%2C9NBLGGH43KZB%2C9NBLGGH4PBBM%2C9NBLGGH4SPK6%2C9NBLGGH515BD%2C9NBLGGH5342P%2C9NBLGGH5WLR0%2C9NBLGGH6H0RV%2C9NBLHDB0WLHZ%2C9NBNXX6V9J43%2C9NBR2VXT87SJ%2C9NBZ9JF6TFMD%2C9NC0071DJ6XC%2C9NC4PV16GVT1%2C9NC7NRD0CM11%2C9NC9M1NCZ7SD%2C9NCDMPCPDTQF%2C9NCJSXWZTP88%2C9NCJWHHMVHR0%2C9NCLP4LV5K7Z%2C9NCNBWZSHZR5%2C9NCQ70MVCK24%2C9NCT87FKQ4GM%2C9NCT9L7NFHX7%2C9NCZ8W65H33V%2C9ND19JDMBS3R%2C9NDBKK9G0FHL%2C9NDC5LJS839S%2C9NDF1F263RZ4%2C9NDJLXD2X2DM%2C9NDJPHS21XXG%2C9NDJX252Q5BW%2C9NDKFJ6XDX2M%2C9NDLJ3HM721L%2C9NDP79SDLLLH%2C9NDV7FRVD7ML%2C9NF0D13RPX5L%2C9NF0RBL8SZL6%2C9NF5S7MLM8XT%2C9NF6TK6D2DL9%2C9NF6XPSBTTGB%2C9NF83PRZK6K3%2C9NFB47H2SDRX%2C9NFKN56ZBMR0%2C9NFT3TR6MN9W%2C9NFTC552K3GJ%2C9NFZHXPSB473%2C9NFZSND3LPPN%2C9NG07QJNK38J%2C9NG2F1Q062VV%2C9NG3KNWZ7RZ7%2C9NG66K0Z31LH%2C9NGCFDHR2MV3%2C9NGDQGHWZX13%2C9NGH1FK0RJGL%2C9NGL4GBPXM1G%2C9NGLST31DG26%2C9NGP0DJVKSFL%2C9NH019ZFFHTV%2C9NH0MSG29X6L%2C9NH8K4B707H0&market=AT&languages=en-us&MS-CV=DGU1mcuYo0WMMp%2BF.1"
         },
         {
           "requested": 80,
           "returned": 80,
           "status": "ok",
-          "url": "https://displaycatalog.mp.microsoft.com/v7.0/products?bigIds=9NHKL695M9F2%2C9NHMC3SJBGZK%2C9NHMR19TS1M0%2C9NJ2FD5HJ7SB%2C9NJ2SFHNCCRV%2C9NJ5WV40PD08%2C9NJ67TQQ51Z0%2C9NJ71RH89RJ5%2C9NJC29JG70LM%2C9NJCVGS6T30K%2C9NJJVQZ3BVPX%2C9NJRRVNZ8MRJ%2C9NJRSC0B0K88%2C9NJWFF2KHL6H%2C9NJWTJSVGVLJ%2C9NK039GWVTVC%2C9NK13T4QFPQW%2C9NK2DT3K7DTF%2C9NK4NC5LFCQ7%2C9NK4NTBFWW81%2C9NK8947Z28XL%2C9NK9K07FDPJV%2C9NKBDN695GTT%2C9NKCCHCFTHV2%2C9NKD0MLJ3Z3X%2C9NKDZ44LZR2R%2C9NKFLWWM9CZ1%2C9NKGNMNK3K3Z%2C9NKHKBQJSSC3%2C9NKV34XDW014%2C9NKX70BBCDRN%2C9NL3468NRPBG%2C9NL4714VTLRS%2C9NL8MF491NRZ%2C9NL9QN69HCL7%2C9NLB6V0GNC9P%2C9NLD3ZRWF8DT%2C9NLFKBTNP2VJ%2C9NLFZVMSQ7CC%2C9NLHVWSFB0FC%2C9NLKS78C4F3Z%2C9NLNTDTW66CC%2C9NLRT31Z4RWM%2C9NLT5XR52ZS7%2C9NLZH0VNVSKR%2C9NLZZ74TFD7P%2C9NM395CH685J%2C9NM4WQ7TTH3J%2C9NM50L0DXX1W%2C9NM6NMBJ7ZK4%2C9NM7J25GMDHP%2C9NM857B8P3SC%2C9NM8GHT6CXN4%2C9NMB4T25W817%2C9NMBDPRKK1XF%2C9NMBJQ0265ZK%2C9NMCDQ6RCJKH%2C9NMCRMS6WN78%2C9NMF3KXT4P4G%2C9NMNMS626R59%2C9NMPDV49K4TX%2C9NMPVJ7TCFD0%2C9NMS4SFNBGBH%2C9NMW7RJ8FP94%2C9NN1M88HL5M6%2C9NN3HCKW5TPC%2C9NNFG8BQRCXL%2C9NNHK7K8RV9C%2C9NNKJNRKFT0G%2C9NNLBL0T2Z43%2C9NNM7PKZN3JF%2C9NNNMBXFFG4W%2C9NNPSTWT06VM%2C9NP1LC5MX609%2C9NP1P1WFS0LB%2C9NP6CV98V8M7%2C9NP6V9LFVJ87%2C9NP6WL1XQDBW%2C9NP86K57SQM3%2C9NPGPDCXWJQ7&market=AT&languages=en-us&MS-CV=DGU1mcuYo0WMMp%2BF.1"
+          "url": "https://displaycatalog.mp.microsoft.com/v7.0/products?bigIds=9NHCT85MKHCV%2C9NHCW3R1JB1C%2C9NHKL695M9F2%2C9NHMC3SJBGZK%2C9NHMR19TS1M0%2C9NJ2FD5HJ7SB%2C9NJ2SFHNCCRV%2C9NJ5WV40PD08%2C9NJ67TQQ51Z0%2C9NJ71RH89RJ5%2C9NJC29JG70LM%2C9NJCVGS6T30K%2C9NJJVQZ3BVPX%2C9NJRRVNZ8MRJ%2C9NJRSC0B0K88%2C9NJWFF2KHL6H%2C9NJWTJSVGVLJ%2C9NK039GWVTVC%2C9NK13T4QFPQW%2C9NK2DT3K7DTF%2C9NK4NC5LFCQ7%2C9NK4NTBFWW81%2C9NK8947Z28XL%2C9NK9K07FDPJV%2C9NKBDN695GTT%2C9NKCCHCFTHV2%2C9NKD0MLJ3Z3X%2C9NKDZ44LZR2R%2C9NKFLWWM9CZ1%2C9NKGNMNK3K3Z%2C9NKHKBQJSSC3%2C9NKV34XDW014%2C9NKX70BBCDRN%2C9NL3468NRPBG%2C9NL4714VTLRS%2C9NL9QN69HCL7%2C9NLB6V0GNC9P%2C9NLD3ZRWF8DT%2C9NLFKBTNP2VJ%2C9NLFZVMSQ7CC%2C9NLHVWSFB0FC%2C9NLKS78C4F3Z%2C9NLNTDTW66CC%2C9NLRT31Z4RWM%2C9NLT5XR52ZS7%2C9NLZH0VNVSKR%2C9NLZZ74TFD7P%2C9NM395CH685J%2C9NM4WQ7TTH3J%2C9NM50L0DXX1W%2C9NM6NMBJ7ZK4%2C9NM7J25GMDHP%2C9NM857B8P3SC%2C9NM8GHT6CXN4%2C9NMB4T25W817%2C9NMBDPRKK1XF%2C9NMBJQ0265ZK%2C9NMCDQ6RCJKH%2C9NMCRMS6WN78%2C9NMF3KXT4P4G%2C9NMNMS626R59%2C9NMPDV49K4TX%2C9NMPVJ7TCFD0%2C9NMS4SFNBGBH%2C9NMW7RJ8FP94%2C9NN1M88HL5M6%2C9NN3HCKW5TPC%2C9NNFG8BQRCXL%2C9NNHK7K8RV9C%2C9NNKJNRKFT0G%2C9NNLBL0T2Z43%2C9NNM7PKZN3JF%2C9NNNMBXFFG4W%2C9NNPSTWT06VM%2C9NP1LC5MX609%2C9NP1P1WFS0LB%2C9NP6CV98V8M7%2C9NP6V9LFVJ87%2C9NP6WL1XQDBW%2C9NP86K57SQM3&market=AT&languages=en-us&MS-CV=DGU1mcuYo0WMMp%2BF.1"
         },
         {
           "requested": 80,
           "returned": 80,
           "status": "ok",
-          "url": "https://displaycatalog.mp.microsoft.com/v7.0/products?bigIds=9NPKGVXPFRSX%2C9NPRHD8GQKQS%2C9NPSLX5HNN3H%2C9NPSWGMTPRVW%2C9NPVC7S5ZZ7R%2C9NQ19C36R0VD%2C9NQ26CN8MZ1R%2C9NQ4M2DG11L0%2C9NQ51FFR2JWF%2C9NQ6Z171XZX8%2C9NQGN8TGNT8P%2C9NQJCGMK9VVD%2C9NQMVR9WL9FW%2C9NQQ8B4PJR25%2C9NQR437K7PQH%2C9NQV7C0G1040%2C9NQVDQS2BC10%2C9NQVHHW88XW9%2C9NR0GCBSLDW4%2C9NR13RF1V2WV%2C9NR6NJ401NBS%2C9NR7XDNVP5SW%2C9NRBW3FJSJWT%2C9NRDH9Z85Q9B%2C9NRH78B682L8%2C9NRQVQ7ZRM7Z%2C9NRTXWCZ2ZJ0%2C9NS84HCWZD8B%2C9NS86BQ33SPX%2C9NSB55HX1GGN%2C9NSD4HTWM8HT%2C9NSDM7MBGG8L%2C9NSF0BGH8D86%2C9NSFGM8J6MBJ%2C9NSL68D814GC%2C9NSM674QVLBS%2C9NT0NT8JQMQN%2C9NT0PNTL6B79%2C9NT0WK0QG9P2%2C9NT3WC6RKBVQ%2C9NT4X7P8B9NB%2C9NTB0ZG811GR%2C9NTFPTBXDDT3%2C9NTK0V6ZK6T8%2C9NTM9HXNLSZX%2C9NTRS771L8HL%2C9NTXGKBW2HSM%2C9NTZH69PZSH0%2C9NV01PJJLXN2%2C9NV0Q705NQ2N%2C9NV3L234VGXD%2C9NV8BWGH15GN%2C9NV8W1KJSQLL%2C9NVB51LMXLJF%2C9NVC9KWJVLT0%2C9NVD16NP4J8T%2C9NVH8SJNX20S%2C9NVJ4L71DF5Q%2C9NVQ4ZLJGMDV%2C9NVQBQ3F6W9W%2C9NVRJS95FLM9%2C9NVV0M74W05C%2C9NVZ03XT8S2P%2C9NWB9PL1L2PQ%2C9NWDPFPPK30V%2C9NWNLS28ZG37%2C9NWPW7F19FS5%2C9NWS5S7ZGD9T%2C9NWVC7XP3PFD%2C9NWWL1CBWFCG%2C9NWX420Z2NLG%2C9NX17M8BNTX1%2C9NX6K9HN4F4K%2C9NX6XGVJ0J3D%2C9NX7HCWL13Z9%2C9NXLNL5JXBZJ%2C9NXP44L49SHJ%2C9NXQKPGMHH9G%2C9NXR6469DM2P%2C9NXSNQR7CM1Q&market=AT&languages=en-us&MS-CV=DGU1mcuYo0WMMp%2BF.1"
+          "url": "https://displaycatalog.mp.microsoft.com/v7.0/products?bigIds=9NPGPDCXWJQ7%2C9NPKGVXPFRSX%2C9NPRHD8GQKQS%2C9NPSLX5HNN3H%2C9NPSWGMTPRVW%2C9NPVC7S5ZZ7R%2C9NQ19C36R0VD%2C9NQ26CN8MZ1R%2C9NQ4M2DG11L0%2C9NQ51FFR2JWF%2C9NQ6Z171XZX8%2C9NQGN8TGNT8P%2C9NQJCGMK9VVD%2C9NQMVR9WL9FW%2C9NQQ8B4PJR25%2C9NQR437K7PQH%2C9NQV7C0G1040%2C9NQVDQS2BC10%2C9NQVHHW88XW9%2C9NR0GCBSLDW4%2C9NR13RF1V2WV%2C9NR6NJ401NBS%2C9NR7XDNVP5SW%2C9NRBW3FJSJWT%2C9NRDH9Z85Q9B%2C9NRH78B682L8%2C9NRQVQ7ZRM7Z%2C9NRTXWCZ2ZJ0%2C9NS84HCWZD8B%2C9NS86BQ33SPX%2C9NSB55HX1GGN%2C9NSD4HTWM8HT%2C9NSDM7MBGG8L%2C9NSF0BGH8D86%2C9NSFGM8J6MBJ%2C9NSL68D814GC%2C9NSM674QVLBS%2C9NT0NT8JQMQN%2C9NT0PNTL6B79%2C9NT0WK0QG9P2%2C9NT3WC6RKBVQ%2C9NT4X7P8B9NB%2C9NTB0ZG811GR%2C9NTFPTBXDDT3%2C9NTK0V6ZK6T8%2C9NTM9HXNLSZX%2C9NTRS771L8HL%2C9NTXGKBW2HSM%2C9NTZH69PZSH0%2C9NV01PJJLXN2%2C9NV0Q705NQ2N%2C9NV3L234VGXD%2C9NV8BWGH15GN%2C9NV8W1KJSQLL%2C9NVB51LMXLJF%2C9NVC9KWJVLT0%2C9NVD16NP4J8T%2C9NVH8SJNX20S%2C9NVJ4L71DF5Q%2C9NVQ4ZLJGMDV%2C9NVQBQ3F6W9W%2C9NVRJS95FLM9%2C9NVV0M74W05C%2C9NVZ03XT8S2P%2C9NWB9PL1L2PQ%2C9NWDPFPPK30V%2C9NWNLS28ZG37%2C9NWPW7F19FS5%2C9NWS5S7ZGD9T%2C9NWVC7XP3PFD%2C9NWWL1CBWFCG%2C9NWX420Z2NLG%2C9NX17M8BNTX1%2C9NX6K9HN4F4K%2C9NX6XGVJ0J3D%2C9NX7HCWL13Z9%2C9NXLNL5JXBZJ%2C9NXP44L49SHJ%2C9NXQKPGMHH9G%2C9NXR6469DM2P&market=AT&languages=en-us&MS-CV=DGU1mcuYo0WMMp%2BF.1"
         },
         {
           "requested": 80,
           "returned": 80,
           "status": "ok",
-          "url": "https://displaycatalog.mp.microsoft.com/v7.0/products?bigIds=9NXVC0482QS5%2C9NXVPTB0FXSZ%2C9NXWKGRHT31F%2C9NXWSWBM4H6T%2C9NZ1BL9SMVG4%2C9NZ4T5RFD7KF%2C9NZ90QLG3H0V%2C9NZCJF5VF1NV%2C9NZDHXL9SJJ8%2C9NZP7NKR2QWG%2C9NZPKBFF0CV9%2C9NZQPT0MWTD0%2C9NZX67J81X6F%2C9P0073G9FW5Z%2C9P008L2LS87F%2C9P00J6DXK9LX%2C9P00SVGWDJCP%2C9P02RMWG3SP9%2C9P03JGQ4S1GC%2C9P0G4TBCCS7J%2C9P0RGJND5SR0%2C9P0T51BDDWVT%2C9P1303FCXW6X%2C9P1CWNG8F7B5%2C9P1D3TD1KHLR%2C9P1H8K2V0NNP%2C9P1HX8TFF3VW%2C9P1JS86M9SXH%2C9P1N07XDL1D4%2C9P1P5Q3BNM7J%2C9P1P7DWHBDBD%2C9P1Q06WQV414%2C9P1RPXHWZ1C7%2C9P1S707BPW6W%2C9P1VK0ZCQGND%2C9P1VNX9Z03N5%2C9P1Z43KRNQD4%2C9P1ZW5K4S44V%2C9P20JCF7BV93%2C9P28J28WGSPZ%2C9P2CHXX6D861%2C9P2FF14JZLL3%2C9P2HHT3VS7MP%2C9P2J5D12GJL5%2C9P2J7WHV0K4N%2C9P2JXK37PFLZ%2C9P2N57MC619K%2C9P2PP895LSBJ%2C9P2RT7TNT37T%2C9P2S2QVRB97N%2C9P2TFCCRKMRD%2C9P2VGCTBMM52%2C9P30BFHZ1BKN%2C9P33VJGVPHVP%2C9P36DQX6W9CS%2C9P3FG98R5X8F%2C9P3PL76N0KWZ%2C9P3QS4LX8BM9%2C9P3SX4QXR5MD%2C9P3T7HVKM6D0%2C9P3XVD4HH30X%2C9P402RWR63H4%2C9P41GS5W1C6L%2C9P43RGDPJ62T%2C9P44PNW2MKHB%2C9P45GGDTFNSM%2C9P46M5JQ2PTF%2C9P47S7NJGWZL%2C9P4D0K92BM7V%2C9P4KMR76PLLQ%2C9P4LSLG7B8CT%2C9P4NJFH17MRT%2C9P4NV23Q6QC2%2C9P5241RBH1SZ%2C9P55XDLRJDHB%2C9P57SQHVWND7%2C9P59J86GHDGL%2C9P5B8CPQ9S7F%2C9P5DGQW39CTS%2C9P5F966564FS&market=AT&languages=en-us&MS-CV=DGU1mcuYo0WMMp%2BF.1"
+          "url": "https://displaycatalog.mp.microsoft.com/v7.0/products?bigIds=9NXSNQR7CM1Q%2C9NXVC0482QS5%2C9NXVPTB0FXSZ%2C9NXWKGRHT31F%2C9NXWSWBM4H6T%2C9NZ1BL9SMVG4%2C9NZ4T5RFD7KF%2C9NZ90QLG3H0V%2C9NZCJF5VF1NV%2C9NZDHXL9SJJ8%2C9NZP7NKR2QWG%2C9NZPKBFF0CV9%2C9NZQPT0MWTD0%2C9NZX67J81X6F%2C9P0073G9FW5Z%2C9P008L2LS87F%2C9P00J6DXK9LX%2C9P00SVGWDJCP%2C9P02RMWG3SP9%2C9P03JGQ4S1GC%2C9P0G4TBCCS7J%2C9P0RGJND5SR0%2C9P0T51BDDWVT%2C9P1303FCXW6X%2C9P1CWNG8F7B5%2C9P1D3TD1KHLR%2C9P1H8K2V0NNP%2C9P1HX8TFF3VW%2C9P1JS86M9SXH%2C9P1N07XDL1D4%2C9P1P5Q3BNM7J%2C9P1P7DWHBDBD%2C9P1Q06WQV414%2C9P1RPXHWZ1C7%2C9P1S707BPW6W%2C9P1VK0ZCQGND%2C9P1VNX9Z03N5%2C9P1Z43KRNQD4%2C9P1ZW5K4S44V%2C9P20JCF7BV93%2C9P28J28WGSPZ%2C9P2CHXX6D861%2C9P2FF14JZLL3%2C9P2HHT3VS7MP%2C9P2J5D12GJL5%2C9P2J7WHV0K4N%2C9P2JXK37PFLZ%2C9P2N57MC619K%2C9P2PP895LSBJ%2C9P2RT7TNT37T%2C9P2S2QVRB97N%2C9P2TFCCRKMRD%2C9P2VGCTBMM52%2C9P30BFHZ1BKN%2C9P33VJGVPHVP%2C9P36DQX6W9CS%2C9P3FG98R5X8F%2C9P3PL76N0KWZ%2C9P3QS4LX8BM9%2C9P3SX4QXR5MD%2C9P3T7HVKM6D0%2C9P3XVD4HH30X%2C9P402RWR63H4%2C9P41GS5W1C6L%2C9P43RGDPJ62T%2C9P44PNW2MKHB%2C9P45GGDTFNSM%2C9P46M5JQ2PTF%2C9P47S7NJGWZL%2C9P4D0K92BM7V%2C9P4KMR76PLLQ%2C9P4LSLG7B8CT%2C9P4NJFH17MRT%2C9P4NV23Q6QC2%2C9P5241RBH1SZ%2C9P55XDLRJDHB%2C9P57SQHVWND7%2C9P59J86GHDGL%2C9P5B8CPQ9S7F%2C9P5DGQW39CTS&market=AT&languages=en-us&MS-CV=DGU1mcuYo0WMMp%2BF.1"
         },
         {
           "requested": 80,
           "returned": 80,
           "status": "ok",
-          "url": "https://displaycatalog.mp.microsoft.com/v7.0/products?bigIds=9P5MMCTL8MFX%2C9P5QV5XX8S9H%2C9P5S26314HWQ%2C9P5VB9G9CJ29%2C9P5X4QVLC2XR%2C9P5Z088TJQ5S%2C9P5Z4530318L%2C9P66TM1HLGLX%2C9P686C1GJ91L%2C9P698GM5GR3W%2C9P6X0VL8BXZF%2C9P6Z93565T92%2C9P6ZKL905TMT%2C9P6ZKM2KSSHC%2C9P743P6195Q5%2C9P75CBJ9WT9W%2C9P76M1N37K6K%2C9P77PG7DK0W2%2C9P7L9H478GGV%2C9P7LVXNVQ6K7%2C9P7M1VCXKQVD%2C9P7RQ1QFFF8R%2C9P7S9F02293J%2C9P7SL78VHVMF%2C9P7T44TTDL7M%2C9P7TLX79S7N7%2C9P7Z1D3N8KR7%2C9P822XLW9PB8%2C9P82LXD5RH31%2C9P85NL6T3DHP%2C9P861V1542BL%2C9P86LLDCL5CC%2C9P8DL6W0JBB8%2C9P8FBXKMCLWC%2C9P8H220G3S4P%2C9P8JRMWRQP4H%2C9P8LR42PTRGJ%2C9P8NKVVB0XQJ%2C9P8NSTDMZ11P%2C9P8PS6993LSL%2C9P8RC7S4NRQ3%2C9P8RMKXRML7D%2C9P8S1MN4066K%2C9P8SQQJ5T94B%2C9P8V7HR160B4%2C9P8X6TVW9ZW8%2C9P8XKV2D5DZ5%2C9P91FNMH1GG0%2C9P9278ZMGQLJ%2C9P9446P7D9TZ%2C9P96HK15H8W8%2C9P9FJCK32PMT%2C9P9FTXPKQ35P%2C9P9GX5D8H9DW%2C9P9JZZ79KHDK%2C9P9VNSQK1W3K%2C9P9XGNFNF11R%2C9PB301R051CQ%2C9PB3GGBSG27C%2C9PB3RHWXB9MR%2C9PB5JN044BHZ%2C9PB5T776N2SW%2C9PB7921QZ087%2C9PB86W3JK8Z5%2C9PBB4QHMSDKR%2C9PBC1QFBW563%2C9PBG4MTM3JJC%2C9PBNGCVBGML0%2C9PBRN7JS4XPC%2C9PBWWQGXVMKC%2C9PC1KTWW5PB5%2C9PC288TN7R8K%2C9PC4RWP34M2D%2C9PCJT6TLCGGV%2C9PCR3Z2MSM4T%2C9PCTJZRLV21G%2C9PD5BFNZ4V7K%2C9PD5BM2Z8C4L%2C9PD9SZGNCMDZ%2C9PDC8J1BSV8B&market=AT&languages=en-us&MS-CV=DGU1mcuYo0WMMp%2BF.1"
+          "url": "https://displaycatalog.mp.microsoft.com/v7.0/products?bigIds=9P5F966564FS%2C9P5MMCTL8MFX%2C9P5QV5XX8S9H%2C9P5S26314HWQ%2C9P5VB9G9CJ29%2C9P5X4QVLC2XR%2C9P5Z088TJQ5S%2C9P5Z4530318L%2C9P66TM1HLGLX%2C9P686C1GJ91L%2C9P698GM5GR3W%2C9P6X0VL8BXZF%2C9P6Z93565T92%2C9P6ZKL905TMT%2C9P6ZKM2KSSHC%2C9P743P6195Q5%2C9P75CBJ9WT9W%2C9P76M1N37K6K%2C9P77PG7DK0W2%2C9P7L9H478GGV%2C9P7LVXNVQ6K7%2C9P7M1VCXKQVD%2C9P7RQ1QFFF8R%2C9P7S9F02293J%2C9P7SL78VHVMF%2C9P7T44TTDL7M%2C9P7TLX79S7N7%2C9P7Z1D3N8KR7%2C9P822XLW9PB8%2C9P82LXD5RH31%2C9P85NL6T3DHP%2C9P861V1542BL%2C9P86LLDCL5CC%2C9P8DL6W0JBB8%2C9P8FBXKMCLWC%2C9P8H220G3S4P%2C9P8JRMWRQP4H%2C9P8LR42PTRGJ%2C9P8NKVVB0XQJ%2C9P8NSTDMZ11P%2C9P8PS6993LSL%2C9P8RC7S4NRQ3%2C9P8RMKXRML7D%2C9P8S1MN4066K%2C9P8SQQJ5T94B%2C9P8V7HR160B4%2C9P8X6TVW9ZW8%2C9P8XKV2D5DZ5%2C9P91FNMH1GG0%2C9P9278ZMGQLJ%2C9P9446P7D9TZ%2C9P96HK15H8W8%2C9P9FJCK32PMT%2C9P9FTXPKQ35P%2C9P9GX5D8H9DW%2C9P9JZZ79KHDK%2C9P9VNSQK1W3K%2C9P9XGNFNF11R%2C9PB301R051CQ%2C9PB3GGBSG27C%2C9PB3RHWXB9MR%2C9PB5JN044BHZ%2C9PB5T776N2SW%2C9PB7921QZ087%2C9PB86W3JK8Z5%2C9PBB4QHMSDKR%2C9PBC1QFBW563%2C9PBG4MTM3JJC%2C9PBNGCVBGML0%2C9PBRN7JS4XPC%2C9PBWWQGXVMKC%2C9PC1KTWW5PB5%2C9PC288TN7R8K%2C9PC4RWP34M2D%2C9PCJT6TLCGGV%2C9PCR3Z2MSM4T%2C9PCTJZRLV21G%2C9PD5BFNZ4V7K%2C9PD5BM2Z8C4L%2C9PD9SZGNCMDZ&market=AT&languages=en-us&MS-CV=DGU1mcuYo0WMMp%2BF.1"
         },
         {
           "requested": 80,
           "returned": 80,
           "status": "ok",
-          "url": "https://displaycatalog.mp.microsoft.com/v7.0/products?bigIds=9PDC9X7BKZR3%2C9PDCBPJ8C47K%2C9PDCN8Z4HKRN%2C9PDDP6ML6XHF%2C9PDDRVKPF6KG%2C9PDGC1Z6ZHTP%2C9PDH3TB5548T%2C9PDKDBQGG2N2%2C9PDNF24PP2V2%2C9PDPD158GLKD%2C9PDS2N82QNXG%2C9PDZ14P56XRD%2C9PF2ZS4XB4JH%2C9PF432CVQBXT%2C9PF697TG7PP7%2C9PFNXM9G4N83%2C9PFRTPRQ569Q%2C9PFWZMT737GG%2C9PFXKRLVWJ0B%2C9PG0S835V6J5%2C9PGB72NFG5JN%2C9PGC82V0DXFS%2C9PGD71CMDS0Z%2C9PGFSLP8GWQK%2C9PGMNX4HG2C7%2C9PGQ76KP0WJL%2C9PGSDFM3JD85%2C9PGVZ5XPQ9SP%2C9PGZ346PSLN0%2C9PH9X0760B0T%2C9PHFTS44F99K%2C9PHGK0538TXM%2C9PHH1ZWRSZ41%2C9PHK9D8CLQCG%2C9PHKWCSZ0SQJ%2C9PHNM1C4T968%2C9PHPDGTRVGGL%2C9PHR6KG3D1RQ%2C9PHS0189K408%2C9PJ06TZX4NMH%2C9PJ45NJCHSFS%2C9PJ6FV3130QZ%2C9PJBKF27C16M%2C9PJD2KMX7TZ6%2C9PJFC8RLNPH5%2C9PJGM0T0827V%2C9PJLNG7448C6%2C9PJNXM82ZX47%2C9PJPCB188SVG%2C9PJPZ1DQD0WM%2C9PJPZK79N5VG%2C9PJRQHMCFQGS%2C9PJTHRNVH62H%2C9PK087LNGJC5%2C9PK09BL31FK1%2C9PK0DZ68LGC0%2C9PK2KH9WR7SB%2C9PK5WS0HXQKQ%2C9PK7TLLPD7GV%2C9PK8PHLCQDF6%2C9PKDX735TR8K%2C9PKF2LDFPXTN%2C9PKFL1XJT73S%2C9PKJ0532DTCW%2C9PKJTP6DTND3%2C9PKP39CL0C8D%2C9PKWHT7G60WQ%2C9PKZN9K2HXJ9%2C9PKZRN4RJRC9%2C9PL427M642BV%2C9PL89B9HCZ9W%2C9PLBH9J0XGR8%2C9PLCL2VB2SC0%2C9PLF73SS7M6J%2C9PLFD17M47K3%2C9PLGBZWN65RG%2C9PLH7R84GJWP%2C9PLKVSWR299F%2C9PLMGFWCFZ9G%2C9PLRP6PHV6XP&market=AT&languages=en-us&MS-CV=DGU1mcuYo0WMMp%2BF.1"
+          "url": "https://displaycatalog.mp.microsoft.com/v7.0/products?bigIds=9PDC8J1BSV8B%2C9PDC9X7BKZR3%2C9PDCBPJ8C47K%2C9PDCN8Z4HKRN%2C9PDDP6ML6XHF%2C9PDDRVKPF6KG%2C9PDGC1Z6ZHTP%2C9PDH3TB5548T%2C9PDKDBQGG2N2%2C9PDNF24PP2V2%2C9PDPD158GLKD%2C9PDS2N82QNXG%2C9PDZ14P56XRD%2C9PF2ZS4XB4JH%2C9PF432CVQBXT%2C9PF697TG7PP7%2C9PFNXM9G4N83%2C9PFRTPRQ569Q%2C9PFWZMT737GG%2C9PFXKRLVWJ0B%2C9PG0S835V6J5%2C9PGB72NFG5JN%2C9PGC82V0DXFS%2C9PGD71CMDS0Z%2C9PGFSLP8GWQK%2C9PGMNX4HG2C7%2C9PGQ76KP0WJL%2C9PGSDFM3JD85%2C9PGVZ5XPQ9SP%2C9PGZ346PSLN0%2C9PH9X0760B0T%2C9PHFTS44F99K%2C9PHGK0538TXM%2C9PHH1ZWRSZ41%2C9PHK9D8CLQCG%2C9PHKWCSZ0SQJ%2C9PHNM1C4T968%2C9PHPDGTRVGGL%2C9PHR6KG3D1RQ%2C9PHS0189K408%2C9PJ06TZX4NMH%2C9PJ45NJCHSFS%2C9PJ6FV3130QZ%2C9PJBKF27C16M%2C9PJD2KMX7TZ6%2C9PJFC8RLNPH5%2C9PJGM0T0827V%2C9PJLNG7448C6%2C9PJNXM82ZX47%2C9PJPCB188SVG%2C9PJPZ1DQD0WM%2C9PJPZK79N5VG%2C9PJRQHMCFQGS%2C9PJTHRNVH62H%2C9PK087LNGJC5%2C9PK09BL31FK1%2C9PK0DZ68LGC0%2C9PK2KH9WR7SB%2C9PK5WS0HXQKQ%2C9PK7TLLPD7GV%2C9PK8PHLCQDF6%2C9PKDX735TR8K%2C9PKF2LDFPXTN%2C9PKFL1XJT73S%2C9PKJ0532DTCW%2C9PKJTP6DTND3%2C9PKP39CL0C8D%2C9PKWHT7G60WQ%2C9PKZN9K2HXJ9%2C9PKZRN4RJRC9%2C9PL427M642BV%2C9PL89B9HCZ9W%2C9PLBH9J0XGR8%2C9PLCL2VB2SC0%2C9PLF73SS7M6J%2C9PLFD17M47K3%2C9PLGBZWN65RG%2C9PLH7R84GJWP%2C9PLKVSWR299F%2C9PLMGFWCFZ9G&market=AT&languages=en-us&MS-CV=DGU1mcuYo0WMMp%2BF.1"
         },
         {
           "requested": 80,
           "returned": 80,
           "status": "ok",
-          "url": "https://displaycatalog.mp.microsoft.com/v7.0/products?bigIds=9PLSCHRN5715%2C9PLVVTDHS1P0%2C9PM3J18QM4Q3%2C9PM709J61828%2C9PMBB7NGHV95%2C9PMHGHXLGLJM%2C9PMQDM08SNK9%2C9PMVJR05PFJW%2C9PMX3SK2RMG4%2C9PMXPQ307Z5P%2C9PMZ9LB06T8D%2C9PN0LC4CNLPT%2C9PN3SWBMPJXJ%2C9PN3VDFTB5HZ%2C9PN8M16GG8M4%2C9PNG83MDD6SH%2C9PNGFSX7S117%2C9PNRHXZ6ZSS9%2C9PNRLJNDPP4G%2C9PNRSC0J6DT8%2C9PP7XSG5LDH1%2C9PP837L3Q75D%2C9PPBNCXP0096%2C9PPF72ZH6RP8%2C9PPH71DV44T7%2C9PPJGBJ2LGV9%2C9PPKR9N31BW6%2C9PPP5344B3LS%2C9PPR10S4JNLV%2C9WZDNCRFHV60%2C9WZDNCRFHWCP%2C9WZDNCRFHWD2%2C9WZDNCRFHWFH%2C9WZDNCRFJBFJ%2CBNBWFH89FCF1%2CBNCZHKWRZ7BR%2CBNKDKQXMXRR2%2CBNKKJL1VRR5P%2CBNN7BPDZ6GQB%2CBNRH7BRC1D02%2CBNSDHDK45KBR%2CBP15SF17LH13%2CBP6V6QZBMFP0%2CBP73LMGB1DFD%2CBP96WRTVD7C1%2CBPBV3PCB0X44%2CBPKDQSSFQ9WV%2CBPL68T0XK96W%2CBPMJ413V6BB2%2CBPN08ZDRPSFK%2CBPNDKQN84N6L%2CBPPR6D5C2GLF%2CBPQZT43FWD49%2CBPR2TBS2KMQJ%2CBPRPQSKXTD1L%2CBPV4GXTDCNSH%2CBQ192SFB694X%2CBQ1W1T1FC14W%2CBQ4M1XWXFKHB%2CBQ9Q620NC614%2CBQ9S8ZKCT3Q7%2CBQ9T0JF0D3L4%2CBQBTGDT4P54J%2CBQG162F04T2L%2CBQMQ3K1BLV1T%2CBQMVWCMB8P59%2CBQND4NQXFFV2%2CBQR7QS0F8SJ3%2CBQRB60PW2SDL%2CBQT21VXFS52F%2CBQVQTL3PCH05%2CBR03N9C6Z9G6%2CBR1D9CR82ZM8%2CBR27BSZ2M3SR%2CBR46KM4D5B9L%2CBR74RLMH966K%2CBR7QJW8V9L2S%2CBR7X7MVBBQKM%2CBR9MPWXFBCRC%2CBRBRQCVTJG2D&market=AT&languages=en-us&MS-CV=DGU1mcuYo0WMMp%2BF.1"
+          "url": "https://displaycatalog.mp.microsoft.com/v7.0/products?bigIds=9PLRP6PHV6XP%2C9PLSCHRN5715%2C9PLVVTDHS1P0%2C9PM3J18QM4Q3%2C9PM709J61828%2C9PMBB7NGHV95%2C9PMHGHXLGLJM%2C9PMQDM08SNK9%2C9PMVJR05PFJW%2C9PMX3SK2RMG4%2C9PMXPQ307Z5P%2C9PMZ9LB06T8D%2C9PN0LC4CNLPT%2C9PN3SWBMPJXJ%2C9PN3VDFTB5HZ%2C9PN8M16GG8M4%2C9PNG83MDD6SH%2C9PNGFSX7S117%2C9PNRHXZ6ZSS9%2C9PNRLJNDPP4G%2C9PNRSC0J6DT8%2C9PP7XSG5LDH1%2C9PP837L3Q75D%2C9PPBNCXP0096%2C9PPF72ZH6RP8%2C9PPH71DV44T7%2C9PPJGBJ2LGV9%2C9PPKR9N31BW6%2C9PPP5344B3LS%2C9PPR10S4JNLV%2C9WZDNCRFHV60%2C9WZDNCRFHWCP%2C9WZDNCRFHWD2%2C9WZDNCRFHWFH%2C9WZDNCRFJBFJ%2CBNBWFH89FCF1%2CBNCZHKWRZ7BR%2CBNKDKQXMXRR2%2CBNKKJL1VRR5P%2CBNN7BPDZ6GQB%2CBNRH7BRC1D02%2CBNSDHDK45KBR%2CBP15SF17LH13%2CBP6V6QZBMFP0%2CBP73LMGB1DFD%2CBP96WRTVD7C1%2CBPBV3PCB0X44%2CBPKDQSSFQ9WV%2CBPL68T0XK96W%2CBPMJ413V6BB2%2CBPN08ZDRPSFK%2CBPNDKQN84N6L%2CBPPR6D5C2GLF%2CBPQZT43FWD49%2CBPR2TBS2KMQJ%2CBPRPQSKXTD1L%2CBPV4GXTDCNSH%2CBQ192SFB694X%2CBQ1W1T1FC14W%2CBQ4M1XWXFKHB%2CBQ9Q620NC614%2CBQ9S8ZKCT3Q7%2CBQ9T0JF0D3L4%2CBQBTGDT4P54J%2CBQG162F04T2L%2CBQMQ3K1BLV1T%2CBQMVWCMB8P59%2CBQND4NQXFFV2%2CBQR7QS0F8SJ3%2CBQRB60PW2SDL%2CBQT21VXFS52F%2CBQVQTL3PCH05%2CBR03N9C6Z9G6%2CBR1D9CR82ZM8%2CBR27BSZ2M3SR%2CBR46KM4D5B9L%2CBR74RLMH966K%2CBR7QJW8V9L2S%2CBR7X7MVBBQKM%2CBR9MPWXFBCRC&market=AT&languages=en-us&MS-CV=DGU1mcuYo0WMMp%2BF.1"
         },
         {
           "requested": 80,
           "returned": 80,
           "status": "ok",
-          "url": "https://displaycatalog.mp.microsoft.com/v7.0/products?bigIds=BRG51C5MWFSG%2CBRGPD72KHM3Q%2CBRJLJ6RPLQTJ%2CBRKMHZX1RCF2%2CBRKX5CRMRTC2%2CBRN6BHDHB58J%2CBRPGP6H8P26F%2CBRQH27C9RGXS%2CBRRC2BP0G9P0%2CBRRVN5198461%2CBRT1K9FV4LRR%2CBRXTM276DLPR%2CBRZHFR5XBLQS%2CBRZZLBF5T245%2CBS1NPTPJGD4G%2CBS34VNW7H61F%2CBS6WJ2L56B10%2CBS9SX4Q6XJRF%2CBSCCQL7DZ9KD%2CBSDX4FNNC0DK%2CBSHMMGRP84N4%2CBSJG7TTSWVJ2%2CBSLTQT4L0RLV%2CBSLX1RNXR6H7%2CBSMZH25V6V46%2CBSNZHRCKC13J%2CBSR9NLHVF1KL%2CBSXDD75Q561F%2CBSXLFN5QQZSC%2CBSXSL6WBJ0V7%2CBSZM480TSWGP%2CBT3KQ8HLLZ6K%2CBT5P2X999VH2%2CBT9FFLG51VVG%2CBTBWBGKPKS97%2CBTCS0LP052HL%2CBTDRTXBKDBRR%2CBTHC2G28X9H4%2CBTJ0T8C04ZBV%2CBTKN78H28RPV%2CBTMS1PXLQ6P6%2CBTNPS60N3114%2CBTQMHK78ZPF9%2CBTXM0C9C3B1S%2CBV05F8VT7JJ4%2CBV0K9LMLQ9W5%2CBV0NSD4NN4V4%2CBV2ZVP7PJZWL%2CBV5N90RDT0SH%2CBV6BRSLFJW3W%2CBV83SM3191S5%2CBV9CWVQWNS4P%2CBVCRSR6XSDW5%2CBVFB8CBS75R6%2CBVFDTJ1XF6CS%2CBVJLKDG2TX8H%2CBVQ3V30ZXVT5%2CBVR64CDJ01FJ%2CBVTKN6CQ8W5F%2CBW3T6SNS15BH%2CBW6B077FCH11%2CBW85KQB8Q31M%2CBW9TWC8L4JCS%2CBWHFZNSL0PB5%2CBWK0Q0RQMH7V%2CBWMH951M3G3P%2CBWT2GPVWCH2F%2CBWT5L9P3L60X%2CBWVBNCMF22ZK%2CBX1DTCBD1HXJ%2CBX27S00SKW1V%2CBX3JNK07Z6QK%2CBX8FPDDRCLWT%2CBXBJQ1932138%2CBXF9VWKCD6QW%2CBXQQQQ8HRBSF%2CBXRB4ZH2GJHK%2CBXVCFBJBNS17%2CBXVQ8M4J9HNM%2CBXWJNW4170RM&market=AT&languages=en-us&MS-CV=DGU1mcuYo0WMMp%2BF.1"
+          "url": "https://displaycatalog.mp.microsoft.com/v7.0/products?bigIds=BRBRQCVTJG2D%2CBRG51C5MWFSG%2CBRGPD72KHM3Q%2CBRJLJ6RPLQTJ%2CBRKMHZX1RCF2%2CBRKX5CRMRTC2%2CBRN6BHDHB58J%2CBRPGP6H8P26F%2CBRQH27C9RGXS%2CBRRC2BP0G9P0%2CBRRVN5198461%2CBRT1K9FV4LRR%2CBRXTM276DLPR%2CBRZHFR5XBLQS%2CBRZZLBF5T245%2CBS1NPTPJGD4G%2CBS34VNW7H61F%2CBS6WJ2L56B10%2CBS9SX4Q6XJRF%2CBSCCQL7DZ9KD%2CBSDX4FNNC0DK%2CBSHMMGRP84N4%2CBSJG7TTSWVJ2%2CBSLTQT4L0RLV%2CBSLX1RNXR6H7%2CBSMZH25V6V46%2CBSNZHRCKC13J%2CBSR9NLHVF1KL%2CBSXDD75Q561F%2CBSXLFN5QQZSC%2CBSXSL6WBJ0V7%2CBSZM480TSWGP%2CBT3KQ8HLLZ6K%2CBT5P2X999VH2%2CBT9FFLG51VVG%2CBTBWBGKPKS97%2CBTCS0LP052HL%2CBTDRTXBKDBRR%2CBTHC2G28X9H4%2CBTJ0T8C04ZBV%2CBTKN78H28RPV%2CBTMS1PXLQ6P6%2CBTNPS60N3114%2CBTQMHK78ZPF9%2CBTXM0C9C3B1S%2CBV05F8VT7JJ4%2CBV0K9LMLQ9W5%2CBV0NSD4NN4V4%2CBV2ZVP7PJZWL%2CBV5N90RDT0SH%2CBV6BRSLFJW3W%2CBV83SM3191S5%2CBV9CWVQWNS4P%2CBVCRSR6XSDW5%2CBVFB8CBS75R6%2CBVFDTJ1XF6CS%2CBVJLKDG2TX8H%2CBVQ3V30ZXVT5%2CBVR64CDJ01FJ%2CBVTKN6CQ8W5F%2CBW3T6SNS15BH%2CBW6B077FCH11%2CBW85KQB8Q31M%2CBW9TWC8L4JCS%2CBWHFZNSL0PB5%2CBWK0Q0RQMH7V%2CBWMH951M3G3P%2CBWT2GPVWCH2F%2CBWT5L9P3L60X%2CBWVBNCMF22ZK%2CBX1DTCBD1HXJ%2CBX27S00SKW1V%2CBX3JNK07Z6QK%2CBX8FPDDRCLWT%2CBXBJQ1932138%2CBXF9VWKCD6QW%2CBXQQQQ8HRBSF%2CBXRB4ZH2GJHK%2CBXVCFBJBNS17%2CBXVQ8M4J9HNM&market=AT&languages=en-us&MS-CV=DGU1mcuYo0WMMp%2BF.1"
         },
         {
           "requested": 80,
           "returned": 80,
           "status": "ok",
-          "url": "https://displaycatalog.mp.microsoft.com/v7.0/products?bigIds=BXZ0JDCPRV6C%2CBXZWT67JBZJH%2CBZ2N7TQ0XCF2%2CBZ4WD43D8DTS%2CBZ6W9LRPC26W%2CBZ910SG8ML8X%2CBZ92FB6PWXFJ%2CBZF7N4FQWHNR%2CBZGJRJC1FGF3%2CBZKZFMQG2K2K%2CBZPR04V49BMH%2CBZQQ7HX8PZ05%2CBZW2R4STVDNK%2CC040H652PD98%2CC042M8GWKS34%2CC07KJZRH0L7S%2CC0GWTPD0S8S1%2CC0KJ40T9QD86%2CC0N22P73QZ60%2CC0QDQ0KX4HDV%2CC0RNBFHQ7X96%2CC0SFCF4PBRSZ%2CC0SWGV4560W1%2CC0VQBXFNZ1Q0%2CC0X15TR4NP0B%2CC0X2HNVH08FB%2CC0X6N5963CTW%2CC0Z1N477W100%2CC11KKHB5H7QJ%2CC125W9BG2K0V%2CC17GQF31D617%2CC1C4DZJPBC2V%2CC1DDW4PRF6K5%2CC1SDBNRFXT1D%2CC1WRX8ZD77M9%2CC1ZT6N30L1WH%2CC1ZWH2BZ9TSF%2CC22T53SQ7FLM%2CC2484ZR2BWNQ%2CC26K4DVGR45B%2CC27XPR5XDMFT%2CC299QVC2BSJF%2CC29HQ887KH4B%2CC2B4T86TXLRS%2CC2CSDTSCBZ0C%2CC2DCJ95ZXBMS%2CC2DQXX0CB42F%2CC2HDBXXNXT7R%2CC2M8HBNVPT1T%2CC2N9CS4FS1QR%2CC2P985H1H42H%2CC2PB7STLJGS0%2CC2Q32JM0BPZL%2CC2R5R5P2DF3C%2CC2WKJJ9F5936%2CC2XNJC9WK15X%2CC350VBGGCL6P%2CC355T88BBX1S%2CC37XBX7DCBZ0%2CC3B1V55CDL0C%2CC3D891Z6TNQM%2CC3KLDKZBHNCZ%2CC3L4J3H7H12R%2CC3LW50BQJ878%2CC3NHWKLR94M9%2CC3QH42WRGM3R%2CC3SQQG5Q6Z64%2CC3VM0TMWNZ5M%2CC3VVNLQQ54F8%2CC4060P46HH4D%2CC40860J5R2MP%2CC41ZDFQ82M1G%2CC421ZX7RCG0W%2CC42KCJCLX6MX%2CC43H00X6KZRJ%2CC47GZZBMR5WG%2CC48LBRJJCP2L%2CC4B8XR1LCXR5%2CC4CBF3FHHCND%2CC4DMGRPNSHXG&market=AT&languages=en-us&MS-CV=DGU1mcuYo0WMMp%2BF.1"
+          "url": "https://displaycatalog.mp.microsoft.com/v7.0/products?bigIds=BXWJNW4170RM%2CBXZ0JDCPRV6C%2CBXZWT67JBZJH%2CBZ2N7TQ0XCF2%2CBZ4WD43D8DTS%2CBZ6W9LRPC26W%2CBZ910SG8ML8X%2CBZ92FB6PWXFJ%2CBZF7N4FQWHNR%2CBZGJRJC1FGF3%2CBZKZFMQG2K2K%2CBZPR04V49BMH%2CBZQQ7HX8PZ05%2CBZW2R4STVDNK%2CC040H652PD98%2CC042M8GWKS34%2CC07KJZRH0L7S%2CC0GWTPD0S8S1%2CC0KJ40T9QD86%2CC0N22P73QZ60%2CC0QDQ0KX4HDV%2CC0RNBFHQ7X96%2CC0SFCF4PBRSZ%2CC0SWGV4560W1%2CC0VQBXFNZ1Q0%2CC0X15TR4NP0B%2CC0X2HNVH08FB%2CC0X6N5963CTW%2CC0Z1N477W100%2CC11KKHB5H7QJ%2CC125W9BG2K0V%2CC17GQF31D617%2CC1C4DZJPBC2V%2CC1DDW4PRF6K5%2CC1SDBNRFXT1D%2CC1WRX8ZD77M9%2CC1ZT6N30L1WH%2CC1ZWH2BZ9TSF%2CC22T53SQ7FLM%2CC2484ZR2BWNQ%2CC26K4DVGR45B%2CC27XPR5XDMFT%2CC299QVC2BSJF%2CC29HQ887KH4B%2CC2B4T86TXLRS%2CC2CSDTSCBZ0C%2CC2DCJ95ZXBMS%2CC2DQXX0CB42F%2CC2HDBXXNXT7R%2CC2M8HBNVPT1T%2CC2N9CS4FS1QR%2CC2P985H1H42H%2CC2PB7STLJGS0%2CC2Q32JM0BPZL%2CC2R5R5P2DF3C%2CC2WKJJ9F5936%2CC2XNJC9WK15X%2CC350VBGGCL6P%2CC355T88BBX1S%2CC37XBX7DCBZ0%2CC3B1V55CDL0C%2CC3D891Z6TNQM%2CC3KLDKZBHNCZ%2CC3L4J3H7H12R%2CC3LW50BQJ878%2CC3NHWKLR94M9%2CC3QH42WRGM3R%2CC3SQQG5Q6Z64%2CC3VM0TMWNZ5M%2CC3VVNLQQ54F8%2CC4060P46HH4D%2CC40860J5R2MP%2CC41ZDFQ82M1G%2CC421ZX7RCG0W%2CC42KCJCLX6MX%2CC43H00X6KZRJ%2CC47GZZBMR5WG%2CC48LBRJJCP2L%2CC4B8XR1LCXR5%2CC4CBF3FHHCND&market=AT&languages=en-us&MS-CV=DGU1mcuYo0WMMp%2BF.1"
         },
         {
-          "requested": 18,
-          "returned": 18,
+          "requested": 19,
+          "returned": 19,
           "status": "ok",
-          "url": "https://displaycatalog.mp.microsoft.com/v7.0/products?bigIds=C4F7ZHLN6B2J%2CC4G76555T4QN%2CC4GH8N6ZXG5L%2CC4GQQJJSZSZJ%2CC4HB1XWT02DK%2CC4HZC7LJG6PX%2CC4LLMHFQ1BXQ%2CC4SG06H48738%2CC4VKLMG1HLZW%2CC4VLMWJWM7BG%2CC4Z7QM8FSXM2%2CC521HDXRTS7F%2CC57L9GR0HHB7%2CC5DZFZ6NC5SQ%2CC5F2XDQPPJKZ%2CC5HHPG1TXDNG%2CC5JGRR1LFVW8%2CC5K89TFLSV19&market=AT&languages=en-us&MS-CV=DGU1mcuYo0WMMp%2BF.1"
+          "url": "https://displaycatalog.mp.microsoft.com/v7.0/products?bigIds=C4DMGRPNSHXG%2CC4F7ZHLN6B2J%2CC4G76555T4QN%2CC4GH8N6ZXG5L%2CC4GQQJJSZSZJ%2CC4HB1XWT02DK%2CC4HZC7LJG6PX%2CC4LLMHFQ1BXQ%2CC4SG06H48738%2CC4VKLMG1HLZW%2CC4VLMWJWM7BG%2CC4Z7QM8FSXM2%2CC521HDXRTS7F%2CC57L9GR0HHB7%2CC5DZFZ6NC5SQ%2CC5F2XDQPPJKZ%2CC5HHPG1TXDNG%2CC5JGRR1LFVW8%2CC5K89TFLSV19&market=AT&languages=en-us&MS-CV=DGU1mcuYo0WMMp%2BF.1"
         }
       ],
       "endpoint": "DisplayCatalog",
       "language": "en-us",
       "market": "AT",
-      "requested": 898,
-      "returned": 898
+      "requested": 899,
+      "returned": 899
     },
     "productSwapMap": {
       "9PNQKHFLD2WQ": "9PNJXVCVWD4K"
@@ -108742,6 +108880,7 @@
         "9N3P3TRJGWV0",
         "9N3XQQ1LHJ4X",
         "9N40901WDQJD",
+        "9N40V65R2R3R",
         "9N42CT1J5WGW",
         "9N42SSSX2MTG",
         "9N431PX143P8",
@@ -108821,6 +108960,7 @@
         "9N9X9PC8V9CP",
         "9NB6BVL3MTG4",
         "9NB993S1TWSH",
+        "9NB9DVK9HXVF",
         "9NBFGKQLMV33",
         "9NBLGGH1Z6FB",
         "9NBLGGH1Z6FQ",
@@ -108920,7 +109060,6 @@
         "9NKX70BBCDRN",
         "9NL3468NRPBG",
         "9NL4714VTLRS",
-        "9NL8MF491NRZ",
         "9NL9QN69HCL7",
         "9NLB6V0GNC9P",
         "9NLD3ZRWF8DT",
@@ -109598,6 +109737,7 @@
         "9N3LGKGF3CC2",
         "9N3NTDPJCD9Z",
         "9N3P3TRJGWV0",
+        "9N40V65R2R3R",
         "9N42SSSX2MTG",
         "9N431PX143P8",
         "9N436FQM30HX",
@@ -109655,6 +109795,7 @@
         "9N9PDJ7Z8S2R",
         "9N9QJG4S82B5",
         "9N9X9PC8V9CP",
+        "9NB9DVK9HXVF",
         "9NBFGKQLMV33",
         "9NBLGGH1Z6FQ",
         "9NBLGGH43KZB",
@@ -109707,7 +109848,6 @@
         "9NKX70BBCDRN",
         "9NL3468NRPBG",
         "9NL4714VTLRS",
-        "9NL8MF491NRZ",
         "9NL9QN69HCL7",
         "9NLB6V0GNC9P",
         "9NLFZVMSQ7CC",
@@ -110252,6 +110392,7 @@
         "9N3P3TRJGWV0",
         "9N3XQQ1LHJ4X",
         "9N40901WDQJD",
+        "9N40V65R2R3R",
         "9N42CT1J5WGW",
         "9N42SSSX2MTG",
         "9N431PX143P8",
@@ -110317,6 +110458,7 @@
         "9N9X9PC8V9CP",
         "9NB6BVL3MTG4",
         "9NB993S1TWSH",
+        "9NB9DVK9HXVF",
         "9NBFGKQLMV33",
         "9NBLGGH1Z6FB",
         "9NBLGGH1Z6FQ",
@@ -110410,7 +110552,6 @@
         "9NKV34XDW014",
         "9NKX70BBCDRN",
         "9NL4714VTLRS",
-        "9NL8MF491NRZ",
         "9NLD3ZRWF8DT",
         "9NLFKBTNP2VJ",
         "9NLFZVMSQ7CC",
@@ -110941,6 +111082,7 @@
       "9N3F9256SF8K",
       "9N3XQQ1LHJ4X",
       "9N40901WDQJD",
+      "9N40V65R2R3R",
       "9N431PX143P8",
       "9N436FQM30HX",
       "9N4NKMXDZCX6",
@@ -110970,6 +111112,7 @@
       "9N9PDJ7Z8S2R",
       "9N9QJG4S82B5",
       "9NB993S1TWSH",
+      "9NB9DVK9HXVF",
       "9NBLGGH5WLR0",
       "9NBLGGH6H0RV",
       "9NBNXX6V9J43",
@@ -111001,7 +111144,6 @@
       "9NK4NC5LFCQ7",
       "9NKD0MLJ3Z3X",
       "9NKDZ44LZR2R",
-      "9NL8MF491NRZ",
       "9NL9QN69HCL7",
       "9NLB6V0GNC9P",
       "9NLHVWSFB0FC",
@@ -111682,14 +111824,14 @@
   },
   "sourceLists": [
     {
-      "count": 619,
+      "count": 620,
       "description": "Discover your next favorite game",
-      "fetchedAt": "2026-12-04T05:59:31.819Z",
+      "fetchedAt": "2026-12-05T14:25:56.334Z",
       "platform": "console",
       "platformContext": "ConsoleGen8;ConsoleGen9",
       "platformLabel": "Console",
       "siglId": "97c6c862-d28a-4907-a3d5-c401f2296a53",
-      "sourceCount": 619,
+      "sourceCount": 620,
       "status": "ok",
       "subscriptionContext": "cfq7ttc0khs0",
       "swapsApplied": [],
@@ -111699,14 +111841,14 @@
       "url": "https://catalog.gamepass.com/sigls/v3?id=97c6c862-d28a-4907-a3d5-c401f2296a53&language=en-us&market=AT&platformContext=ConsoleGen8%3BConsoleGen9&subscriptionContext=cfq7ttc0khs0"
     },
     {
-      "count": 599,
+      "count": 600,
       "description": "Discover your next favorite game",
-      "fetchedAt": "2026-12-04T05:59:31.819Z",
+      "fetchedAt": "2026-12-05T14:25:56.334Z",
       "platform": "pc",
       "platformContext": "pc",
       "platformLabel": "PC",
       "siglId": "97c6c862-d28a-4907-a3d5-c401f2296a53",
-      "sourceCount": 599,
+      "sourceCount": 600,
       "status": "ok",
       "subscriptionContext": "cfq7ttc0khs0",
       "swapsApplied": [],
@@ -111718,7 +111860,7 @@
     {
       "count": 424,
       "description": "Games included in your Game Pass Premium membership",
-      "fetchedAt": "2026-12-04T05:59:31.819Z",
+      "fetchedAt": "2026-12-05T14:25:56.334Z",
       "platform": "console",
       "platformContext": "ConsoleGen8;ConsoleGen9",
       "platformLabel": "Console",
@@ -111735,7 +111877,7 @@
     {
       "count": 402,
       "description": "Games included in your Game Pass Premium membership",
-      "fetchedAt": "2026-12-04T05:59:31.819Z",
+      "fetchedAt": "2026-12-05T14:25:56.334Z",
       "platform": "pc",
       "platformContext": "pc",
       "platformLabel": "PC",
@@ -111752,7 +111894,7 @@
     {
       "count": 97,
       "description": "Games included in your Game Pass Essential membership",
-      "fetchedAt": "2026-12-04T05:59:31.819Z",
+      "fetchedAt": "2026-12-05T14:25:56.334Z",
       "platform": "console",
       "platformContext": "ConsoleGen8;ConsoleGen9",
       "platformLabel": "Console",
@@ -111769,7 +111911,7 @@
     {
       "count": 85,
       "description": "Games included in your Game Pass Essential membership",
-      "fetchedAt": "2026-12-04T05:59:31.819Z",
+      "fetchedAt": "2026-12-05T14:25:56.334Z",
       "platform": "pc",
       "platformContext": "pc",
       "platformLabel": "PC",
