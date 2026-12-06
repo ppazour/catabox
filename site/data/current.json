@@ -20379,8 +20379,8 @@
     },
     {
       "availableInFR": true,
-      "boxArt": "https://store-images.s-microsoft.com/image/apps.31130.70702278257994163.f7265b8a-f10e-49c4-8115-73c4d800af63.641ad74a-edd4-40c9-8049-3bb73387d09a",
-      "description": "Everything you love, all in Fortnite. Drop into the action you love or discover something new with your squad. Be the last player standing in Battle Royale. Get nostalgic in Fortnite OG. Go tactical in Reload. Headline Fortnite Festival. Explore the worlds of LEGO Fortnite. There is always something new for you and your friends. Play thousands of games made by developers like deathruns, tycoons, racing, zombie survival and more! Or, build your own games with Unreal Editor for Fortnite (UEFN) or Fortnite Creative tools for everyone to play. Each game has an individual age rating so you can find what’s right for you.",
+      "boxArt": "https://store-images.s-microsoft.com/image/apps.32324.70702278257994163.557d3957-ee83-46b3-8b3d-29aed65fd4dc.11a1fa31-2b09-42b0-9a41-c1b8119a3bc5",
+      "description": "Everything you love, all in Fortnite. Drop into the action you love or discover something new with your squad. Be the last player standing in Battle Royale. Go tactical in Reload. Headline Fortnite Festival. Explore the worlds of LEGO Fortnite. There is always something new for you and your friends. Play thousands of games made by developers like deathruns, tycoons, racing, zombie survival and more! Or, build your own games with Unreal Editor for Fortnite (UEFN) or Fortnite Creative tools for everyone to play. Each game has an individual age rating so you can find what’s right for you.",
       "developer": "Epic Games Inc.",
       "familyKey": "fortnite",
       "familySchemaVersion": 1,
@@ -20393,7 +20393,7 @@
         "Strategy",
         "Tools"
       ],
-      "heroArt": "https://store-images.s-microsoft.com/image/apps.57395.70702278257994163.f7265b8a-f10e-49c4-8115-73c4d800af63.b6b3f8f6-1df4-45e8-9cb6-7e738d850a63",
+      "heroArt": "https://store-images.s-microsoft.com/image/apps.1768.70702278257994163.557d3957-ee83-46b3-8b3d-29aed65fd4dc.c5a144b8-7286-470a-b936-0b14601e85b6",
       "id": "family-3e8f7b89b26af8fc36330efe4476dee9018161309b0c4176aa8ad838874194ca",
       "leavingSoon": false,
       "leavingSoonPlatforms": [],
@@ -20415,16 +20415,15 @@
         "Online co-op (2-4)",
         "Online multiplayer (2-100)"
       ],
-      "poster": "https://store-images.s-microsoft.com/image/apps.52548.70702278257994163.f7265b8a-f10e-49c4-8115-73c4d800af63.a0e057ff-c216-4206-a6b9-65bfc7d54fb0",
+      "poster": "https://store-images.s-microsoft.com/image/apps.35107.70702278257994163.557d3957-ee83-46b3-8b3d-29aed65fd4dc.6dde1b42-173d-4ac7-a7bd-79fbddd312ae",
       "primaryVariantId": "BT5P2X999VH2",
       "publisher": "Epic Games Inc.",
       "ratingId": "PEGI:!",
       "ratingSystem": "PEGI",
       "releaseDate": "2017-07-25",
       "screenshots": [
+        "https://store-images.s-microsoft.com/image/apps.23949.70702278257994163.557d3957-ee83-46b3-8b3d-29aed65fd4dc.e20394fa-7d9c-4980-83f6-71424c640159?w=640&h=360&q=80&format=jpg",
         "https://store-images.s-microsoft.com/image/apps.24362.70702278257994163.4640adbe-55df-4e2b-914c-51869198d796.598faa6f-7816-4efd-8e13-9d7c3b227054?w=640&h=360&q=80&format=jpg",
-        "https://store-images.s-microsoft.com/image/apps.2743.70702278257994163.f7265b8a-f10e-49c4-8115-73c4d800af63.df1e6419-5c56-45d9-8608-4e8e3c63b143?w=640&h=360&q=80&format=jpg",
-        "https://store-images.s-microsoft.com/image/apps.64559.70702278257994163.6ab6a41a-6171-4f9c-8286-5fb819aa68f0.7bb605f7-66f4-40eb-b7fd-c967219d0edd?w=640&h=360&q=80&format=jpg",
         "https://store-images.s-microsoft.com/image/apps.34340.70702278257994163.9020fde9-23f7-404c-9b79-758e4925f789.0c0292e4-9c8b-458e-9e25-a18f85240901?w=640&h=360&q=80&format=jpg",
         "https://store-images.s-microsoft.com/image/apps.52694.70702278257994163.69677d4c-f0b7-4b9d-9b9a-a607bc348656.bea494a3-7936-4394-afb9-657c7a357b4a?w=640&h=360&q=80&format=jpg",
         "https://store-images.s-microsoft.com/image/apps.60584.70702278257994163.c945029a-4946-44ef-b5c7-b072f07eb636.30903f94-131c-4a06-b912-93a3f847a74e?w=640&h=360&q=80&format=jpg",
@@ -20432,7 +20431,7 @@
         "https://store-images.s-microsoft.com/image/apps.45321.70702278257994163.82153f73-d018-4d23-bb4f-14433178e3a6.4199f993-ace7-4a87-8ca0-a18d07e6d9cc?w=640&h=360&q=80&format=jpg"
       ],
       "segment": "ultimateOnly",
-      "shortDescription": "Everything you love, all in Fortnite. Drop into the action you love or discover something new with your squad. Be the last player standing in Battle Royale. Get nostalgic in Fortnite OG. Go tactical in Reload. Headline Fortnite Festival. Explore the worlds of LEGO Fortnite. There is always something new for you and your friends. Play thousands of games made by developers like deathruns, tycoons, racing, zombie survival and more! Or, build your own games with Unreal Editor for Fortnite (UEFN) or Fortnite Creative tools for everyone to play. Each game has an individual age rating so you can find what’s right for you.",
+      "shortDescription": "Everything you love, all in Fortnite. Drop into the action you love or discover something new with your squad. Be the last player standing in Battle Royale. Go tactical in Reload. Headline Fortnite Festival. Explore the worlds of LEGO Fortnite. There is always something new for you and your friends. Play thousands of games made by developers like deathruns, tycoons, racing, zombie survival and more! Or, build your own games with Unreal Editor for Fortnite (UEFN) or Fortnite Creative tools for everyone to play. Each game has an individual age rating so you can find what’s right for you.",
       "sortTitle": "fortnite",
       "supportsCoop": true,
       "supportsLocalCoop": false,
@@ -73325,8 +73324,8 @@
     },
     {
       "availableInFR": true,
-      "boxArt": "https://store-images.s-microsoft.com/image/apps.31130.70702278257994163.f7265b8a-f10e-49c4-8115-73c4d800af63.641ad74a-edd4-40c9-8049-3bb73387d09a",
-      "description": "Everything you love, all in Fortnite. Drop into the action you love or discover something new with your squad. Be the last player standing in Battle Royale. Get nostalgic in Fortnite OG. Go tactical in Reload. Headline Fortnite Festival. Explore the worlds of LEGO Fortnite. There is always something new for you and your friends. Play thousands of games made by developers like deathruns, tycoons, racing, zombie survival and more! Or, build your own games with Unreal Editor for Fortnite (UEFN) or Fortnite Creative tools for everyone to play. Each game has an individual age rating so you can find what’s right for you.",
+      "boxArt": "https://store-images.s-microsoft.com/image/apps.32324.70702278257994163.557d3957-ee83-46b3-8b3d-29aed65fd4dc.11a1fa31-2b09-42b0-9a41-c1b8119a3bc5",
+      "description": "Everything you love, all in Fortnite. Drop into the action you love or discover something new with your squad. Be the last player standing in Battle Royale. Go tactical in Reload. Headline Fortnite Festival. Explore the worlds of LEGO Fortnite. There is always something new for you and your friends. Play thousands of games made by developers like deathruns, tycoons, racing, zombie survival and more! Or, build your own games with Unreal Editor for Fortnite (UEFN) or Fortnite Creative tools for everyone to play. Each game has an individual age rating so you can find what’s right for you.",
       "developer": "Epic Games Inc.",
       "genres": [
         "Action & adventure",
@@ -73337,7 +73336,7 @@
         "Strategy",
         "Tools"
       ],
-      "heroArt": "https://store-images.s-microsoft.com/image/apps.57395.70702278257994163.f7265b8a-f10e-49c4-8115-73c4d800af63.b6b3f8f6-1df4-45e8-9cb6-7e738d850a63",
+      "heroArt": "https://store-images.s-microsoft.com/image/apps.1768.70702278257994163.557d3957-ee83-46b3-8b3d-29aed65fd4dc.c5a144b8-7286-470a-b936-0b14601e85b6",
       "id": "BT5P2X999VH2",
       "leavingSoon": false,
       "leavingSoonPlatforms": [],
@@ -73359,15 +73358,14 @@
         "Online co-op (2-4)",
         "Online multiplayer (2-100)"
       ],
-      "poster": "https://store-images.s-microsoft.com/image/apps.52548.70702278257994163.f7265b8a-f10e-49c4-8115-73c4d800af63.a0e057ff-c216-4206-a6b9-65bfc7d54fb0",
+      "poster": "https://store-images.s-microsoft.com/image/apps.35107.70702278257994163.557d3957-ee83-46b3-8b3d-29aed65fd4dc.6dde1b42-173d-4ac7-a7bd-79fbddd312ae",
       "publisher": "Epic Games Inc.",
       "ratingId": "PEGI:!",
       "ratingSystem": "PEGI",
       "releaseDate": "2017-07-25",
       "screenshots": [
+        "https://store-images.s-microsoft.com/image/apps.23949.70702278257994163.557d3957-ee83-46b3-8b3d-29aed65fd4dc.e20394fa-7d9c-4980-83f6-71424c640159?w=640&h=360&q=80&format=jpg",
         "https://store-images.s-microsoft.com/image/apps.24362.70702278257994163.4640adbe-55df-4e2b-914c-51869198d796.598faa6f-7816-4efd-8e13-9d7c3b227054?w=640&h=360&q=80&format=jpg",
-        "https://store-images.s-microsoft.com/image/apps.2743.70702278257994163.f7265b8a-f10e-49c4-8115-73c4d800af63.df1e6419-5c56-45d9-8608-4e8e3c63b143?w=640&h=360&q=80&format=jpg",
-        "https://store-images.s-microsoft.com/image/apps.64559.70702278257994163.6ab6a41a-6171-4f9c-8286-5fb819aa68f0.7bb605f7-66f4-40eb-b7fd-c967219d0edd?w=640&h=360&q=80&format=jpg",
         "https://store-images.s-microsoft.com/image/apps.34340.70702278257994163.9020fde9-23f7-404c-9b79-758e4925f789.0c0292e4-9c8b-458e-9e25-a18f85240901?w=640&h=360&q=80&format=jpg",
         "https://store-images.s-microsoft.com/image/apps.52694.70702278257994163.69677d4c-f0b7-4b9d-9b9a-a607bc348656.bea494a3-7936-4394-afb9-657c7a357b4a?w=640&h=360&q=80&format=jpg",
         "https://store-images.s-microsoft.com/image/apps.60584.70702278257994163.c945029a-4946-44ef-b5c7-b072f07eb636.30903f94-131c-4a06-b912-93a3f847a74e?w=640&h=360&q=80&format=jpg",
@@ -73375,7 +73373,7 @@
         "https://store-images.s-microsoft.com/image/apps.45321.70702278257994163.82153f73-d018-4d23-bb4f-14433178e3a6.4199f993-ace7-4a87-8ca0-a18d07e6d9cc?w=640&h=360&q=80&format=jpg"
       ],
       "segment": "ultimateOnly",
-      "shortDescription": "Everything you love, all in Fortnite. Drop into the action you love or discover something new with your squad. Be the last player standing in Battle Royale. Get nostalgic in Fortnite OG. Go tactical in Reload. Headline Fortnite Festival. Explore the worlds of LEGO Fortnite. There is always something new for you and your friends. Play thousands of games made by developers like deathruns, tycoons, racing, zombie survival and more! Or, build your own games with Unreal Editor for Fortnite (UEFN) or Fortnite Creative tools for everyone to play. Each game has an individual age rating so you can find what’s right for you.",
+      "shortDescription": "Everything you love, all in Fortnite. Drop into the action you love or discover something new with your squad. Be the last player standing in Battle Royale. Go tactical in Reload. Headline Fortnite Festival. Explore the worlds of LEGO Fortnite. There is always something new for you and your friends. Play thousands of games made by developers like deathruns, tycoons, racing, zombie survival and more! Or, build your own games with Unreal Editor for Fortnite (UEFN) or Fortnite Creative tools for everyone to play. Each game has an individual age rating so you can find what’s right for you.",
       "sortTitle": "fortnite",
       "supportsCoop": true,
       "supportsLocalCoop": false,
@@ -106057,7 +106055,7 @@
       "url": "https://www.xbox.com/en-us/games/store/zumas-revenge/BR9MPWXFBCRC"
     }
   ],
-  "generatedAt": "2026-12-05T14:25:56.334Z",
+  "generatedAt": "2026-12-06T14:28:07.932Z",
   "labels": {
     "diffs": {
       "essentialNotPremium": "Essential not Premium",
@@ -106122,7 +106120,7 @@
     {
       "count": 6,
       "description": "Don't want the fun to end? Save on these games now.",
-      "fetchedAt": "2026-12-05T14:25:56.334Z",
+      "fetchedAt": "2026-12-06T14:28:07.932Z",
       "kind": "leavingSoon",
       "platform": "console",
       "platformLabel": "Console",
@@ -106136,7 +106134,7 @@
     {
       "count": 6,
       "description": "Don't want the fun to end? Save on these games now.",
-      "fetchedAt": "2026-12-05T14:25:56.334Z",
+      "fetchedAt": "2026-12-06T14:28:07.932Z",
       "kind": "leavingSoon",
       "platform": "pc",
       "platformLabel": "PC",
@@ -111826,7 +111824,7 @@
     {
       "count": 620,
       "description": "Discover your next favorite game",
-      "fetchedAt": "2026-12-05T14:25:56.334Z",
+      "fetchedAt": "2026-12-06T14:28:07.932Z",
       "platform": "console",
       "platformContext": "ConsoleGen8;ConsoleGen9",
       "platformLabel": "Console",
@@ -111843,7 +111841,7 @@
     {
       "count": 600,
       "description": "Discover your next favorite game",
-      "fetchedAt": "2026-12-05T14:25:56.334Z",
+      "fetchedAt": "2026-12-06T14:28:07.932Z",
       "platform": "pc",
       "platformContext": "pc",
       "platformLabel": "PC",
@@ -111860,7 +111858,7 @@
     {
       "count": 424,
       "description": "Games included in your Game Pass Premium membership",
-      "fetchedAt": "2026-12-05T14:25:56.334Z",
+      "fetchedAt": "2026-12-06T14:28:07.932Z",
       "platform": "console",
       "platformContext": "ConsoleGen8;ConsoleGen9",
       "platformLabel": "Console",
@@ -111877,7 +111875,7 @@
     {
       "count": 402,
       "description": "Games included in your Game Pass Premium membership",
-      "fetchedAt": "2026-12-05T14:25:56.334Z",
+      "fetchedAt": "2026-12-06T14:28:07.932Z",
       "platform": "pc",
       "platformContext": "pc",
       "platformLabel": "PC",
@@ -111894,7 +111892,7 @@
     {
       "count": 97,
       "description": "Games included in your Game Pass Essential membership",
-      "fetchedAt": "2026-12-05T14:25:56.334Z",
+      "fetchedAt": "2026-12-06T14:28:07.932Z",
       "platform": "console",
       "platformContext": "ConsoleGen8;ConsoleGen9",
       "platformLabel": "Console",
@@ -111911,7 +111909,7 @@
     {
       "count": 85,
       "description": "Games included in your Game Pass Essential membership",
-      "fetchedAt": "2026-12-05T14:25:56.334Z",
+      "fetchedAt": "2026-12-06T14:28:07.932Z",
       "platform": "pc",
       "platformContext": "pc",
       "platformLabel": "PC",
