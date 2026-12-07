@@ -43681,7 +43681,7 @@
       "memberships": [
         "ultimate"
       ],
-      "pegiRating": "PEGI 3",
+      "pegiRating": "PEGI 7",
       "platformByTier": {
         "ultimate": [
           "console",
@@ -43698,7 +43698,7 @@
       "poster": "https://store-images.s-microsoft.com/image/apps.55068.14390224744653316.b8cfc87d-5763-4e3b-9506-f6dc3b4f7735.9e7b7cab-1918-46f7-a5a7-258279566820",
       "primaryVariantId": "9NRBW3FJSJWT",
       "publisher": "CRITICAL REFLEX",
-      "ratingId": "PEGI:3",
+      "ratingId": "PEGI:7",
       "ratingSystem": "PEGI",
       "releaseDate": null,
       "screenshots": [
@@ -48167,7 +48167,7 @@
       "memberships": [
         "ultimate"
       ],
-      "pegiRating": "PEGI 7",
+      "pegiRating": "PEGI 12",
       "platformByTier": {
         "ultimate": [
           "console",
@@ -48184,7 +48184,7 @@
       "poster": "https://store-images.s-microsoft.com/image/apps.63012.13865289401901694.ec4fd4fe-95aa-4110-a6b3-96d9a78df1a3.0a17bc32-56e3-46a1-8aae-d4edfc5689e8",
       "primaryVariantId": "9MZZWGTF7V65",
       "publisher": "Auroch Digital",
-      "ratingId": "PEGI:7",
+      "ratingId": "PEGI:12",
       "ratingSystem": "PEGI",
       "releaseDate": "2026-11-10",
       "screenshots": [
@@ -50094,7 +50094,7 @@
     },
     {
       "availableInFR": true,
-      "boxArt": "https://store-images.s-microsoft.com/image/apps.27935.65694988112101034.0e2e9b4c-f10e-4538-ab3d-5efb48eaa044.fdf697a9-4652-4ecc-8c55-1c481abbaa02",
+      "boxArt": "https://store-images.s-microsoft.com/image/apps.64469.65694988112101034.07455ef8-e87d-42ed-a285-fd70801aa3db.9bb96dbb-246c-4f8e-aefa-abc06734ba09",
       "description": "Experience epic naval action in World of Warships: Legends, a global multiplayer free-to-play online game in which you can master the seas on the decks of history's greatest warships! Recruit Legendary Commanders, upgrade your vessels, and stake your claim to naval domination alongside and against players from around the world.",
       "developer": "Wargaming Group Limited",
       "familyKey": "world of warships legends",
@@ -50105,7 +50105,7 @@
         "Simulation",
         "Strategy"
       ],
-      "heroArt": "https://store-images.s-microsoft.com/image/apps.20840.65694988112101034.0e2e9b4c-f10e-4538-ab3d-5efb48eaa044.c9aad403-0d6e-4bd1-830e-b8c5141d55d5",
+      "heroArt": "https://store-images.s-microsoft.com/image/apps.8200.65694988112101034.07455ef8-e87d-42ed-a285-fd70801aa3db.13a768fd-4bd5-4f8c-9016-4315fc546c6e",
       "id": "family-c7384f114c9a5d3c140d0de953a1d1684c43df1859e1b828dfcbbaee734f4674",
       "leavingSoon": false,
       "leavingSoonPlatforms": [],
@@ -50137,21 +50137,21 @@
         "Online co-op (2-9)",
         "Online multiplayer (2-18)"
       ],
-      "poster": "https://store-images.s-microsoft.com/image/apps.58624.65694988112101034.0e2e9b4c-f10e-4538-ab3d-5efb48eaa044.ebfac970-41f8-4252-a1ae-17d5e1993994",
+      "poster": "https://store-images.s-microsoft.com/image/apps.41247.65694988112101034.07455ef8-e87d-42ed-a285-fd70801aa3db.2ae53890-4caa-4e11-865b-b317ed40f6d4",
       "primaryVariantId": "C1ZT6N30L1WH",
       "publisher": "Wargaming.net",
       "ratingId": "PEGI:16",
       "ratingSystem": "PEGI",
       "releaseDate": "2019-08-12",
       "screenshots": [
-        "https://store-images.s-microsoft.com/image/apps.26096.65694988112101034.0e2e9b4c-f10e-4538-ab3d-5efb48eaa044.f996fbf9-7462-4218-ac8e-5e6a36c04fdb?w=640&h=360&q=80&format=jpg",
-        "https://store-images.s-microsoft.com/image/apps.16493.65694988112101034.0e2e9b4c-f10e-4538-ab3d-5efb48eaa044.6d4b251c-6130-46a0-b04b-4ecb22261cce?w=640&h=360&q=80&format=jpg",
-        "https://store-images.s-microsoft.com/image/apps.56371.65694988112101034.0e2e9b4c-f10e-4538-ab3d-5efb48eaa044.d39a6254-b413-418e-8bde-a04b128ef611?w=640&h=360&q=80&format=jpg",
-        "https://store-images.s-microsoft.com/image/apps.2448.65694988112101034.0e2e9b4c-f10e-4538-ab3d-5efb48eaa044.7f270b26-2f68-4ca7-9957-9380737885b2?w=640&h=360&q=80&format=jpg",
-        "https://store-images.s-microsoft.com/image/apps.26747.65694988112101034.0e2e9b4c-f10e-4538-ab3d-5efb48eaa044.0c44c617-46eb-4dcc-8976-a51553eecfb7?w=640&h=360&q=80&format=jpg",
-        "https://store-images.s-microsoft.com/image/apps.43884.65694988112101034.e62c77cb-1d5a-4b42-8b7b-cab0bb2dd68f.85ce8e78-6499-496b-9934-def9353e2938?w=640&h=360&q=80&format=jpg",
-        "https://store-images.s-microsoft.com/image/apps.38023.65694988112101034.e62c77cb-1d5a-4b42-8b7b-cab0bb2dd68f.ae6aa5bb-42ed-456f-9472-cd6d89b5ff49?w=640&h=360&q=80&format=jpg",
-        "https://store-images.s-microsoft.com/image/apps.56699.65694988112101034.e62c77cb-1d5a-4b42-8b7b-cab0bb2dd68f.c203889a-378f-4259-96c2-99db8752c14c?w=640&h=360&q=80&format=jpg"
+        "https://store-images.s-microsoft.com/image/apps.524.65694988112101034.07455ef8-e87d-42ed-a285-fd70801aa3db.5461fd15-d65d-4777-9495-ee56feb5d55b?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.1308.65694988112101034.07455ef8-e87d-42ed-a285-fd70801aa3db.8a90dfb9-e387-4a45-9678-2ca161a80dae?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.52878.65694988112101034.07455ef8-e87d-42ed-a285-fd70801aa3db.104d6818-c363-4e8c-8ea9-48fc906e680d?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.12214.65694988112101034.07455ef8-e87d-42ed-a285-fd70801aa3db.8488c8e0-99ac-4259-ad26-af901608f402?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.15117.65694988112101034.07455ef8-e87d-42ed-a285-fd70801aa3db.308303dd-a2d7-466f-937c-4419ebb1eaa7?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.48711.65694988112101034.07455ef8-e87d-42ed-a285-fd70801aa3db.0409d5c3-1528-4504-97df-e88192e28896?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.43822.65694988112101034.07455ef8-e87d-42ed-a285-fd70801aa3db.182519f4-3c01-4381-bec5-62f4dce5ce50?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.16504.65694988112101034.07455ef8-e87d-42ed-a285-fd70801aa3db.292e413e-d221-4f15-90b3-337d117f066e?w=640&h=360&q=80&format=jpg"
       ],
       "segment": "allTiers",
       "shortDescription": "Experience epic naval action in World of Warships: Legends, a global multiplayer free-to-play online game in which you can master the seas on the decks of history's greatest warships! Recruit Legendary Commanders, upgrade your vessels, and stake your claim to naval domination alongside and against players from around the world.",
@@ -98124,7 +98124,7 @@
       "memberships": [
         "ultimate"
       ],
-      "pegiRating": "PEGI 3",
+      "pegiRating": "PEGI 7",
       "platformByTier": {
         "ultimate": [
           "console",
@@ -98140,7 +98140,7 @@
       ],
       "poster": "https://store-images.s-microsoft.com/image/apps.55068.14390224744653316.b8cfc87d-5763-4e3b-9506-f6dc3b4f7735.9e7b7cab-1918-46f7-a5a7-258279566820",
       "publisher": "CRITICAL REFLEX",
-      "ratingId": "PEGI:3",
+      "ratingId": "PEGI:7",
       "ratingSystem": "PEGI",
       "releaseDate": "9998-12-30",
       "screenshots": [
@@ -103009,7 +103009,7 @@
       "memberships": [
         "ultimate"
       ],
-      "pegiRating": "PEGI 7",
+      "pegiRating": "PEGI 12",
       "platformByTier": {
         "ultimate": [
           "console",
@@ -103025,7 +103025,7 @@
       ],
       "poster": "https://store-images.s-microsoft.com/image/apps.63012.13865289401901694.ec4fd4fe-95aa-4110-a6b3-96d9a78df1a3.0a17bc32-56e3-46a1-8aae-d4edfc5689e8",
       "publisher": "Auroch Digital",
-      "ratingId": "PEGI:7",
+      "ratingId": "PEGI:12",
       "ratingSystem": "PEGI",
       "releaseDate": "2026-11-10",
       "screenshots": [
@@ -105260,7 +105260,7 @@
     },
     {
       "availableInFR": true,
-      "boxArt": "https://store-images.s-microsoft.com/image/apps.27935.65694988112101034.0e2e9b4c-f10e-4538-ab3d-5efb48eaa044.fdf697a9-4652-4ecc-8c55-1c481abbaa02",
+      "boxArt": "https://store-images.s-microsoft.com/image/apps.64469.65694988112101034.07455ef8-e87d-42ed-a285-fd70801aa3db.9bb96dbb-246c-4f8e-aefa-abc06734ba09",
       "description": "Experience epic naval action in World of Warships: Legends, a global multiplayer free-to-play online game in which you can master the seas on the decks of history's greatest warships! Recruit Legendary Commanders, upgrade your vessels, and stake your claim to naval domination alongside and against players from around the world.",
       "developer": "Wargaming Group Limited",
       "genres": [
@@ -105269,7 +105269,7 @@
         "Simulation",
         "Strategy"
       ],
-      "heroArt": "https://store-images.s-microsoft.com/image/apps.20840.65694988112101034.0e2e9b4c-f10e-4538-ab3d-5efb48eaa044.c9aad403-0d6e-4bd1-830e-b8c5141d55d5",
+      "heroArt": "https://store-images.s-microsoft.com/image/apps.8200.65694988112101034.07455ef8-e87d-42ed-a285-fd70801aa3db.13a768fd-4bd5-4f8c-9016-4315fc546c6e",
       "id": "C1ZT6N30L1WH",
       "leavingSoon": false,
       "leavingSoonPlatforms": [],
@@ -105301,20 +105301,20 @@
         "Online co-op (2-9)",
         "Online multiplayer (2-18)"
       ],
-      "poster": "https://store-images.s-microsoft.com/image/apps.58624.65694988112101034.0e2e9b4c-f10e-4538-ab3d-5efb48eaa044.ebfac970-41f8-4252-a1ae-17d5e1993994",
+      "poster": "https://store-images.s-microsoft.com/image/apps.41247.65694988112101034.07455ef8-e87d-42ed-a285-fd70801aa3db.2ae53890-4caa-4e11-865b-b317ed40f6d4",
       "publisher": "Wargaming.net",
       "ratingId": "PEGI:16",
       "ratingSystem": "PEGI",
       "releaseDate": "2019-08-12",
       "screenshots": [
-        "https://store-images.s-microsoft.com/image/apps.26096.65694988112101034.0e2e9b4c-f10e-4538-ab3d-5efb48eaa044.f996fbf9-7462-4218-ac8e-5e6a36c04fdb?w=640&h=360&q=80&format=jpg",
-        "https://store-images.s-microsoft.com/image/apps.16493.65694988112101034.0e2e9b4c-f10e-4538-ab3d-5efb48eaa044.6d4b251c-6130-46a0-b04b-4ecb22261cce?w=640&h=360&q=80&format=jpg",
-        "https://store-images.s-microsoft.com/image/apps.56371.65694988112101034.0e2e9b4c-f10e-4538-ab3d-5efb48eaa044.d39a6254-b413-418e-8bde-a04b128ef611?w=640&h=360&q=80&format=jpg",
-        "https://store-images.s-microsoft.com/image/apps.2448.65694988112101034.0e2e9b4c-f10e-4538-ab3d-5efb48eaa044.7f270b26-2f68-4ca7-9957-9380737885b2?w=640&h=360&q=80&format=jpg",
-        "https://store-images.s-microsoft.com/image/apps.26747.65694988112101034.0e2e9b4c-f10e-4538-ab3d-5efb48eaa044.0c44c617-46eb-4dcc-8976-a51553eecfb7?w=640&h=360&q=80&format=jpg",
-        "https://store-images.s-microsoft.com/image/apps.43884.65694988112101034.e62c77cb-1d5a-4b42-8b7b-cab0bb2dd68f.85ce8e78-6499-496b-9934-def9353e2938?w=640&h=360&q=80&format=jpg",
-        "https://store-images.s-microsoft.com/image/apps.38023.65694988112101034.e62c77cb-1d5a-4b42-8b7b-cab0bb2dd68f.ae6aa5bb-42ed-456f-9472-cd6d89b5ff49?w=640&h=360&q=80&format=jpg",
-        "https://store-images.s-microsoft.com/image/apps.56699.65694988112101034.e62c77cb-1d5a-4b42-8b7b-cab0bb2dd68f.c203889a-378f-4259-96c2-99db8752c14c?w=640&h=360&q=80&format=jpg"
+        "https://store-images.s-microsoft.com/image/apps.524.65694988112101034.07455ef8-e87d-42ed-a285-fd70801aa3db.5461fd15-d65d-4777-9495-ee56feb5d55b?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.1308.65694988112101034.07455ef8-e87d-42ed-a285-fd70801aa3db.8a90dfb9-e387-4a45-9678-2ca161a80dae?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.52878.65694988112101034.07455ef8-e87d-42ed-a285-fd70801aa3db.104d6818-c363-4e8c-8ea9-48fc906e680d?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.12214.65694988112101034.07455ef8-e87d-42ed-a285-fd70801aa3db.8488c8e0-99ac-4259-ad26-af901608f402?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.15117.65694988112101034.07455ef8-e87d-42ed-a285-fd70801aa3db.308303dd-a2d7-466f-937c-4419ebb1eaa7?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.48711.65694988112101034.07455ef8-e87d-42ed-a285-fd70801aa3db.0409d5c3-1528-4504-97df-e88192e28896?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.43822.65694988112101034.07455ef8-e87d-42ed-a285-fd70801aa3db.182519f4-3c01-4381-bec5-62f4dce5ce50?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.16504.65694988112101034.07455ef8-e87d-42ed-a285-fd70801aa3db.292e413e-d221-4f15-90b3-337d117f066e?w=640&h=360&q=80&format=jpg"
       ],
       "segment": "allTiers",
       "shortDescription": "Experience epic naval action in World of Warships: Legends, a global multiplayer free-to-play online game in which you can master the seas on the decks of history's greatest warships! Recruit Legendary Commanders, upgrade your vessels, and stake your claim to naval domination alongside and against players from around the world.",
@@ -106055,7 +106055,7 @@
       "url": "https://www.xbox.com/en-us/games/store/zumas-revenge/BR9MPWXFBCRC"
     }
   ],
-  "generatedAt": "2026-12-06T14:28:07.932Z",
+  "generatedAt": "2026-12-07T17:05:54.322Z",
   "labels": {
     "diffs": {
       "essentialNotPremium": "Essential not Premium",
@@ -106120,7 +106120,7 @@
     {
       "count": 6,
       "description": "Don't want the fun to end? Save on these games now.",
-      "fetchedAt": "2026-12-06T14:28:07.932Z",
+      "fetchedAt": "2026-12-07T17:05:54.322Z",
       "kind": "leavingSoon",
       "platform": "console",
       "platformLabel": "Console",
@@ -106134,7 +106134,7 @@
     {
       "count": 6,
       "description": "Don't want the fun to end? Save on these games now.",
-      "fetchedAt": "2026-12-06T14:28:07.932Z",
+      "fetchedAt": "2026-12-07T17:05:54.322Z",
       "kind": "leavingSoon",
       "platform": "pc",
       "platformLabel": "PC",
@@ -111824,7 +111824,7 @@
     {
       "count": 620,
       "description": "Discover your next favorite game",
-      "fetchedAt": "2026-12-06T14:28:07.932Z",
+      "fetchedAt": "2026-12-07T17:05:54.322Z",
       "platform": "console",
       "platformContext": "ConsoleGen8;ConsoleGen9",
       "platformLabel": "Console",
@@ -111841,7 +111841,7 @@
     {
       "count": 600,
       "description": "Discover your next favorite game",
-      "fetchedAt": "2026-12-06T14:28:07.932Z",
+      "fetchedAt": "2026-12-07T17:05:54.322Z",
       "platform": "pc",
       "platformContext": "pc",
       "platformLabel": "PC",
@@ -111858,7 +111858,7 @@
     {
       "count": 424,
       "description": "Games included in your Game Pass Premium membership",
-      "fetchedAt": "2026-12-06T14:28:07.932Z",
+      "fetchedAt": "2026-12-07T17:05:54.322Z",
       "platform": "console",
       "platformContext": "ConsoleGen8;ConsoleGen9",
       "platformLabel": "Console",
@@ -111875,7 +111875,7 @@
     {
       "count": 402,
       "description": "Games included in your Game Pass Premium membership",
-      "fetchedAt": "2026-12-06T14:28:07.932Z",
+      "fetchedAt": "2026-12-07T17:05:54.322Z",
       "platform": "pc",
       "platformContext": "pc",
       "platformLabel": "PC",
@@ -111892,7 +111892,7 @@
     {
       "count": 97,
       "description": "Games included in your Game Pass Essential membership",
-      "fetchedAt": "2026-12-06T14:28:07.932Z",
+      "fetchedAt": "2026-12-07T17:05:54.322Z",
       "platform": "console",
       "platformContext": "ConsoleGen8;ConsoleGen9",
       "platformLabel": "Console",
@@ -111909,7 +111909,7 @@
     {
       "count": 85,
       "description": "Games included in your Game Pass Essential membership",
-      "fetchedAt": "2026-12-06T14:28:07.932Z",
+      "fetchedAt": "2026-12-07T17:05:54.322Z",
       "platform": "pc",
       "platformContext": "pc",
       "platformLabel": "PC",
