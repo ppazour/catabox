@@ -4546,7 +4546,7 @@
       "publisher": "Ubisoft",
       "ratingId": "PEGI:18",
       "ratingSystem": "PEGI",
-      "releaseDate": "2020-11-10",
+      "releaseDate": "2020-11-09",
       "screenshots": [
         "https://store-images.s-microsoft.com/image/apps.22101.14585440003614248.da5c1c25-09b1-4c72-ae23-bf564e0dc62c.b7bf41f8-6f8b-42ce-b520-f65692bf73af?w=640&h=360&q=80&format=jpg",
         "https://store-images.s-microsoft.com/image/apps.61302.14585440003614248.da5c1c25-09b1-4c72-ae23-bf564e0dc62c.99172e73-6e6e-4464-bf5c-c90595618a56?w=640&h=360&q=80&format=jpg",
@@ -4934,7 +4934,7 @@
       "publisher": "System Era Softworks",
       "ratingId": "PEGI:7",
       "ratingSystem": "PEGI",
-      "releaseDate": "2019-02-06",
+      "releaseDate": "2019-02-05",
       "screenshots": [
         "https://store-images.s-microsoft.com/image/apps.32001.13510798887933723.57e43f19-4066-429e-b1a2-caea56e427b4.1d17069b-6323-4108-aa47-5ab87e317efd?w=640&h=360&q=80&format=jpg",
         "https://store-images.s-microsoft.com/image/apps.55990.13510798887933723.57e43f19-4066-429e-b1a2-caea56e427b4.5a8330ce-03ec-4b9c-ba88-831cc3b60adb?w=640&h=360&q=80&format=jpg",
@@ -33834,7 +33834,7 @@
     },
     {
       "availableInFR": true,
-      "boxArt": "https://store-images.s-microsoft.com/image/apps.41552.13759164993259851.afe3e81c-3f73-456d-8531-4dcf681989bc.60a6f66c-3895-483e-920e-be3954914ad2",
+      "boxArt": "https://store-images.s-microsoft.com/image/apps.42954.13759164993259851.ca32dbce-4ad8-44c6-8fed-a1ac2755954f.67eb79c7-4629-441a-b096-84d0b745c53f",
       "description": "Red Barrels invites you to experience mind-numbing terror, this time with friends. Whether you go through the trials alone or in teams, if you survive long enough and complete the therapy, Murkoff will happily let you leave… but will you be the same?",
       "developer": "Red Barrels",
       "familyKey": "the outlast trials",
@@ -33843,7 +33843,7 @@
         "Action & adventure",
         "Other"
       ],
-      "heroArt": "https://store-images.s-microsoft.com/image/apps.34155.13759164993259851.afe3e81c-3f73-456d-8531-4dcf681989bc.12cd3da4-8928-4173-ac7d-38b01160ac41",
+      "heroArt": "https://store-images.s-microsoft.com/image/apps.21981.13759164993259851.ca32dbce-4ad8-44c6-8fed-a1ac2755954f.d4f5cf82-4bfd-4d7d-bbef-f32871e5989e",
       "id": "family-247b54bff6fbb7d6d42980facafe38bdcb117bfdc7f34ac7f9bcf1b1977366e3",
       "leavingSoon": false,
       "leavingSoonPlatforms": [],
@@ -33869,7 +33869,7 @@
       "playerModes": [
         "Online co-op (2-4)"
       ],
-      "poster": "https://store-images.s-microsoft.com/image/apps.39196.13759164993259851.afe3e81c-3f73-456d-8531-4dcf681989bc.32da26ec-0ccb-4a9d-a041-1eb79584da9c",
+      "poster": "https://store-images.s-microsoft.com/image/apps.24567.13759164993259851.ca32dbce-4ad8-44c6-8fed-a1ac2755954f.ca5d4fb6-39a6-4bc2-ac8a-1bf5404cda29",
       "primaryVariantId": "9NR13RF1V2WV",
       "publisher": "Red Barrels - Montreal",
       "ratingId": "PEGI:18",
@@ -39308,7 +39308,10 @@
         "pc"
       ],
       "playerModes": [
+        "Local co-op (2-4)",
+        "Local multiplayer",
         "Online co-op (2-4)",
+        "Online multiplayer",
         "Single player"
       ],
       "poster": "https://store-images.s-microsoft.com/image/apps.43618.13849049999937427.08ca38e2-492d-4664-a38e-ec1c2c596034.11ee6717-4886-41d7-b9b5-93bd1669fa11",
@@ -39328,11 +39331,11 @@
       "shortDescription": "",
       "sortTitle": "rv there yet?",
       "supportsCoop": true,
-      "supportsLocalCoop": false,
-      "supportsLocalMultiplayer": false,
-      "supportsMultiplayer": false,
+      "supportsLocalCoop": true,
+      "supportsLocalMultiplayer": true,
+      "supportsMultiplayer": true,
       "supportsOnlineCoop": true,
-      "supportsOnlineMultiplayer": false,
+      "supportsOnlineMultiplayer": true,
       "supportsSinglePlayer": true,
       "title": "RV There Yet?",
       "url": "https://www.xbox.com/en-us/games/store/rv-there-yet/9MW79BJVF3QX",
@@ -56331,7 +56334,7 @@
       "publisher": "Ubisoft",
       "ratingId": "PEGI:18",
       "ratingSystem": "PEGI",
-      "releaseDate": "2020-11-10",
+      "releaseDate": "2020-11-09",
       "screenshots": [
         "https://store-images.s-microsoft.com/image/apps.22101.14585440003614248.da5c1c25-09b1-4c72-ae23-bf564e0dc62c.b7bf41f8-6f8b-42ce-b520-f65692bf73af?w=640&h=360&q=80&format=jpg",
         "https://store-images.s-microsoft.com/image/apps.61302.14585440003614248.da5c1c25-09b1-4c72-ae23-bf564e0dc62c.99172e73-6e6e-4464-bf5c-c90595618a56?w=640&h=360&q=80&format=jpg",
@@ -56989,7 +56992,7 @@
       "publisher": "System Era Softworks",
       "ratingId": "PEGI:7",
       "ratingSystem": "PEGI",
-      "releaseDate": "2019-02-06",
+      "releaseDate": "2019-02-05",
       "screenshots": [
         "https://store-images.s-microsoft.com/image/apps.32001.13510798887933723.57e43f19-4066-429e-b1a2-caea56e427b4.1d17069b-6323-4108-aa47-5ab87e317efd?w=640&h=360&q=80&format=jpg",
         "https://store-images.s-microsoft.com/image/apps.55990.13510798887933723.57e43f19-4066-429e-b1a2-caea56e427b4.5a8330ce-03ec-4b9c-ba88-831cc3b60adb?w=640&h=360&q=80&format=jpg",
@@ -87831,14 +87834,14 @@
     },
     {
       "availableInFR": true,
-      "boxArt": "https://store-images.s-microsoft.com/image/apps.41552.13759164993259851.afe3e81c-3f73-456d-8531-4dcf681989bc.60a6f66c-3895-483e-920e-be3954914ad2",
+      "boxArt": "https://store-images.s-microsoft.com/image/apps.42954.13759164993259851.ca32dbce-4ad8-44c6-8fed-a1ac2755954f.67eb79c7-4629-441a-b096-84d0b745c53f",
       "description": "Red Barrels invites you to experience mind-numbing terror, this time with friends. Whether you go through the trials alone or in teams, if you survive long enough and complete the therapy, Murkoff will happily let you leave… but will you be the same?",
       "developer": "Red Barrels",
       "genres": [
         "Action & adventure",
         "Other"
       ],
-      "heroArt": "https://store-images.s-microsoft.com/image/apps.34155.13759164993259851.afe3e81c-3f73-456d-8531-4dcf681989bc.12cd3da4-8928-4173-ac7d-38b01160ac41",
+      "heroArt": "https://store-images.s-microsoft.com/image/apps.21981.13759164993259851.ca32dbce-4ad8-44c6-8fed-a1ac2755954f.d4f5cf82-4bfd-4d7d-bbef-f32871e5989e",
       "id": "9NR13RF1V2WV",
       "leavingSoon": false,
       "leavingSoonPlatforms": [],
@@ -87864,7 +87867,7 @@
       "playerModes": [
         "Online co-op (2-4)"
       ],
-      "poster": "https://store-images.s-microsoft.com/image/apps.39196.13759164993259851.afe3e81c-3f73-456d-8531-4dcf681989bc.32da26ec-0ccb-4a9d-a041-1eb79584da9c",
+      "poster": "https://store-images.s-microsoft.com/image/apps.24567.13759164993259851.ca32dbce-4ad8-44c6-8fed-a1ac2755954f.ca5d4fb6-39a6-4bc2-ac8a-1bf5404cda29",
       "publisher": "Red Barrels - Montreal",
       "ratingId": "PEGI:18",
       "ratingSystem": "PEGI",
@@ -93553,8 +93556,11 @@
         "pc"
       ],
       "playerModes": [
+        "Local co-op (2-4)",
         "Online co-op (2-4)",
-        "Single player"
+        "Online multiplayer",
+        "Single player",
+        "Local multiplayer"
       ],
       "poster": "https://store-images.s-microsoft.com/image/apps.43618.13849049999937427.08ca38e2-492d-4664-a38e-ec1c2c596034.11ee6717-4886-41d7-b9b5-93bd1669fa11",
       "publisher": "Nuggets Entertainment",
@@ -93572,11 +93578,11 @@
       "shortDescription": "",
       "sortTitle": "rv there yet?",
       "supportsCoop": true,
-      "supportsLocalCoop": false,
-      "supportsLocalMultiplayer": false,
-      "supportsMultiplayer": false,
+      "supportsLocalCoop": true,
+      "supportsLocalMultiplayer": true,
+      "supportsMultiplayer": true,
       "supportsOnlineCoop": true,
-      "supportsOnlineMultiplayer": false,
+      "supportsOnlineMultiplayer": true,
       "supportsSinglePlayer": true,
       "title": "RV There Yet?",
       "url": "https://www.xbox.com/en-us/games/store/rv-there-yet/9MW79BJVF3QX"
@@ -107019,7 +107025,7 @@
       "url": "https://www.xbox.com/en-us/games/store/zumas-revenge/BR9MPWXFBCRC"
     }
   ],
-  "generatedAt": "2026-12-10T20:56:22.866Z",
+  "generatedAt": "2026-12-11T22:00:27.352Z",
   "labels": {
     "diffs": {
       "essentialNotPremium": "Essential not Premium",
@@ -107084,7 +107090,7 @@
     {
       "count": 6,
       "description": "Don't want the fun to end? Save on these games now.",
-      "fetchedAt": "2026-12-10T20:56:22.866Z",
+      "fetchedAt": "2026-12-11T22:00:27.352Z",
       "kind": "leavingSoon",
       "platform": "console",
       "platformLabel": "Console",
@@ -107098,7 +107104,7 @@
     {
       "count": 6,
       "description": "Don't want the fun to end? Save on these games now.",
-      "fetchedAt": "2026-12-10T20:56:22.866Z",
+      "fetchedAt": "2026-12-11T22:00:27.352Z",
       "kind": "leavingSoon",
       "platform": "pc",
       "platformLabel": "PC",
@@ -112839,7 +112845,7 @@
     {
       "count": 626,
       "description": "Discover your next favorite game",
-      "fetchedAt": "2026-12-10T20:56:22.866Z",
+      "fetchedAt": "2026-12-11T22:00:27.352Z",
       "platform": "console",
       "platformContext": "ConsoleGen8;ConsoleGen9",
       "platformLabel": "Console",
@@ -112856,7 +112862,7 @@
     {
       "count": 607,
       "description": "Discover your next favorite game",
-      "fetchedAt": "2026-12-10T20:56:22.866Z",
+      "fetchedAt": "2026-12-11T22:00:27.352Z",
       "platform": "pc",
       "platformContext": "pc",
       "platformLabel": "PC",
@@ -112873,7 +112879,7 @@
     {
       "count": 430,
       "description": "Games included in your Game Pass Premium membership",
-      "fetchedAt": "2026-12-10T20:56:22.866Z",
+      "fetchedAt": "2026-12-11T22:00:27.352Z",
       "platform": "console",
       "platformContext": "ConsoleGen8;ConsoleGen9",
       "platformLabel": "Console",
@@ -112890,7 +112896,7 @@
     {
       "count": 408,
       "description": "Games included in your Game Pass Premium membership",
-      "fetchedAt": "2026-12-10T20:56:22.866Z",
+      "fetchedAt": "2026-12-11T22:00:27.352Z",
       "platform": "pc",
       "platformContext": "pc",
       "platformLabel": "PC",
@@ -112907,7 +112913,7 @@
     {
       "count": 97,
       "description": "Games included in your Game Pass Essential membership",
-      "fetchedAt": "2026-12-10T20:56:22.866Z",
+      "fetchedAt": "2026-12-11T22:00:27.352Z",
       "platform": "console",
       "platformContext": "ConsoleGen8;ConsoleGen9",
       "platformLabel": "Console",
@@ -112924,7 +112930,7 @@
     {
       "count": 85,
       "description": "Games included in your Game Pass Essential membership",
-      "fetchedAt": "2026-12-10T20:56:22.866Z",
+      "fetchedAt": "2026-12-11T22:00:27.352Z",
       "platform": "pc",
       "platformContext": "pc",
       "platformLabel": "PC",
