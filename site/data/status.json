@@ -1,89 +1,172 @@
 {
-  "actionRunNumber": "78",
-  "actionRunUrl": "https://github.com/ppazour/catabox/actions/runs/50044856149",
+  "actionRunNumber": "79",
+  "actionRunUrl": "https://github.com/ppazour/catabox/actions/runs/50285076710",
   "baseline": false,
-  "catalogGeneratedAt": "2026-12-17T11:43:31.068Z",
-  "catalogHash": "8f97c814333e3a2290a3153b92272cf40e9ac8483f1cf2721a1d5b33a858c842",
+  "catalogGeneratedAt": "2026-12-18T11:23:45.490Z",
+  "catalogHash": "512d3609f9cdd462ec9afe6b3aa00d7be58e2d3d2c0aaa674c4b38e08c076bbe",
   "changed": true,
   "errors": [],
   "eventCounts": {
-    "added": 7,
-    "platform_added": 2,
-    "tier_added": 1
+    "added": 1
   },
   "familyChanged": true,
   "familyEventCounts": {
-    "added": 7,
-    "platform_added": 2,
-    "tier_added": 1
+    "added": 1
   },
-  "familyHash": "b0bc5c94bfd9b2e5b2736225649137b1270b3651225c28dadc8116b6c73ae3c6",
-  "generatedAt": "2026-12-17T11:43:31.068Z",
+  "familyHash": "fc84a5c70f3bd3fa1eb5d07fc12653c4332ee3b133a55b00a6aabce8d5c42f58",
+  "generatedAt": "2026-12-18T11:23:45.490Z",
   "language": "en-us",
-  "lastGoodCatalogHash": "db7388fe45c2cc7d72614475bd50d45c48f58346ace1927f5236b71cfe687e62",
-  "lastGoodGeneratedAt": "2026-12-16T16:01:09.964Z",
-  "leavingSoonAdded": [],
-  "leavingSoonTotal": 0,
+  "lastGoodCatalogHash": "8f97c814333e3a2290a3153b92272cf40e9ac8483f1cf2721a1d5b33a858c842",
+  "lastGoodGeneratedAt": "2026-12-17T11:43:31.068Z",
+  "leavingSoonAdded": [
+    {
+      "familyId": "family-3470db5a5a3f9f9684cb953ef35a09ac272e77978ff80fd34a09f3e9fd13111c",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "title": "Arkheron (Game Preview)",
+      "variantIds": [
+        "9NFZHXPSB473"
+      ]
+    },
+    {
+      "familyId": "family-6754ead757058bb37b6c95e64e86a66ecd5e11d9152ee5511f9e8a8eff21a5ae",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "title": "Brews & Bastards",
+      "variantIds": [
+        "9PPR10S4JNLV"
+      ]
+    },
+    {
+      "familyId": "family-f0aa268f134364ee82ed3e3d348917e2f1a46c4ee1191f16a00094e0f3ac5ab4",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "title": "FINAL FANTASY",
+      "variantIds": [
+        "9P20JCF7BV93"
+      ]
+    },
+    {
+      "familyId": "family-bf6f8d21b3e3627612f70753795b32239a90c1d7bcf43e7a5114416cdbaf3002",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "title": "House Flipper",
+      "variantIds": [
+        "9NBFGKQLMV33"
+      ]
+    },
+    {
+      "familyId": "family-43cc99a874a4092752d594600c72b006eabb218305bcdac28136a71f8e4fce32",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "title": "Legend of Mana",
+      "variantIds": [
+        "9P2S2QVRB97N"
+      ]
+    },
+    {
+      "familyId": "family-fb6ca162737c2c8dd40b605b7aa1a47d8ff0bc878a3e9f95e1f3b188c24be08a",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "title": "Nickelodeon All-Star Brawl 2",
+      "variantIds": [
+        "9PN0LC4CNLPT"
+      ]
+    },
+    {
+      "familyId": "family-052e7347d3a5e7d60ecea9c7adec355c0d63b5ddbc14ae1213bf3bbb9f776330",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "title": "TRIALS of MANA",
+      "variantIds": [
+        "9NHMR19TS1M0"
+      ]
+    },
+    {
+      "familyId": "family-8ed141bb9cc4eb087cb6db6ac034edbaedee1ba8467ad897c7aa9f980cbd7672",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "title": "Visions of Mana",
+      "variantIds": [
+        "9NJ5WV40PD08"
+      ]
+    }
+  ],
+  "leavingSoonTotal": 8,
   "market": "AT",
   "productChanged": true,
   "productEventCounts": {
-    "added": 11,
-    "platform_added": 2,
-    "tier_added": 1
+    "added": 1
   },
-  "productTotal": 911,
+  "productTotal": 912,
   "sourceHealth": {
     "displayCatalog": {
       "missingProductIds": [],
-      "requested": 911,
-      "returned": 911,
+      "requested": 912,
+      "returned": 912,
       "status": "ok"
     },
     "leavingSoon": [
       {
-        "count": 0,
+        "count": 8,
         "platform": "console",
-        "sourceCount": 0,
+        "sourceCount": 8,
         "status": "ok",
         "url": "https://catalog.gamepass.com/sigls/v2?id=393f05bf-e596-4ef6-9487-6d4fa0eab987&language=en-us&market=AT"
       },
       {
-        "count": 0,
+        "count": 8,
         "platform": "pc",
-        "sourceCount": 0,
+        "sourceCount": 8,
         "status": "ok",
         "url": "https://catalog.gamepass.com/sigls/v2?id=cc7fc951-d00f-410e-9e02-5e4628e04163&language=en-us&market=AT"
       }
     ],
     "sigls": [
       {
-        "count": 628,
+        "count": 629,
         "platform": "console",
-        "sourceCount": 628,
+        "sourceCount": 629,
         "status": "ok",
         "tier": "ultimate",
         "url": "https://catalog.gamepass.com/sigls/v3?id=97c6c862-d28a-4907-a3d5-c401f2296a53&language=en-us&market=AT&platformContext=ConsoleGen8%3BConsoleGen9&subscriptionContext=cfq7ttc0khs0"
       },
       {
-        "count": 606,
+        "count": 607,
         "platform": "pc",
-        "sourceCount": 606,
+        "sourceCount": 607,
         "status": "ok",
         "tier": "ultimate",
         "url": "https://catalog.gamepass.com/sigls/v3?id=97c6c862-d28a-4907-a3d5-c401f2296a53&language=en-us&market=AT&platformContext=pc&subscriptionContext=cfq7ttc0khs0"
       },
       {
-        "count": 434,
+        "count": 435,
         "platform": "console",
-        "sourceCount": 434,
+        "sourceCount": 435,
         "status": "ok",
         "tier": "premium",
         "url": "https://catalog.gamepass.com/sigls/v3?id=09a72c0d-c466-426a-9580-b78955d8173a&language=en-us&market=AT&platformContext=ConsoleGen8%3BConsoleGen9&subscriptionContext=cfq7ttc0p85b"
       },
       {
-        "count": 409,
+        "count": 410,
         "platform": "pc",
-        "sourceCount": 409,
+        "sourceCount": 410,
         "status": "ok",
         "tier": "premium",
         "url": "https://catalog.gamepass.com/sigls/v3?id=09a72c0d-c466-426a-9580-b78955d8173a&language=en-us&market=AT&platformContext=pc&subscriptionContext=cfq7ttc0p85b"
@@ -107,6 +190,6 @@
     ]
   },
   "state": "success",
-  "total": 734,
+  "total": 735,
   "warnings": []
 }
