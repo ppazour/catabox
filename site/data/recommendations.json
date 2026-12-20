@@ -2,7 +2,7 @@
   "algorithm": "hybrid-tfidf-mmr-v1",
   "catalogHash": "512d3609f9cdd462ec9afe6b3aa00d7be58e2d3d2c0aaa674c4b38e08c076bbe",
   "familyHash": "fc84a5c70f3bd3fa1eb5d07fc12653c4332ee3b133a55b00a6aabce8d5c42f58",
-  "generatedAt": "2026-12-19T10:49:16.982Z",
+  "generatedAt": "2026-12-20T10:52:53.684Z",
   "items": {
     "family-0033e88d6465b9e1c8ca00b84303ff450731d8f3f86c0aed81ce4ad6a54b4f5b": {
       "discover": [
