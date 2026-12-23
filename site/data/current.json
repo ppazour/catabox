@@ -50605,7 +50605,7 @@
     },
     {
       "availableInFR": true,
-      "boxArt": "https://store-images.s-microsoft.com/image/apps.13709.13914660851585642.c86b5e1a-1876-4f90-9d8d-670a48ce5840.2b89b207-3483-4b48-be81-452734ad70a7",
+      "boxArt": "https://store-images.s-microsoft.com/image/apps.51455.13914660851585642.32ecf9ed-3f8e-4d26-87ac-eace400c5468.88d93ab9-5971-4eb5-beb6-0237faf83395",
       "description": "World of Tanks: HEAT is a free-to-play PvP vehicle shooter with powerful hero abilities and explosive team combat. Pilot customizable tanks, unleash Agent skills, and take control in 10v10 online battles where tactical warfare meets FPS-style intensity.",
       "developer": "Wargaming.net",
       "familyKey": "world of tanks heat",
@@ -50645,21 +50645,21 @@
       "playerModes": [
         "Online multiplayer (2-20)"
       ],
-      "poster": "https://store-images.s-microsoft.com/image/apps.24293.13914660851585642.c86b5e1a-1876-4f90-9d8d-670a48ce5840.32dbf72a-3ea2-414e-a89e-4025a2257295",
+      "poster": "https://store-images.s-microsoft.com/image/apps.9619.13914660851585642.32ecf9ed-3f8e-4d26-87ac-eace400c5468.2c99d1e6-e398-4158-827c-4526713eb3bb",
       "primaryVariantId": "9N11JM7F5CXK",
       "publisher": "Wargaming.net",
       "ratingId": "PEGI:16",
       "ratingSystem": "PEGI",
       "releaseDate": "2026-05-26",
       "screenshots": [
-        "https://store-images.s-microsoft.com/image/apps.65387.13914660851585642.f6f3ec18-2aff-4783-b6bb-20b76d4e2315.edb9c762-92f9-4b59-93f1-367522da4f37?w=640&h=360&q=80&format=jpg",
-        "https://store-images.s-microsoft.com/image/apps.8169.13914660851585642.fe38acd5-d659-41ed-9bbf-feab6fa3d9c7.094c5a9e-c0f8-44c5-9c94-0203d597e2e1?w=640&h=360&q=80&format=jpg",
-        "https://store-images.s-microsoft.com/image/apps.13381.13914660851585642.f6f3ec18-2aff-4783-b6bb-20b76d4e2315.6e6edc06-4b06-48eb-9b86-bceb0cffacc0?w=640&h=360&q=80&format=jpg",
-        "https://store-images.s-microsoft.com/image/apps.56806.13914660851585642.fe38acd5-d659-41ed-9bbf-feab6fa3d9c7.0555699c-09a6-409b-95f9-8d4dd2154e3c?w=640&h=360&q=80&format=jpg",
-        "https://store-images.s-microsoft.com/image/apps.38407.13914660851585642.f6f3ec18-2aff-4783-b6bb-20b76d4e2315.86c52edc-acf5-485b-ac2c-238d59096b2b?w=640&h=360&q=80&format=jpg",
-        "https://store-images.s-microsoft.com/image/apps.23256.13914660851585642.f8c5ba4d-158e-487c-852f-a22c6ed534bc.66f4e020-870a-44e0-be9c-b795f01b3341?w=640&h=360&q=80&format=jpg",
-        "https://store-images.s-microsoft.com/image/apps.30300.13914660851585642.f6f3ec18-2aff-4783-b6bb-20b76d4e2315.d7f3afe8-2c72-4704-ade5-578ed0ba6340?w=640&h=360&q=80&format=jpg",
-        "https://store-images.s-microsoft.com/image/apps.61792.13914660851585642.f8c5ba4d-158e-487c-852f-a22c6ed534bc.3bccf327-3d93-498a-9daf-8b4c15add28c?w=640&h=360&q=80&format=jpg"
+        "https://store-images.s-microsoft.com/image/apps.62635.13914660851585642.32ecf9ed-3f8e-4d26-87ac-eace400c5468.99847de1-9f5a-49a0-903b-73eb978731e6?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.32527.13914660851585642.32ecf9ed-3f8e-4d26-87ac-eace400c5468.f8490f95-fa23-4898-9f10-4969ab29a23f?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.1924.13914660851585642.32ecf9ed-3f8e-4d26-87ac-eace400c5468.5f403e6e-6240-454b-8f6e-11e91ae038a8?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.55048.13914660851585642.f6f3ec18-2aff-4783-b6bb-20b76d4e2315.76406b68-e6af-4039-bb7b-09cab0d93be7?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.37532.13914660851585642.b57fc217-90e6-4f81-b662-c7a462556eb7.dc896a49-b466-4b22-9aba-a36e090cf3a0?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.44959.13914660851585642.f6f3ec18-2aff-4783-b6bb-20b76d4e2315.e27b2187-5f62-4671-ba27-a02b56e86cb7?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.5182.13914660851585642.9f8fad79-398d-4e02-8c2d-0e82d5db2e14.5789fbc9-80aa-46ad-9472-e0c7d5372735?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.38407.13914660851585642.f6f3ec18-2aff-4783-b6bb-20b76d4e2315.86c52edc-acf5-485b-ac2c-238d59096b2b?w=640&h=360&q=80&format=jpg"
       ],
       "segment": "allTiers",
       "shortDescription": "World of Tanks: HEAT is a free-to-play PvP vehicle shooter with powerful hero abilities and explosive team combat. Pilot customizable tanks, unleash Agent skills, and take control in 10v10 online battles where tactical warfare meets FPS-style intensity.",
@@ -106517,7 +106517,7 @@
     },
     {
       "availableInFR": true,
-      "boxArt": "https://store-images.s-microsoft.com/image/apps.13709.13914660851585642.c86b5e1a-1876-4f90-9d8d-670a48ce5840.2b89b207-3483-4b48-be81-452734ad70a7",
+      "boxArt": "https://store-images.s-microsoft.com/image/apps.51455.13914660851585642.32ecf9ed-3f8e-4d26-87ac-eace400c5468.88d93ab9-5971-4eb5-beb6-0237faf83395",
       "description": "World of Tanks: HEAT is a free-to-play PvP vehicle shooter with powerful hero abilities and explosive team combat. Pilot customizable tanks, unleash Agent skills, and take control in 10v10 online battles where tactical warfare meets FPS-style intensity.",
       "developer": "Wargaming.net",
       "genres": [
@@ -106555,20 +106555,20 @@
       "playerModes": [
         "Online multiplayer (2-20)"
       ],
-      "poster": "https://store-images.s-microsoft.com/image/apps.24293.13914660851585642.c86b5e1a-1876-4f90-9d8d-670a48ce5840.32dbf72a-3ea2-414e-a89e-4025a2257295",
+      "poster": "https://store-images.s-microsoft.com/image/apps.9619.13914660851585642.32ecf9ed-3f8e-4d26-87ac-eace400c5468.2c99d1e6-e398-4158-827c-4526713eb3bb",
       "publisher": "Wargaming.net",
       "ratingId": "PEGI:16",
       "ratingSystem": "PEGI",
       "releaseDate": "2026-05-26",
       "screenshots": [
-        "https://store-images.s-microsoft.com/image/apps.65387.13914660851585642.f6f3ec18-2aff-4783-b6bb-20b76d4e2315.edb9c762-92f9-4b59-93f1-367522da4f37?w=640&h=360&q=80&format=jpg",
-        "https://store-images.s-microsoft.com/image/apps.8169.13914660851585642.fe38acd5-d659-41ed-9bbf-feab6fa3d9c7.094c5a9e-c0f8-44c5-9c94-0203d597e2e1?w=640&h=360&q=80&format=jpg",
-        "https://store-images.s-microsoft.com/image/apps.13381.13914660851585642.f6f3ec18-2aff-4783-b6bb-20b76d4e2315.6e6edc06-4b06-48eb-9b86-bceb0cffacc0?w=640&h=360&q=80&format=jpg",
-        "https://store-images.s-microsoft.com/image/apps.56806.13914660851585642.fe38acd5-d659-41ed-9bbf-feab6fa3d9c7.0555699c-09a6-409b-95f9-8d4dd2154e3c?w=640&h=360&q=80&format=jpg",
-        "https://store-images.s-microsoft.com/image/apps.38407.13914660851585642.f6f3ec18-2aff-4783-b6bb-20b76d4e2315.86c52edc-acf5-485b-ac2c-238d59096b2b?w=640&h=360&q=80&format=jpg",
-        "https://store-images.s-microsoft.com/image/apps.23256.13914660851585642.f8c5ba4d-158e-487c-852f-a22c6ed534bc.66f4e020-870a-44e0-be9c-b795f01b3341?w=640&h=360&q=80&format=jpg",
-        "https://store-images.s-microsoft.com/image/apps.30300.13914660851585642.f6f3ec18-2aff-4783-b6bb-20b76d4e2315.d7f3afe8-2c72-4704-ade5-578ed0ba6340?w=640&h=360&q=80&format=jpg",
-        "https://store-images.s-microsoft.com/image/apps.61792.13914660851585642.f8c5ba4d-158e-487c-852f-a22c6ed534bc.3bccf327-3d93-498a-9daf-8b4c15add28c?w=640&h=360&q=80&format=jpg"
+        "https://store-images.s-microsoft.com/image/apps.62635.13914660851585642.32ecf9ed-3f8e-4d26-87ac-eace400c5468.99847de1-9f5a-49a0-903b-73eb978731e6?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.32527.13914660851585642.32ecf9ed-3f8e-4d26-87ac-eace400c5468.f8490f95-fa23-4898-9f10-4969ab29a23f?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.1924.13914660851585642.32ecf9ed-3f8e-4d26-87ac-eace400c5468.5f403e6e-6240-454b-8f6e-11e91ae038a8?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.55048.13914660851585642.f6f3ec18-2aff-4783-b6bb-20b76d4e2315.76406b68-e6af-4039-bb7b-09cab0d93be7?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.37532.13914660851585642.b57fc217-90e6-4f81-b662-c7a462556eb7.dc896a49-b466-4b22-9aba-a36e090cf3a0?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.44959.13914660851585642.f6f3ec18-2aff-4783-b6bb-20b76d4e2315.e27b2187-5f62-4671-ba27-a02b56e86cb7?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.5182.13914660851585642.9f8fad79-398d-4e02-8c2d-0e82d5db2e14.5789fbc9-80aa-46ad-9472-e0c7d5372735?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.38407.13914660851585642.f6f3ec18-2aff-4783-b6bb-20b76d4e2315.86c52edc-acf5-485b-ac2c-238d59096b2b?w=640&h=360&q=80&format=jpg"
       ],
       "segment": "allTiers",
       "shortDescription": "World of Tanks: HEAT is a free-to-play PvP vehicle shooter with powerful hero abilities and explosive team combat. Pilot customizable tanks, unleash Agent skills, and take control in 10v10 online battles where tactical warfare meets FPS-style intensity.",
@@ -107446,7 +107446,7 @@
       "url": "https://www.xbox.com/en-us/games/store/zumas-revenge/BR9MPWXFBCRC"
     }
   ],
-  "generatedAt": "2026-12-22T12:45:04.837Z",
+  "generatedAt": "2026-12-23T12:22:51.889Z",
   "labels": {
     "diffs": {
       "essentialNotPremium": "Essential not Premium",
@@ -107516,7 +107516,7 @@
     {
       "count": 8,
       "description": "Don't want the fun to end? Save on these games now.",
-      "fetchedAt": "2026-12-22T12:45:04.837Z",
+      "fetchedAt": "2026-12-23T12:22:51.889Z",
       "kind": "leavingSoon",
       "platform": "console",
       "platformLabel": "Console",
@@ -107530,7 +107530,7 @@
     {
       "count": 8,
       "description": "Don't want the fun to end? Save on these games now.",
-      "fetchedAt": "2026-12-22T12:45:04.837Z",
+      "fetchedAt": "2026-12-23T12:22:51.889Z",
       "kind": "leavingSoon",
       "platform": "pc",
       "platformLabel": "PC",
@@ -113317,7 +113317,7 @@
     {
       "count": 629,
       "description": "Discover your next favorite game",
-      "fetchedAt": "2026-12-22T12:45:04.837Z",
+      "fetchedAt": "2026-12-23T12:22:51.889Z",
       "platform": "console",
       "platformContext": "ConsoleGen8;ConsoleGen9",
       "platformLabel": "Console",
@@ -113334,7 +113334,7 @@
     {
       "count": 607,
       "description": "Discover your next favorite game",
-      "fetchedAt": "2026-12-22T12:45:04.837Z",
+      "fetchedAt": "2026-12-23T12:22:51.889Z",
       "platform": "pc",
       "platformContext": "pc",
       "platformLabel": "PC",
@@ -113351,7 +113351,7 @@
     {
       "count": 435,
       "description": "Games included in your Game Pass Premium membership",
-      "fetchedAt": "2026-12-22T12:45:04.837Z",
+      "fetchedAt": "2026-12-23T12:22:51.889Z",
       "platform": "console",
       "platformContext": "ConsoleGen8;ConsoleGen9",
       "platformLabel": "Console",
@@ -113368,7 +113368,7 @@
     {
       "count": 410,
       "description": "Games included in your Game Pass Premium membership",
-      "fetchedAt": "2026-12-22T12:45:04.837Z",
+      "fetchedAt": "2026-12-23T12:22:51.889Z",
       "platform": "pc",
       "platformContext": "pc",
       "platformLabel": "PC",
@@ -113385,7 +113385,7 @@
     {
       "count": 98,
       "description": "Games included in your Game Pass Essential membership",
-      "fetchedAt": "2026-12-22T12:45:04.837Z",
+      "fetchedAt": "2026-12-23T12:22:51.889Z",
       "platform": "console",
       "platformContext": "ConsoleGen8;ConsoleGen9",
       "platformLabel": "Console",
@@ -113402,7 +113402,7 @@
     {
       "count": 86,
       "description": "Games included in your Game Pass Essential membership",
-      "fetchedAt": "2026-12-22T12:45:04.837Z",
+      "fetchedAt": "2026-12-23T12:22:51.889Z",
       "platform": "pc",
       "platformContext": "pc",
       "platformLabel": "PC",
