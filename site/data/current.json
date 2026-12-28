@@ -49633,7 +49633,7 @@
         "https://store-images.s-microsoft.com/image/apps.52737.14070230506579552.2212a2a4-f923-4f84-a46d-930e8e034869.429f67a2-4e59-4b22-9fca-cc830e5c18d8?w=640&h=360&q=80&format=jpg",
         "https://store-images.s-microsoft.com/image/apps.46465.14070230506579552.2212a2a4-f923-4f84-a46d-930e8e034869.203144dd-4952-4508-8589-4392db02d04b?w=640&h=360&q=80&format=jpg",
         "https://store-images.s-microsoft.com/image/apps.64718.14070230506579552.2212a2a4-f923-4f84-a46d-930e8e034869.381dfd85-d2e0-491b-9dd4-b998c9d05219?w=640&h=360&q=80&format=jpg",
-        "https://store-images.s-microsoft.com/image/apps.19136.14070230506579552.2212a2a4-f923-4f84-a46d-930e8e034869.f2188947-0f4b-4b49-a3a8-ae76305d4428?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.6777.14070230506579552.268bc6ba-462c-443d-9af0-6e0235f58889.2322b293-ac1a-4e8d-bc3b-79d88eaefcfb?w=640&h=360&q=80&format=jpg",
         "https://store-images.s-microsoft.com/image/apps.61444.14070230506579552.2212a2a4-f923-4f84-a46d-930e8e034869.f1b5f7b2-8200-4f6a-97ac-bfba394d7d6b?w=640&h=360&q=80&format=jpg",
         "https://store-images.s-microsoft.com/image/apps.4221.14070230506579552.2212a2a4-f923-4f84-a46d-930e8e034869.0f2f28c8-7781-4d08-b93f-03c8c892b562?w=640&h=360&q=80&format=jpg"
       ],
@@ -105390,7 +105390,7 @@
         "https://store-images.s-microsoft.com/image/apps.52737.14070230506579552.2212a2a4-f923-4f84-a46d-930e8e034869.429f67a2-4e59-4b22-9fca-cc830e5c18d8?w=640&h=360&q=80&format=jpg",
         "https://store-images.s-microsoft.com/image/apps.46465.14070230506579552.2212a2a4-f923-4f84-a46d-930e8e034869.203144dd-4952-4508-8589-4392db02d04b?w=640&h=360&q=80&format=jpg",
         "https://store-images.s-microsoft.com/image/apps.64718.14070230506579552.2212a2a4-f923-4f84-a46d-930e8e034869.381dfd85-d2e0-491b-9dd4-b998c9d05219?w=640&h=360&q=80&format=jpg",
-        "https://store-images.s-microsoft.com/image/apps.19136.14070230506579552.2212a2a4-f923-4f84-a46d-930e8e034869.f2188947-0f4b-4b49-a3a8-ae76305d4428?w=640&h=360&q=80&format=jpg",
+        "https://store-images.s-microsoft.com/image/apps.6777.14070230506579552.268bc6ba-462c-443d-9af0-6e0235f58889.2322b293-ac1a-4e8d-bc3b-79d88eaefcfb?w=640&h=360&q=80&format=jpg",
         "https://store-images.s-microsoft.com/image/apps.61444.14070230506579552.2212a2a4-f923-4f84-a46d-930e8e034869.f1b5f7b2-8200-4f6a-97ac-bfba394d7d6b?w=640&h=360&q=80&format=jpg",
         "https://store-images.s-microsoft.com/image/apps.4221.14070230506579552.2212a2a4-f923-4f84-a46d-930e8e034869.0f2f28c8-7781-4d08-b93f-03c8c892b562?w=640&h=360&q=80&format=jpg"
       ],
@@ -107446,7 +107446,7 @@
       "url": "https://www.xbox.com/en-us/games/store/zumas-revenge/BR9MPWXFBCRC"
     }
   ],
-  "generatedAt": "2026-12-27T11:50:53.446Z",
+  "generatedAt": "2026-12-28T14:24:51.372Z",
   "labels": {
     "diffs": {
       "essentialNotPremium": "Essential not Premium",
@@ -107516,7 +107516,7 @@
     {
       "count": 8,
       "description": "Don't want the fun to end? Save on these games now.",
-      "fetchedAt": "2026-12-27T11:50:53.446Z",
+      "fetchedAt": "2026-12-28T14:24:51.372Z",
       "kind": "leavingSoon",
       "platform": "console",
       "platformLabel": "Console",
@@ -107530,7 +107530,7 @@
     {
       "count": 8,
       "description": "Don't want the fun to end? Save on these games now.",
-      "fetchedAt": "2026-12-27T11:50:53.446Z",
+      "fetchedAt": "2026-12-28T14:24:51.372Z",
       "kind": "leavingSoon",
       "platform": "pc",
       "platformLabel": "PC",
@@ -113317,7 +113317,7 @@
     {
       "count": 629,
       "description": "Discover your next favorite game",
-      "fetchedAt": "2026-12-27T11:50:53.446Z",
+      "fetchedAt": "2026-12-28T14:24:51.372Z",
       "platform": "console",
       "platformContext": "ConsoleGen8;ConsoleGen9",
       "platformLabel": "Console",
@@ -113334,7 +113334,7 @@
     {
       "count": 607,
       "description": "Discover your next favorite game",
-      "fetchedAt": "2026-12-27T11:50:53.446Z",
+      "fetchedAt": "2026-12-28T14:24:51.372Z",
       "platform": "pc",
       "platformContext": "pc",
       "platformLabel": "PC",
@@ -113351,7 +113351,7 @@
     {
       "count": 435,
       "description": "Games included in your Game Pass Premium membership",
-      "fetchedAt": "2026-12-27T11:50:53.446Z",
+      "fetchedAt": "2026-12-28T14:24:51.372Z",
       "platform": "console",
       "platformContext": "ConsoleGen8;ConsoleGen9",
       "platformLabel": "Console",
@@ -113368,7 +113368,7 @@
     {
       "count": 410,
       "description": "Games included in your Game Pass Premium membership",
-      "fetchedAt": "2026-12-27T11:50:53.446Z",
+      "fetchedAt": "2026-12-28T14:24:51.372Z",
       "platform": "pc",
       "platformContext": "pc",
       "platformLabel": "PC",
@@ -113385,7 +113385,7 @@
     {
       "count": 98,
       "description": "Games included in your Game Pass Essential membership",
-      "fetchedAt": "2026-12-27T11:50:53.446Z",
+      "fetchedAt": "2026-12-28T14:24:51.372Z",
       "platform": "console",
       "platformContext": "ConsoleGen8;ConsoleGen9",
       "platformLabel": "Console",
@@ -113402,7 +113402,7 @@
     {
       "count": 86,
       "description": "Games included in your Game Pass Essential membership",
-      "fetchedAt": "2026-12-27T11:50:53.446Z",
+      "fetchedAt": "2026-12-28T14:24:51.372Z",
       "platform": "pc",
       "platformContext": "pc",
       "platformLabel": "PC",
