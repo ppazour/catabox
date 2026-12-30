@@ -31473,7 +31473,7 @@
     },
     {
       "availableInFR": true,
-      "boxArt": "https://store-images.s-microsoft.com/image/apps.41994.14085855469646025.79385fad-0738-4130-a98b-b6f34ec818c6.cd5acc18-bb04-42c9-b97a-01e41d77ee49",
+      "boxArt": "https://store-images.s-microsoft.com/image/apps.151.14085855469646025.688e58aa-3aa4-4dcb-857a-a3880d76379d.869f9067-b75e-4166-ae3a-6e3cadeed841",
       "description": "Dive into the legends of the Far East in NARAKA: BLADEPOINT; team up with friends in fast-paced melee fights for a Battle Royale experience unlike any other. Find your playstyle with a varied cast of heroes with unique skills. More than 20 million players have already joined the fray, play free now!",
       "developer": "",
       "familyKey": "naraka bladepoint",
@@ -31484,7 +31484,7 @@
         "Multi-player Online Battle Arena",
         "Other"
       ],
-      "heroArt": "https://store-images.s-microsoft.com/image/apps.36204.14085855469646025.79385fad-0738-4130-a98b-b6f34ec818c6.b64598c9-362d-4367-9f60-1ef58a7065ee",
+      "heroArt": "https://store-images.s-microsoft.com/image/apps.6916.14085855469646025.688e58aa-3aa4-4dcb-857a-a3880d76379d.1aa41f09-085d-44b5-ba72-7c079d95c096",
       "id": "family-034f9920baceb583dfd6bb0520669e1eba33fc3bef6768b83bf7c84b9180f557",
       "leavingSoon": false,
       "leavingSoonPlatforms": [],
@@ -31517,7 +31517,7 @@
         "Online multiplayer (2-60)",
         "Single player"
       ],
-      "poster": "https://store-images.s-microsoft.com/image/apps.21810.14085855469646025.79385fad-0738-4130-a98b-b6f34ec818c6.6a601f64-8784-4963-af2b-fbeb7cebefd5",
+      "poster": "https://store-images.s-microsoft.com/image/apps.35398.14085855469646025.688e58aa-3aa4-4dcb-857a-a3880d76379d.fc1ba260-e428-45b0-8cc3-8ec965c81756",
       "primaryVariantId": "9P8SQQJ5T94B",
       "publisher": "NetEase",
       "ratingId": "PEGI:16",
@@ -85615,7 +85615,7 @@
     },
     {
       "availableInFR": true,
-      "boxArt": "https://store-images.s-microsoft.com/image/apps.41994.14085855469646025.79385fad-0738-4130-a98b-b6f34ec818c6.cd5acc18-bb04-42c9-b97a-01e41d77ee49",
+      "boxArt": "https://store-images.s-microsoft.com/image/apps.151.14085855469646025.688e58aa-3aa4-4dcb-857a-a3880d76379d.869f9067-b75e-4166-ae3a-6e3cadeed841",
       "description": "Dive into the legends of the Far East in NARAKA: BLADEPOINT; team up with friends in fast-paced melee fights for a Battle Royale experience unlike any other. Find your playstyle with a varied cast of heroes with unique skills. More than 20 million players have already joined the fray, play free now!",
       "developer": "",
       "genres": [
@@ -85624,7 +85624,7 @@
         "Multi-player Online Battle Arena",
         "Other"
       ],
-      "heroArt": "https://store-images.s-microsoft.com/image/apps.36204.14085855469646025.79385fad-0738-4130-a98b-b6f34ec818c6.b64598c9-362d-4367-9f60-1ef58a7065ee",
+      "heroArt": "https://store-images.s-microsoft.com/image/apps.6916.14085855469646025.688e58aa-3aa4-4dcb-857a-a3880d76379d.1aa41f09-085d-44b5-ba72-7c079d95c096",
       "id": "9P8SQQJ5T94B",
       "leavingSoon": false,
       "leavingSoonPlatforms": [],
@@ -85657,7 +85657,7 @@
         "Online multiplayer (2-60)",
         "Single player"
       ],
-      "poster": "https://store-images.s-microsoft.com/image/apps.21810.14085855469646025.79385fad-0738-4130-a98b-b6f34ec818c6.6a601f64-8784-4963-af2b-fbeb7cebefd5",
+      "poster": "https://store-images.s-microsoft.com/image/apps.35398.14085855469646025.688e58aa-3aa4-4dcb-857a-a3880d76379d.fc1ba260-e428-45b0-8cc3-8ec965c81756",
       "publisher": "NetEase",
       "ratingId": "PEGI:16",
       "ratingSystem": "PEGI",
@@ -107446,7 +107446,7 @@
       "url": "https://www.xbox.com/en-us/games/store/zumas-revenge/BR9MPWXFBCRC"
     }
   ],
-  "generatedAt": "2026-12-29T13:36:35.745Z",
+  "generatedAt": "2026-12-30T12:53:42.643Z",
   "labels": {
     "diffs": {
       "essentialNotPremium": "Essential not Premium",
@@ -107516,7 +107516,7 @@
     {
       "count": 8,
       "description": "Don't want the fun to end? Save on these games now.",
-      "fetchedAt": "2026-12-29T13:36:35.745Z",
+      "fetchedAt": "2026-12-30T12:53:42.643Z",
       "kind": "leavingSoon",
       "platform": "console",
       "platformLabel": "Console",
@@ -107530,7 +107530,7 @@
     {
       "count": 8,
       "description": "Don't want the fun to end? Save on these games now.",
-      "fetchedAt": "2026-12-29T13:36:35.745Z",
+      "fetchedAt": "2026-12-30T12:53:42.643Z",
       "kind": "leavingSoon",
       "platform": "pc",
       "platformLabel": "PC",
@@ -113317,7 +113317,7 @@
     {
       "count": 629,
       "description": "Discover your next favorite game",
-      "fetchedAt": "2026-12-29T13:36:35.745Z",
+      "fetchedAt": "2026-12-30T12:53:42.643Z",
       "platform": "console",
       "platformContext": "ConsoleGen8;ConsoleGen9",
       "platformLabel": "Console",
@@ -113334,7 +113334,7 @@
     {
       "count": 607,
       "description": "Discover your next favorite game",
-      "fetchedAt": "2026-12-29T13:36:35.745Z",
+      "fetchedAt": "2026-12-30T12:53:42.643Z",
       "platform": "pc",
       "platformContext": "pc",
       "platformLabel": "PC",
@@ -113351,7 +113351,7 @@
     {
       "count": 435,
       "description": "Games included in your Game Pass Premium membership",
-      "fetchedAt": "2026-12-29T13:36:35.745Z",
+      "fetchedAt": "2026-12-30T12:53:42.643Z",
       "platform": "console",
       "platformContext": "ConsoleGen8;ConsoleGen9",
       "platformLabel": "Console",
@@ -113368,7 +113368,7 @@
     {
       "count": 410,
       "description": "Games included in your Game Pass Premium membership",
-      "fetchedAt": "2026-12-29T13:36:35.745Z",
+      "fetchedAt": "2026-12-30T12:53:42.643Z",
       "platform": "pc",
       "platformContext": "pc",
       "platformLabel": "PC",
@@ -113385,7 +113385,7 @@
     {
       "count": 98,
       "description": "Games included in your Game Pass Essential membership",
-      "fetchedAt": "2026-12-29T13:36:35.745Z",
+      "fetchedAt": "2026-12-30T12:53:42.643Z",
       "platform": "console",
       "platformContext": "ConsoleGen8;ConsoleGen9",
       "platformLabel": "Console",
@@ -113402,7 +113402,7 @@
     {
       "count": 86,
       "description": "Games included in your Game Pass Essential membership",
-      "fetchedAt": "2026-12-29T13:36:35.745Z",
+      "fetchedAt": "2026-12-30T12:53:42.643Z",
       "platform": "pc",
       "platformContext": "pc",
       "platformLabel": "PC",
