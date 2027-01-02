@@ -9,10 +9,10 @@
       "ultimateNotEssential": 772,
       "ultimateNotPremium": 340
     },
-    "leavingSoon": 0,
+    "leavingSoon": 6,
     "leavingSoonPlatforms": {
-      "console": 0,
-      "pc": 0
+      "console": 6,
+      "pc": 6
     },
     "platforms": {
       "console": 621,
@@ -1755,8 +1755,11 @@
       ],
       "heroArt": "https://store-images.s-microsoft.com/image/apps.16264.14585229772819603.06d592a4-a006-4f6e-901f-b18fb39d663a.9b3e1c22-92c3-4216-9240-0606dad1edcc",
       "id": "family-87a5b3c6fc9143b8d9ab336f8fefd93f91577e6629607daaa7bb599de0a74650",
-      "leavingSoon": false,
-      "leavingSoonPlatforms": [],
+      "leavingSoon": true,
+      "leavingSoonPlatforms": [
+        "console",
+        "pc"
+      ],
       "memberships": [
         "ultimate",
         "premium"
@@ -30090,8 +30093,11 @@
       ],
       "heroArt": "https://store-images.s-microsoft.com/image/apps.13468.13723335579611778.7eddaa57-cef9-4feb-a795-53abfb3c19e7.facbd0f0-a818-4d45-969f-9aa1b16a2202",
       "id": "family-5d2ab8f485a9ef7c631d9378e1409852c4071bf59fa220ff33ccb0838cddf74b",
-      "leavingSoon": false,
-      "leavingSoonPlatforms": [],
+      "leavingSoon": true,
+      "leavingSoonPlatforms": [
+        "console",
+        "pc"
+      ],
       "memberships": [
         "ultimate",
         "premium"
@@ -32471,8 +32477,11 @@
       ],
       "heroArt": "https://store-images.s-microsoft.com/image/apps.60013.13976941088581007.e581c7fc-0a79-4f79-9d86-95424f162e3e.bf8d350d-bfff-4f1a-bfaf-bc68aa05a27d",
       "id": "family-990dc3a1ac89255ff7f240b76908d6b3483de8e69d4ac435a5fb46fbbf88f73c",
-      "leavingSoon": false,
-      "leavingSoonPlatforms": [],
+      "leavingSoon": true,
+      "leavingSoonPlatforms": [
+        "console",
+        "pc"
+      ],
       "memberships": [
         "ultimate",
         "premium"
@@ -32609,8 +32618,11 @@
       ],
       "heroArt": "https://store-images.s-microsoft.com/image/apps.22210.14186314712076006.978d20b2-62d5-4e8b-b4ad-6c6161e1aeca.ea25dde9-9f15-46e0-941f-88446bcde874",
       "id": "family-a1940aa5e5f4a3e24d60fb7c41bdc5aad25964d601d0773ef1847167dbe72946",
-      "leavingSoon": false,
-      "leavingSoonPlatforms": [],
+      "leavingSoon": true,
+      "leavingSoonPlatforms": [
+        "console",
+        "pc"
+      ],
       "memberships": [
         "ultimate",
         "premium"
@@ -38270,8 +38282,11 @@
       ],
       "heroArt": "https://store-images.s-microsoft.com/image/apps.2187.14264121933111165.18ce11d9-27ff-4812-97a9-53625c3634eb.1640c536-d18b-44a9-b76f-d3b2ecd9f17d",
       "id": "family-6314376fc0b90554a94f216446902c2e16877d38a7185f56d49a20023989f050",
-      "leavingSoon": false,
-      "leavingSoonPlatforms": [],
+      "leavingSoon": true,
+      "leavingSoonPlatforms": [
+        "console",
+        "pc"
+      ],
       "memberships": [
         "ultimate",
         "premium"
@@ -48926,8 +48941,11 @@
       ],
       "heroArt": "https://store-images.s-microsoft.com/image/apps.28760.13648167123945660.0abed91b-bdc3-4159-bfec-9e1ba1ec545f.1839d8f9-74eb-43b0-ae53-753bf334b78a",
       "id": "family-85f46dca926d533ba31418a19719a1b93a6dc63f1d9ab643e29ba0ce63624e1c",
-      "leavingSoon": false,
-      "leavingSoonPlatforms": [],
+      "leavingSoon": true,
+      "leavingSoonPlatforms": [
+        "console",
+        "pc"
+      ],
       "memberships": [
         "ultimate",
         "premium"
@@ -50940,10 +50958,10 @@
       "ultimateNotEssential": 616,
       "ultimateNotPremium": 247
     },
-    "leavingSoon": 0,
+    "leavingSoon": 6,
     "leavingSoonPlatforms": {
-      "console": 0,
-      "pc": 0
+      "console": 6,
+      "pc": 6
     },
     "platforms": {
       "console": 611,
@@ -53098,8 +53116,11 @@
       ],
       "heroArt": "https://store-images.s-microsoft.com/image/apps.16264.14585229772819603.06d592a4-a006-4f6e-901f-b18fb39d663a.9b3e1c22-92c3-4216-9240-0606dad1edcc",
       "id": "9P4NV23Q6QC2",
-      "leavingSoon": false,
-      "leavingSoonPlatforms": [],
+      "leavingSoon": true,
+      "leavingSoonPlatforms": [
+        "console",
+        "pc"
+      ],
       "memberships": [
         "ultimate",
         "premium"
@@ -83533,8 +83554,11 @@
       ],
       "heroArt": "https://store-images.s-microsoft.com/image/apps.13468.13723335579611778.7eddaa57-cef9-4feb-a795-53abfb3c19e7.facbd0f0-a818-4d45-969f-9aa1b16a2202",
       "id": "9NP86K57SQM3",
-      "leavingSoon": false,
-      "leavingSoonPlatforms": [],
+      "leavingSoon": true,
+      "leavingSoonPlatforms": [
+        "console",
+        "pc"
+      ],
       "memberships": [
         "ultimate",
         "premium"
@@ -86044,8 +86068,11 @@
       ],
       "heroArt": "https://store-images.s-microsoft.com/image/apps.60013.13976941088581007.e581c7fc-0a79-4f79-9d86-95424f162e3e.bf8d350d-bfff-4f1a-bfaf-bc68aa05a27d",
       "id": "9N51FH42VQDS",
-      "leavingSoon": false,
-      "leavingSoonPlatforms": [],
+      "leavingSoon": true,
+      "leavingSoonPlatforms": [
+        "console",
+        "pc"
+      ],
       "memberships": [
         "ultimate",
         "premium"
@@ -86168,8 +86195,11 @@
       ],
       "heroArt": "https://store-images.s-microsoft.com/image/apps.22210.14186314712076006.978d20b2-62d5-4e8b-b4ad-6c6161e1aeca.ea25dde9-9f15-46e0-941f-88446bcde874",
       "id": "9PGFSLP8GWQK",
-      "leavingSoon": false,
-      "leavingSoonPlatforms": [],
+      "leavingSoon": true,
+      "leavingSoonPlatforms": [
+        "console",
+        "pc"
+      ],
       "memberships": [
         "ultimate",
         "premium"
@@ -92209,8 +92239,11 @@
       ],
       "heroArt": "https://store-images.s-microsoft.com/image/apps.2187.14264121933111165.18ce11d9-27ff-4812-97a9-53625c3634eb.1640c536-d18b-44a9-b76f-d3b2ecd9f17d",
       "id": "9PKF2LDFPXTN",
-      "leavingSoon": false,
-      "leavingSoonPlatforms": [],
+      "leavingSoon": true,
+      "leavingSoonPlatforms": [
+        "console",
+        "pc"
+      ],
       "memberships": [
         "ultimate",
         "premium"
@@ -104145,8 +104178,11 @@
       ],
       "heroArt": "https://store-images.s-microsoft.com/image/apps.28760.13648167123945660.0abed91b-bdc3-4159-bfec-9e1ba1ec545f.1839d8f9-74eb-43b0-ae53-753bf334b78a",
       "id": "9NGCFDHR2MV3",
-      "leavingSoon": false,
-      "leavingSoonPlatforms": [],
+      "leavingSoon": true,
+      "leavingSoonPlatforms": [
+        "console",
+        "pc"
+      ],
       "memberships": [
         "ultimate",
         "premium"
@@ -106306,7 +106342,7 @@
       "url": "https://www.xbox.com/en-us/games/store/zumas-revenge/BR9MPWXFBCRC"
     }
   ],
-  "generatedAt": "2027-01-01T13:43:29.283Z",
+  "generatedAt": "2027-01-02T12:18:47.264Z",
   "labels": {
     "diffs": {
       "essentialNotPremium": "Essential not Premium",
@@ -106337,9 +106373,30 @@
   },
   "language": "en-us",
   "leavingSoon": {
-    "all": [],
-    "console": [],
-    "pc": [],
+    "all": [
+      "9N51FH42VQDS",
+      "9NGCFDHR2MV3",
+      "9NP86K57SQM3",
+      "9P4NV23Q6QC2",
+      "9PGFSLP8GWQK",
+      "9PKF2LDFPXTN"
+    ],
+    "console": [
+      "9N51FH42VQDS",
+      "9NGCFDHR2MV3",
+      "9NP86K57SQM3",
+      "9P4NV23Q6QC2",
+      "9PGFSLP8GWQK",
+      "9PKF2LDFPXTN"
+    ],
+    "pc": [
+      "9N51FH42VQDS",
+      "9NGCFDHR2MV3",
+      "9NP86K57SQM3",
+      "9P4NV23Q6QC2",
+      "9PGFSLP8GWQK",
+      "9PKF2LDFPXTN"
+    ],
     "unmatched": {
       "console": [],
       "pc": []
@@ -106347,28 +106404,28 @@
   },
   "leavingSoonSourceLists": [
     {
-      "count": 0,
+      "count": 6,
       "description": "Don't want the fun to end? Save on these games now.",
-      "fetchedAt": "2027-01-01T13:43:29.283Z",
+      "fetchedAt": "2027-01-02T12:18:47.264Z",
       "kind": "leavingSoon",
       "platform": "console",
       "platformLabel": "Console",
       "siglId": "393f05bf-e596-4ef6-9487-6d4fa0eab987",
-      "sourceCount": 0,
+      "sourceCount": 6,
       "status": "ok",
       "swapsApplied": [],
       "title": "Leaving soon",
       "url": "https://catalog.gamepass.com/sigls/v2?id=393f05bf-e596-4ef6-9487-6d4fa0eab987&language=en-us&market=AT"
     },
     {
-      "count": 0,
+      "count": 6,
       "description": "Don't want the fun to end? Save on these games now.",
-      "fetchedAt": "2027-01-01T13:43:29.283Z",
+      "fetchedAt": "2027-01-02T12:18:47.264Z",
       "kind": "leavingSoon",
       "platform": "pc",
       "platformLabel": "PC",
       "siglId": "cc7fc951-d00f-410e-9e02-5e4628e04163",
-      "sourceCount": 0,
+      "sourceCount": 6,
       "status": "ok",
       "swapsApplied": [],
       "title": "Leaving soon",
@@ -112090,7 +112147,7 @@
     {
       "count": 621,
       "description": "Discover your next favorite game",
-      "fetchedAt": "2027-01-01T13:43:29.283Z",
+      "fetchedAt": "2027-01-02T12:18:47.264Z",
       "platform": "console",
       "platformContext": "ConsoleGen8;ConsoleGen9",
       "platformLabel": "Console",
@@ -112107,7 +112164,7 @@
     {
       "count": 599,
       "description": "Discover your next favorite game",
-      "fetchedAt": "2027-01-01T13:43:29.283Z",
+      "fetchedAt": "2027-01-02T12:18:47.264Z",
       "platform": "pc",
       "platformContext": "pc",
       "platformLabel": "PC",
@@ -112124,7 +112181,7 @@
     {
       "count": 428,
       "description": "Games included in your Game Pass Premium membership",
-      "fetchedAt": "2027-01-01T13:43:29.283Z",
+      "fetchedAt": "2027-01-02T12:18:47.264Z",
       "platform": "console",
       "platformContext": "ConsoleGen8;ConsoleGen9",
       "platformLabel": "Console",
@@ -112141,7 +112198,7 @@
     {
       "count": 403,
       "description": "Games included in your Game Pass Premium membership",
-      "fetchedAt": "2027-01-01T13:43:29.283Z",
+      "fetchedAt": "2027-01-02T12:18:47.264Z",
       "platform": "pc",
       "platformContext": "pc",
       "platformLabel": "PC",
@@ -112158,7 +112215,7 @@
     {
       "count": 98,
       "description": "Games included in your Game Pass Essential membership",
-      "fetchedAt": "2027-01-01T13:43:29.283Z",
+      "fetchedAt": "2027-01-02T12:18:47.264Z",
       "platform": "console",
       "platformContext": "ConsoleGen8;ConsoleGen9",
       "platformLabel": "Console",
@@ -112175,7 +112232,7 @@
     {
       "count": 86,
       "description": "Games included in your Game Pass Essential membership",
-      "fetchedAt": "2027-01-01T13:43:29.283Z",
+      "fetchedAt": "2027-01-02T12:18:47.264Z",
       "platform": "pc",
       "platformContext": "pc",
       "platformLabel": "PC",

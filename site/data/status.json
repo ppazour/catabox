@@ -1,30 +1,91 @@
 {
-  "actionRunNumber": "93",
-  "actionRunUrl": "https://github.com/ppazour/catabox/actions/runs/53146748634",
+  "actionRunNumber": "94",
+  "actionRunUrl": "https://github.com/ppazour/catabox/actions/runs/53296304115",
   "baseline": false,
-  "catalogGeneratedAt": "2027-01-01T13:43:29.283Z",
+  "catalogGeneratedAt": "2027-01-02T12:18:47.264Z",
   "catalogHash": "c4e012016b7b4e0f3382843701897c896d9e9bdc6d2791239e0c2d7f23fca965",
-  "changed": true,
+  "changed": false,
   "errors": [],
-  "eventCounts": {
-    "removed": 8
-  },
-  "familyChanged": true,
-  "familyEventCounts": {
-    "removed": 8
-  },
+  "eventCounts": {},
+  "familyChanged": false,
+  "familyEventCounts": {},
   "familyHash": "37621fd307b4d50dd49cdbdea8495d97e13b9a0e070291e4c8b360689fc3e1fe",
-  "generatedAt": "2027-01-01T13:43:29.283Z",
+  "generatedAt": "2027-01-02T12:18:47.264Z",
   "language": "en-us",
-  "lastGoodCatalogHash": "512d3609f9cdd462ec9afe6b3aa00d7be58e2d3d2c0aaa674c4b38e08c076bbe",
-  "lastGoodGeneratedAt": "2026-12-31T13:11:25.197Z",
-  "leavingSoonAdded": [],
-  "leavingSoonTotal": 0,
+  "lastGoodCatalogHash": "c4e012016b7b4e0f3382843701897c896d9e9bdc6d2791239e0c2d7f23fca965",
+  "lastGoodGeneratedAt": "2027-01-01T13:43:29.283Z",
+  "leavingSoonAdded": [
+    {
+      "familyId": "family-87a5b3c6fc9143b8d9ab336f8fefd93f91577e6629607daaa7bb599de0a74650",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "title": "Abiotic Factor",
+      "variantIds": [
+        "9P4NV23Q6QC2"
+      ]
+    },
+    {
+      "familyId": "family-5d2ab8f485a9ef7c631d9378e1409852c4071bf59fa220ff33ccb0838cddf74b",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "title": "MIO: Memories in Orbit",
+      "variantIds": [
+        "9NP86K57SQM3"
+      ]
+    },
+    {
+      "familyId": "family-990dc3a1ac89255ff7f240b76908d6b3483de8e69d4ac435a5fb46fbbf88f73c",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "title": "NINJA GAIDEN 2 Black",
+      "variantIds": [
+        "9N51FH42VQDS"
+      ]
+    },
+    {
+      "familyId": "family-a1940aa5e5f4a3e24d60fb7c41bdc5aad25964d601d0773ef1847167dbe72946",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "title": "NINJA GAIDEN: Ragebound",
+      "variantIds": [
+        "9PGFSLP8GWQK"
+      ]
+    },
+    {
+      "familyId": "family-6314376fc0b90554a94f216446902c2e16877d38a7185f56d49a20023989f050",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "title": "RoboCop: Rogue City",
+      "variantIds": [
+        "9PKF2LDFPXTN"
+      ]
+    },
+    {
+      "familyId": "family-85f46dca926d533ba31418a19719a1b93a6dc63f1d9ab643e29ba0ce63624e1c",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "title": "Wheel World",
+      "variantIds": [
+        "9NGCFDHR2MV3"
+      ]
+    }
+  ],
+  "leavingSoonTotal": 6,
   "market": "AT",
-  "productChanged": true,
-  "productEventCounts": {
-    "removed": 8
-  },
+  "productChanged": false,
+  "productEventCounts": {},
   "productTotal": 904,
   "sourceHealth": {
     "displayCatalog": {
@@ -35,16 +96,16 @@
     },
     "leavingSoon": [
       {
-        "count": 0,
+        "count": 6,
         "platform": "console",
-        "sourceCount": 0,
+        "sourceCount": 6,
         "status": "ok",
         "url": "https://catalog.gamepass.com/sigls/v2?id=393f05bf-e596-4ef6-9487-6d4fa0eab987&language=en-us&market=AT"
       },
       {
-        "count": 0,
+        "count": 6,
         "platform": "pc",
-        "sourceCount": 0,
+        "sourceCount": 6,
         "status": "ok",
         "url": "https://catalog.gamepass.com/sigls/v2?id=cc7fc951-d00f-410e-9e02-5e4628e04163&language=en-us&market=AT"
       }
